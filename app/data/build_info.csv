@@ -1,0 +1,36 @@
+state,units,votes,tier,source,expected_units,built
+AK,40,287214,official,AK Division of Elections precinct CSV (uploaded),40,2026-12-03
+AL,67,1679267,official,AL SOS precinct ZIP (uploaded),67,2026-12-03
+AR,75,888142,official,"AR SOS Tally ENR API (official flag, Nov 24; read via web reader)",75,2026-12-03
+CO,64,2693694,certified,"CO SOS Clarity ENR (Certified 64/64, Dec 1; read in browser)",64,2026-12-03
+DE,3,378424,certified,"MEDSL 2026-elections-official (de26.parquet, from state official results)",3,2026-12-03
+FL,67,8281789,official,FL DOS county TXT (uploaded),67,2026-12-03
+GA,159,4179282,backup,"usavote repo from Georgia Secretary of State (Nov. 7, 2026, 7:23 PM EST)",159,2026-12-03
+IA,99,1363371,certified,"Iowa SOS Clarity ENR (Official, certified 99/99; read in browser)",99,2026-12-03
+ID,44,713277,certified,"MEDSL 2026-elections-official (id26.parquet, from state official results)",44,2026-12-03
+IL,24,3563536,official,IL county clerk / election authority results (web reader or browser; see source_url in IL file),102,2026-12-03
+KS,105,1099896,backup,"usavote repo from Kansas Secretary of State (Nov. 6, 2026, 6:32 PM)",105,2026-12-03
+KY,120,1427276,official,KY SOS results (pasted by Bryson),120,2026-12-03
+LA,64,1466982,certified,"MEDSL 2026-elections-official (la26.parquet, from state official results)",64,2026-12-03
+MA,14,2698238,official,MA electionstats town CSV (uploaded),14,2026-12-03
+ME,16,713929,official,"ME SOS town xlsx ""US Senate - FINAL"" (uploaded, rolled up)",16,2026-12-03
+MI,83,4798403,official,MI SOS by-county TXT (uploaded),83,2026-12-03
+MN,87,2832868,backup,OpenElections (third-party),87,2026-12-03
+MS,82,972744,backup,OpenElections MS precinct files from official county PDFs (Nov 24),82,2026-12-03
+MT,56,489269,official,MT SOS results xlsx (uploaded),56,2026-12-03
+NC,100,4222314,official,"NCSBE precinct ZIP, Nov 30 post-canvass version (rolled up)",100,2026-12-03
+NE,93,767202,official,NE SOS results xlsx (uploaded),93,2026-12-03
+NH,10,637980,official,"NH SOS town xlsx (uploaded, rolled up)",10,2026-12-03
+NJ,21,2990841,official,"NJ state results, read via web reader (sums verified)",21,2026-12-03
+NM,33,725190,backup,"usavote repo from New Mexico Secretary of State (Nov. 6, 2026, 9:55 AM MT)",33,2026-12-03
+OH,88,4601925,backup,"pushbuild snapshot (third-party, 36/36 pcts)",88,2026-12-03
+OK,77,1118730,backup,OpenElections (third-party),77,2026-12-03
+OR,36,1981334,official,"OR state results, read via web reader (sums verified)",36,2026-12-03
+RI,5,359646,official,"RI Board of Elections results API (official, Nov 25; towns rolled up; read via web reader)",5,2026-12-03
+SC,46,2041487,backup,OpenElections (third-party),46,2026-12-03
+SD,66,305103,backup,OpenElections (third-party),66,2026-12-03
+TN,95,2066869,official,TN SOS county breakdown (pasted by Bryson),95,2026-12-03
+TX,254,9889704,backup,"pushbuild snapshot (third-party, / pcts)",254,2026-12-03
+VA,133,3655138,backup,"usavote repo from Virginia Department of Elections (Nov. 19, 2026, 2:20 PM EST)",133,2026-12-03
+WV,55,457611,official,WV Clarity detail.xlsx (uploaded),55,2026-12-03
+WY,23,188318,official,WY SOS PDF (transcribed),23,2026-12-03

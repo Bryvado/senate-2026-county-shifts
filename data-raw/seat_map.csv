@@ -1,0 +1,36 @@
+state,contest,seat_class,base_sen_year,challenger_type,note
+AL,regular,2,2020,DEM,
+AK,regular,2,2020,DEM,No county baseline: house districts; 2020 used the old district map
+AR,regular,2,2020,DEM,
+CO,regular,2,2020,DEM,
+DE,regular,2,2020,DEM,
+FL,special,3,2022,DEM,Special for the Rubio seat; last regular race 2022
+GA,regular,2,2020,DEM,2020 baseline is the November general not the January runoff
+ID,regular,2,2020,IND,Main challenger was an independent in 2026
+IL,regular,2,2020,DEM,
+IA,regular,2,2020,DEM,
+KS,regular,2,2020,DEM,
+KY,regular,2,2020,DEM,
+LA,regular,2,2020,DEM,
+ME,regular,2,2020,DEM,
+MA,regular,2,2020,DEM,
+MI,regular,2,2020,DEM,
+MN,regular,2,2020,DEM,
+MS,regular,2,2020,DEM,
+MT,regular,2,2020,IND,Main challenger was an independent in 2026
+NE,regular,2,2020,IND,Main challenger was an independent in 2026; the 2024 special is not in the baseline file
+NH,regular,2,2020,DEM,
+NJ,regular,2,2020,DEM,
+NM,regular,2,2020,DEM,
+NC,regular,2,2020,DEM,
+OH,special,3,2022,DEM,Special for the Vance seat; last regular race 2022
+OK,regular,2,2020,DEM,
+OR,regular,2,2020,DEM,
+RI,regular,2,2020,DEM,
+SC,regular,2,2020,DEM,
+SD,regular,2,2020,IND,Main challenger was an independent in 2026
+TN,regular,2,2020,DEM,
+TX,regular,2,2020,DEM,
+VA,regular,2,2020,DEM,
+WV,regular,2,2020,DEM,
+WY,regular,2,2020,DEM,

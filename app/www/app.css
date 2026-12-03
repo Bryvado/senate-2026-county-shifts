@@ -1,0 +1,62 @@
+/* Election Plot Theme tokens for the app chrome. Values from tokens.json. */
+:root {
+  --paper: #FBF9F4; --mid: #F4F1EA; --ink: #1F1D1A; --ink-soft: #5E5A52;
+  --rule: #DDD8CC; --no-data: #C9C5BC; --metric-5: #0F5257;
+  --space-1: 2px; --space-2: 4px; --space-3: 6px; --space-4: 12px;
+  --sans: "IBM Plex Sans Condensed", "Arial Narrow", sans-serif;
+  --serif: "Source Serif 4", Georgia, serif;
+}
+body { background: var(--paper); color: var(--ink); font-family: var(--sans); font-variant-numeric: tabular-nums; }
+.bslib-page-sidebar > .navbar, .bslib-page-title { background: var(--paper) !important; border-bottom: 1px solid var(--rule); }
+.app-title { padding: 10px 20px; border-bottom: 1px solid var(--rule); font-family: var(--serif); font-weight: 600; font-size: 21px; color: var(--ink); }
+.bslib-sidebar-layout > .sidebar { border-right: 1px solid var(--rule); }
+.sidebar .control-label, .sidebar label { color: var(--ink); }
+.sidebar .form-label, .sidebar .control-label { font-weight: 500; }
+.sidebar p { color: var(--ink-soft); font-size: 13px; }
+.form-check-input:checked { background-color: var(--metric-5); border-color: var(--metric-5); }
+.irs--shiny .irs-bar, .irs--shiny .irs-single { background: var(--metric-5); border-color: var(--metric-5); }
+.irs--shiny .irs-handle { border-color: var(--metric-5); }
+
+.card { background: var(--paper); border: 1px solid var(--rule); box-shadow: none; }
+.card-header { background: var(--paper); border-bottom: 1px solid var(--rule); }
+.nav-tabs .nav-link { color: var(--ink-soft); font-family: var(--sans); }
+.nav-tabs .nav-link.active { color: var(--ink); background: var(--paper); font-weight: 500; border-color: var(--rule) var(--rule) var(--paper); }
+
+/* Headline card */
+.headline { flex: 0 0 auto; }
+.headline .card-body { padding: var(--space-4); }
+.headline-row { display: flex; gap: 24px; align-items: flex-start; flex-wrap: wrap; }
+.headline-main { flex: 1 1 320px; min-width: 0; }
+.headline-kicker { font-size: 12px; color: var(--ink-soft); text-transform: uppercase; letter-spacing: .04em; }
+.headline-title { font-family: var(--serif); font-weight: 600; font-size: 28px; line-height: 32px; margin: var(--space-1) 0 var(--space-2); }
+.headline-note { font-size: 13px; color: var(--ink-soft); margin: 0; max-width: 62ch; }
+.stats { display: grid; grid-template-columns: repeat(4, minmax(96px, auto)); gap: var(--space-4) 20px; }
+.stat-value { font-size: 22px; font-weight: 500; line-height: 26px; color: var(--ink); }
+.stat-label { font-size: 12px; line-height: 15px; color: var(--ink-soft); max-width: 16ch; }
+@media (max-width: 900px) { .stats { grid-template-columns: repeat(2, minmax(96px, auto)); } }
+
+/* Plot frame: title, subtitle, one thin legend strip, marks, source line */
+.plot-head { padding: var(--space-3) var(--space-3) var(--space-2); }
+.plot-title { font-family: var(--serif); font-weight: 600; font-size: 19px; line-height: 22px; margin: 0 0 var(--space-1); }
+.plot-sub { font-size: 12px; line-height: 15px; color: var(--ink-soft); margin-bottom: var(--space-2); }
+.rwb-legend { display: flex; align-items: center; gap: 6px; font-size: 11px; color: var(--ink-soft); flex-wrap: wrap; }
+.rwb-legend i { display: block; height: 6px; border-radius: 2px; }
+.rwb-legend-title { color: var(--ink-soft); margin-right: 2px; }
+.rwb-legend-nd { display: inline-flex; align-items: center; gap: 4px; margin-left: 10px; }
+.rwb-legend-nd b { display: inline-block; width: 10px; height: 6px; background: var(--no-data); border-radius: 1px; }
+.key-dot { display: inline-block; width: 9px; height: 9px; border-radius: 50%; margin-left: 6px; }
+.plot-caption { font-size: 10px; color: var(--ink-soft); padding: var(--space-2) var(--space-3) 0; }
+
+/* Map */
+.leaflet-container { background: var(--paper); font-family: var(--sans); }
+.rwb-tip { font-family: var(--sans); font-size: 12px; line-height: 16px; color: var(--ink); background: #fff;
+           border: 1px solid var(--rule); border-radius: 2px; box-shadow: 0 1px 3px rgba(31,29,26,.12); }
+.tt-soft { color: var(--ink-soft); font-size: 11px; }
+
+/* Tables */
+table.rwb-table { font-family: var(--sans); font-size: 13px; color: var(--ink); }
+table.rwb-table thead th { font-weight: 500; color: var(--ink-soft); border-bottom: 1px solid var(--rule) !important; }
+table.rwb-table td.num { font-variant-numeric: tabular-nums; }
+table.dataTable.rwb-table tbody tr { background: var(--paper); }
+.dataTables_filter input { border: 1px solid var(--rule); border-radius: 2px; background: #fff; }
+.dataTables_info, .dataTables_paginate { font-size: 12px; color: var(--ink-soft) !important; }
