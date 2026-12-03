@@ -13,6 +13,7 @@ suppressPackageStartupMessages({
 })
 
 margin <- function(d, r, tot) ifelse(tot > 0, 100 * (d - r) / tot, NA_real_)
+rshare <- function(r, tot) ifelse(tot > 0, 100 * r / tot, NA_real_)   # Republican share of all votes
 
 seats <- read_csv("data-raw/seat_map.csv", show_col_types = FALSE)
 
@@ -70,18 +71,27 @@ sen <- read_csv("data/national/pmheideman_v1.0.0/senate_county_summary_1990_2024
                 col_types = cols(county_fips = "c", state_fips = "c", .default = "?")) |>
   transmute(state = state_po, base_sen_year = year, fips = county_fips,
             m_sen = margin(dem_votes, rep_votes, total_votes), tot_sen = total_votes,
+            rs_sen = rshare(rep_votes, total_votes),
             sen_one_party = grepl("one_party_race", quality_flag))
 p <- left_join(p, sen, by = c("state", "base_sen_year", "fips"))
+
+# --- Baseline 1b: Nebraska 2024 Senate, Osborn (I) vs Fischer ----------------
+# The same independent ran for the other seat in 2024. Heideman puts Osborn's
+# votes in dem_votes for that race (statewide Fischer +6.7, matching the result).
+osb <- sen |>
+  filter(state == "NE", base_sen_year == 2024) |>
+  transmute(fips, m_osb = m_sen, tot_osb = tot_sen, rs_osb = rs_sen)
+p <- left_join(p, osb, by = "fips")
 
 # --- Baseline 2: 2024 president ----------------------------------------------
 pres <- read_csv("data/national/pmheideman_v1.0.0/president_county_summary_1992_2024.csv",
                  col_types = cols(county_fips = "c", state_fips = "c", .default = "?")) |>
   filter(year == 2024) |>
   transmute(fips = county_fips, m_pres24 = margin(dem_votes, rep_votes, total_votes),
-            tot_pres24 = total_votes)
+            tot_pres24 = total_votes, rs_pres24 = rshare(rep_votes, total_votes))
 ak_pres <- read_csv("data-raw/crosswalks/ak_pres24_by_hd.csv", show_col_types = FALSE) |>
   transmute(fips = sprintf("AK-HD%02d", district), m_pres24 = margin(dem, rep, total),
-            tot_pres24 = total)
+            tot_pres24 = total, rs_pres24 = rshare(rep, total))
 p <- left_join(p, bind_rows(pres, ak_pres), by = "fips")
 
 # --- Shifts and turnout ------------------------------------------------------
@@ -89,7 +99,9 @@ p <- p |>
   mutate(shift_sen = ifelse(sen_one_party %in% TRUE, NA_real_, m26 - m_sen),  # AR 2020 had no Democrat
          shift_pres = m26 - m_pres24,
          turnout_sen = 100 * (tot26 / tot_sen - 1),
-         turnout_pres = 100 * (tot26 / tot_pres24 - 1))
+         turnout_pres = 100 * (tot26 / tot_pres24 - 1),
+         shift_osb = m26 - m_osb, turnout_osb = 100 * (tot26 / tot_osb - 1),
+         rs26 = rshare(r26, tot26))
 
 # --- Demographics (optional) -------------------------------------------------
 demo_cols <- c("hisp_cvap", "black_cvap", "white_cvap", "college", "income", "rural")
@@ -111,6 +123,7 @@ panel <- p |>
             d26, r26, oth26, tot26, m26,
             m_sen, tot_sen, sen_one_party = sen_one_party %in% TRUE, m_pres24, tot_pres24,
             shift_sen, shift_pres, turnout_sen, turnout_pres,
+            rs26, rs_sen, rs_pres24, m_osb, tot_osb, rs_osb, shift_osb, turnout_osb,
             across(all_of(demo_cols)), homog_group,
             source, source_type, tier) |>
   arrange(state, county)

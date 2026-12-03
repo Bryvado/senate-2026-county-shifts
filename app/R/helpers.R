@@ -39,21 +39,36 @@ SOURCE_LINE <- "Source: state election offices, MIT Election Lab, OpenElections,
 
 # --- Baselines ---------------------------------------------------------------------
 with_baseline <- function(d, b) {
-  if (b == "pres") {
-    d$m_base <- d$m_pres24; d$tot_base <- d$tot_pres24
+  if (b == "osborn") {
+    # Nebraska only: the same independent's 2024 race (Osborn vs Fischer)
+    d <- d[d$state == "NE", ]
+    d$m_base <- d$m_osb; d$tot_base <- d$tot_osb; d$rs_base <- d$rs_osb
+    d$shift <- d$shift_osb; d$turnout <- d$turnout_osb
+    d$base_label <- "2024 Senate (Osborn)"
+  } else if (b == "pres") {
+    d$m_base <- d$m_pres24; d$tot_base <- d$tot_pres24; d$rs_base <- d$rs_pres24
     d$shift <- d$shift_pres; d$turnout <- d$turnout_pres
     d$base_label <- "2024 president"
   } else {
-    d$m_base <- d$m_sen; d$tot_base <- d$tot_sen
+    d$m_base <- d$m_sen; d$tot_base <- d$tot_sen; d$rs_base <- d$rs_sen
     d$shift <- d$shift_sen; d$turnout <- d$turnout_sen
     d$base_label <- ifelse(is.na(d$base_sen_year), "no Senate baseline",
                            paste(d$base_sen_year, "Senate"))
   }
+  # Republican share change: works whoever the challenger was
+  d$rshare <- d$rs26 - d$rs_base
+  # Shift against the county's own state swing (vote-weighted, all counties)
+  ok <- is.finite(d$shift)
+  sw <- tapply(seq_len(nrow(d))[ok], d$state[ok], function(i)
+    100 * (sum(d$d26[i]) - sum(d$r26[i])) / sum(d$tot26[i]) - sum(d$m_base[i] * d$tot_base[i]) / sum(d$tot_base[i]))
+  d$state_swing <- unname(sw[d$state])
+  d$relshift <- d$shift - d$state_swing
   d
 }
 
 baseline_label <- function(b, d) {
   if (b == "pres") return("2024 president")
+  if (b == "osborn") return("Osborn's 2024 race")
   yrs <- unique(stats::na.omit(d$base_sen_year))
   if (length(yrs) == 1) paste(yrs, "Senate") else "the last Senate race"
 }
@@ -71,7 +86,8 @@ to_ind <- function(lab, ind = TRUE) if (isTRUE(ind)) sub("^D\\+", "I+", lab) els
 
 # --- Text -------------------------------------------------------------------------
 measure_title <- function(measure, state) {
-  what <- switch(measure, shift = "Margin shift", turnout = "Turnout change", m26 = "2026 margin")
+  what <- switch(measure, shift = "Margin shift", turnout = "Turnout change", m26 = "2026 margin",
+                 rshare = "Republican share change", relshift = "Shift against the state")
   if (state == "ALL") paste(what, "by county") else paste(STATE_NAMES[[state]], tolower(what))
 }
 measure_subtitle <- function(measure, b, d) {
@@ -81,9 +97,12 @@ measure_subtitle <- function(measure, b, d) {
                  else if (base == "the last Senate race") "Margin change last race to 2026"
                  else paste("Margin change", sub(" Senate", "", base), "to 2026"),
          turnout = paste("Votes cast against", base),
-         m26 = "Senate margin in points")
+         m26 = "Senate margin in points",
+         rshare = paste("Republican share of all votes, 2026 minus", base, "\u00b7 works for every challenger"),
+         relshift = paste("Margin shift since", base, "minus the state's own swing"))
 }
-legend_title <- function(measure) switch(measure, shift = "Shift", turnout = "Turnout", m26 = "Margin")
+legend_title <- function(measure) switch(measure, shift = "Shift", turnout = "Turnout", m26 = "Margin",
+                                         rshare = "R share", relshift = "Vs. state")
 
 plot_head <- function(title, subtitle, legend) {
   div(class = "plot-head",
@@ -105,6 +124,8 @@ headline_card <- function(d, state, b, min_votes, firm_only, include_ind = FALSE
                   if (!include_ind) "the four states with an independent challenger (ID MT NE SD)")
     if (length(left_out)) paste0("Leaves out ", paste(left_out, collapse = ", and "), ". Pick a state to see its notes.")
     else "Includes the independent races, where part of the shift is a change of candidate."
+  } else if (b == "osborn") {
+    "Compared with Dan Osborn's own 2024 race against Deb Fischer, so this is the same independent two years apart."
   } else STATE_NOTES[[state]]
   if (min_votes > 0 || firm_only)
     note <- paste(c(note, "Filters are on, so these numbers cover only the counties shown."), collapse = " ")
@@ -160,6 +181,37 @@ headline_card <- function(d, state, b, min_votes, firm_only, include_ind = FALSE
   ))
 }
 
+# Headline for the Republican share measure, which covers every state with a
+# baseline, the independent races and Arkansas included
+rshare_headline <- function(d, state, b, info = NULL) {
+  scope <- if (state == "ALL") "All states" else STATE_NAMES[[state]]
+  h <- d[is.finite(d$rshare), ]
+  if (nrow(h) == 0) return(card(class = "headline", card_body(h2(class = "headline-title", "No counties match"))))
+  rs_base <- 100 * sum(h$rs_base / 100 * h$tot_base) / sum(h$tot_base)
+  rs26 <- 100 * sum(h$r26) / sum(h$tot26)
+  ch <- rs26 - rs_base
+  n_fell <- sum(h$rshare < 0)
+  word <- if (ch < 0) "fell" else "rose"
+  lab <- function(x) paste0(formatC(abs(x), format = "f", digits = 1), " points")
+  card(class = "headline", card_body(
+    div(class = "headline-row",
+        div(class = "headline-main",
+            div(class = "headline-kicker", paste(scope, "against", baseline_label(b, d))),
+            h2(class = "headline-title", paste(if (state == "ALL") "Republican share" else paste(STATE_NAMES[[state]], "Republican share"),
+                                               word, lab(ch))),
+            p(class = "headline-note", sprintf(
+              "The Republican got %.1f%% of all votes in 2026, against %.1f%% in the baseline. This measure doesn't depend on who the challenger was, so it covers %s.",
+              rs26, rs_base, if (state == "ALL") "the independent races and Arkansas too" else "this race as is"))),
+        div(class = "stats",
+            stat_tile(make_scale(h$rshare, "rshare")$lab(stats::median(h$rshare)), "Median county change"),
+            stat_tile(sprintf("%s of %s", format(n_fell, big.mark = ","), format(nrow(h), big.mark = ",")),
+                      paste(if (state == "AK") "Districts" else "Counties", "where the R share fell")),
+            stat_tile(pct_lab(100 * (sum(h$tot26) / sum(h$tot_base) - 1)), "Votes cast against baseline"),
+            stat_tile(paste0(round(100 * sum(h$tot26[h$tier != "backup"]) / sum(h$tot26)), "%"),
+                      "Of votes from official sources"))),
+    p(class = "how-to", "How to read: the Republican's share of all votes, 2026 minus the baseline. Blue means the Republican lost share, red means gained.")))
+}
+
 # --- Map styling --------------------------------------------------------------------
 # One message restyles every county polygon: fill, opacity and tooltip.
 # arrows: NULL for a shaded map, or list(lat, lng) of county centroids (by fips
@@ -194,6 +246,8 @@ map_style <- function(counties, panel, d, v, sc, state, b, measure, arrows = NUL
       nm[has], "<br>",
       "2026 <b>", lab_margin(r$m26, ind), "</b> &middot; ", r$base_label, " <b>", base_txt, "</b><br>",
       "Shift <b>", lab_margin(r$shift, ind), "</b> &middot; Votes <b>", pct_lab(r$turnout), "</b><br>",
+      "R share <b>", sprintf("%.0f%%", r$rs26), "</b> (", ifelse(is.finite(r$rs_base), sprintf("%.0f%%", r$rs_base), "n/a"), " before)",
+      ifelse(is.finite(r$relshift), paste0(" &middot; vs. state <b>", lab_margin(r$relshift, ind), "</b>"), ""), "<br>",
       "<span class='tt-soft'>", TIER_LABEL[r$tier], ifelse(ind, " &middot; independent challenger", ""), "</span>")
   }
   out <- list(id = ids, fill = fill, op = op, label = lab, pending = any(pending & in_scope), arrows = NULL)
@@ -286,7 +340,7 @@ demo_fit_text <- function(d, var) {
   fit <- stats::lm(shift ~ x, data = data.frame(shift = d$shift, x = d[[var]]), weights = d$tot26)
   b <- unname(stats::coef(fit)[2]); r2 <- summary(fit)$r.squared
   per <- if (var == "income") "$10k" else "10 points"
-  b <- if (var == "income") b * 10000 else b * 10
+  b <- if (var == "income") b * 10000 else b * 10   # per $10k, or per 10 points
   sprintf("Each %s more goes with a %s point %s shift (vote-weighted, R\u00b2 = %.2f)",
           per, formatC(abs(b), format = "f", digits = 1), if (b >= 0) "bluer" else "redder", r2)
 }
