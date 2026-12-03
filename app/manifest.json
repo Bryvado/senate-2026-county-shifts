@@ -2635,6 +2635,9 @@
     }
   },
   "files": {
+    "data/ak_districts.rds": {
+      "checksum": "a28e386d9ad266a6cf68dcc15bab8ce3"
+    },
     "R/alaska.R": {
       "checksum": "f0e7adcab31a0fb1632491f2f3d5c698"
     },
@@ -2657,7 +2660,7 @@
       "checksum": "72cc0c6df1e9fe04811f027bec1f6926"
     },
     "data/panel.rds": {
-      "checksum": "9d2945b6a9ff3c46bc92ea7ce03c35ef"
+      "checksum": "e49b2a7bc744ea81858cd88bd41813d4"
     },
     "data/states.rds": {
       "checksum": "491fca5724583c460e1ee331050f0991"

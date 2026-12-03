@@ -120,6 +120,8 @@ for (v in demo_cols) if (!v %in% names(p)) p[[v]] <- NA_real_
 # --- Urban-rural class (optional, from 06_rucc.R) ----------------------------
 if (file.exists("data-raw/rucc.csv")) {
   rucc <- read_csv("data-raw/rucc.csv", col_types = cols(fips = "c", rucc = "i"))
+  # Oglala Lakota, SD is 46102 in the 2023 codes but 46113 in the election files
+  rucc <- bind_rows(rucc, transmute(filter(rucc, fips == "46102"), fips = "46113", rucc))
   p <- left_join(p, rucc, by = "fips")
 } else {
   message("data-raw/rucc.csv not found: urban-rural class left empty")
