@@ -3,7 +3,7 @@ AK,40,287214,official,AK Division of Elections precinct CSV (uploaded),40,2026-1
 AL,67,1679267,official,AL SOS precinct ZIP (uploaded),67,2026-12-03
 AR,75,888142,official,"AR SOS Tally ENR API (official flag, Nov 24; read via web reader)",75,2026-12-03
 CO,64,2693694,certified,"CO SOS Clarity ENR (Certified 64/64, Dec 1; read in browser)",64,2026-12-03
-DE,3,378424,certified,"MEDSL 2026-elections-official (de26.parquet, from state official results)",3,2026-12-03
+DE,3,378424,official,Delaware Dept. of Elections county results (Wilmington + rest of New Castle combined; matches MEDSL exactly),3,2026-12-03
 FL,67,8281789,official,FL DOS county TXT (uploaded),67,2026-12-03
 GA,159,4179282,backup,"usavote repo from Georgia Secretary of State (Nov. 7, 2026, 7:23 PM EST)",159,2026-12-03
 IA,99,1363371,certified,"Iowa SOS Clarity ENR (Official, certified 99/99; read in browser)",99,2026-12-03
