@@ -218,7 +218,7 @@ highlight_key <- function() {
 demo_plot <- function(d, var, label, homog) {
   d <- d[order(-d$tot26), ]
   x <- d[[var]]
-  fmt_x <- if (var == "income") function(t) paste0("$", format(t / 1000, big.mark = ","), "k")
+  fmt_x <- if (var == "income") function(t) paste0("$", trimws(format(t / 1000, big.mark = ",")), "k")
            else function(t) paste0(t, "%")
   cols <- if (homog) ifelse(is.na(d$homog_group), RWB$nodata, RWB$accent[1])
           else make_scale(d$shift, "shift")$col(d$shift)
