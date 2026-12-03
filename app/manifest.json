@@ -2636,7 +2636,7 @@
   },
   "files": {
     "app.R": {
-      "checksum": "88032984541c5960d2d2240e640784df"
+      "checksum": "608e5f09d013a2f0e9d47dfa3f0c7ab8"
     },
     "data/build_info.csv": {
       "checksum": "514130435fcb4a818aeff3600dec2563"
@@ -2645,13 +2645,13 @@
       "checksum": "72cc0c6df1e9fe04811f027bec1f6926"
     },
     "data/panel.rds": {
-      "checksum": "6230245eb5dcd01dbd547e1166f86eab"
+      "checksum": "9d2945b6a9ff3c46bc92ea7ce03c35ef"
     },
     "data/states.rds": {
       "checksum": "491fca5724583c460e1ee331050f0991"
     },
     "R/helpers.R": {
-      "checksum": "fec434514b419904fa315c94ce1ac890"
+      "checksum": "c3fc55aed8e4ed25676789a5b63f4df5"
     },
     "R/theme_rwb.R": {
       "checksum": "532a7cf6f39e4730a5ca406aea0f4497"
