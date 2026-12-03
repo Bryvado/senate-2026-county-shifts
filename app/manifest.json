@@ -2636,7 +2636,7 @@
   },
   "files": {
     "app.R": {
-      "checksum": "ed8c1f9239618c69766460dc05277fb3"
+      "checksum": "913e88d55ab0e86c2e9545c2cf74bb79"
     },
     "data/build_info.csv": {
       "checksum": "514130435fcb4a818aeff3600dec2563"
@@ -2651,7 +2651,7 @@
       "checksum": "491fca5724583c460e1ee331050f0991"
     },
     "R/helpers.R": {
-      "checksum": "3889d2f1fbec4bf94d346ef9d5be387d"
+      "checksum": "9cf4f5411ba89b4b0e3852ce866f32d0"
     },
     "R/theme_rwb.R": {
       "checksum": "ca88df72c3701b243120c85bcf7717c7"
@@ -2660,10 +2660,10 @@
       "checksum": "2fca9cfbb9a7cfa82c967f16de7afcae"
     },
     "www/app.css": {
-      "checksum": "1ac1e5d757d590709b87e48495654bc4"
+      "checksum": "c9c139b4692b545909e44064c1eea6e5"
     },
     "www/restyle.js": {
-      "checksum": "9e12dfa125df8de94a7c03e7aa2208e6"
+      "checksum": "3f0161166ff6720ea739044311108b2e"
     }
   },
   "users": null

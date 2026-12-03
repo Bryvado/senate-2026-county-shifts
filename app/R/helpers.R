@@ -162,7 +162,11 @@ headline_card <- function(d, state, b, min_votes, firm_only, include_ind = FALSE
 
 # --- Map styling --------------------------------------------------------------------
 # One message restyles every county polygon: fill, opacity and tooltip.
-map_style <- function(counties, panel, d, v, sc, state, b, measure) {
+# arrows: NULL for a shaded map, or list(lat, lng) of county centroids (by fips
+# order of `counties`) to draw NYT-style shift arrows: length for the size of
+# the shift, leaning left and blue toward the challenger, right and red toward
+# the Republican. The counties then draw in a flat tint under the arrows.
+map_style <- function(counties, panel, d, v, sc, state, b, measure, arrows = NULL) {
   ids <- counties$fips
   i <- match(ids, d$fips)
   in_scope <- if (state == "ALL") rep(TRUE, length(ids)) else counties$state == state
@@ -192,7 +196,36 @@ map_style <- function(counties, panel, d, v, sc, state, b, measure) {
       "Shift <b>", lab_margin(r$shift, ind), "</b> &middot; Votes <b>", pct_lab(r$turnout), "</b><br>",
       "<span class='tt-soft'>", TIER_LABEL[r$tier], ifelse(ind, " &middot; independent challenger", ""), "</span>")
   }
-  list(id = ids, fill = fill, op = op, label = lab, pending = any(pending & in_scope))
+  out <- list(id = ids, fill = fill, op = op, label = lab, pending = any(pending & in_scope), arrows = NULL)
+  if (!is.null(arrows)) {
+    out$fill[has] <- RWB$mid
+    out$op[has] <- ifelse(in_scope[has], 0.9, 0.12)
+    sh <- rep(NA_real_, length(ids)); sh[has] <- d$shift[i[has]]
+    keep <- has & in_scope & is.finite(sh)
+    ind_ch <- rep(FALSE, length(ids)); ind_ch[has] <- d$challenger_type[i[has]] == "IND"
+    out$arrows <- list(lat = arrows$lat[keep], lng = arrows$lng[keep], v = round(sh[keep], 2),
+                       max = sc_arrow_max(sh[keep]),
+                       col_pos = RWB$dem, col_neg = RWB$rep)
+  }
+  out
+}
+
+# Arrow length tops out at the 98th percentile of |shift|, like the color scale
+sc_arrow_max <- function(v) rwb_lim(v)[2]
+
+arrow_key <- function(max_shift, ind = FALSE) {
+  arrow_svg <- function(dir, col) {
+    x2 <- if (dir > 0) 4 else 30; x1 <- if (dir > 0) 30 else 4
+    htmltools::HTML(sprintf(
+      '<svg width="34" height="16" viewBox="0 0 34 16" aria-hidden="true"><g stroke="%s" stroke-width="1.8" fill="none" stroke-linecap="round"><line x1="%d" y1="14" x2="%d" y2="3"/><polyline points="%s"/></g></svg>',
+      col, x1, x2, if (dir > 0) "4,8 4,3 9,3" else "25,3 30,3 30,8"))
+  }
+  htmltools::div(
+    class = "rwb-legend arrow-key",
+    htmltools::span(class = "rwb-legend-title", "Shift"),
+    arrow_svg(1, RWB$dem), htmltools::span(if (ind) "Toward the independent" else "Toward the challenger"),
+    arrow_svg(-1, RWB$rep), htmltools::span("Toward the Republican"),
+    htmltools::span(class = "tt-soft", sprintf("Longest arrow = %s points or more", round(max_shift))))
 }
 
 # --- Then vs. now scatter -------------------------------------------------------------

@@ -20,6 +20,11 @@ build_info <- read.csv("data/build_info.csv", stringsAsFactors = FALSE)
 
 race_states <- sort(unique(panel$state))
 counties <- counties[counties$state %in% race_states, ]
+# Centroids for the shift arrows (a point inside each county)
+s2_was <- suppressMessages(sf::sf_use_s2(FALSE))
+centroids <- suppressWarnings(st_coordinates(st_point_on_surface(st_geometry(counties))))
+invisible(suppressMessages(sf::sf_use_s2(s2_was)))
+county_pts <- list(lat = centroids[, 2], lng = centroids[, 1])
 state_bbox <- lapply(split(counties, counties$state), function(s) as.numeric(st_bbox(s)))
 has_demo <- !all(is.na(panel$hisp_cvap))
 
@@ -80,6 +85,8 @@ ui <- page_sidebar(
     ),
     conditionalPanel(
       "input.tabs === 'Map'",
+      radioButtons("map_style", "Map style",
+                   c("Shaded counties" = "fill", "Shift arrows" = "arrows")),
       selectInput("basemap", "Basemap", basemap_choices, selected = "light_nolabels")
     ),
     conditionalPanel(
@@ -186,7 +193,8 @@ server <- function(input, output, session) {
 
   observe({
     d <- filtered(); sc <- scale(); v <- measure_values()
-    msg <- map_style(counties, panel, d, v, sc, input$state, input$baseline, input$measure)
+    msg <- map_style(counties, panel, d, v, sc, input$state, input$baseline, input$measure,
+                     arrows = if (identical(input$map_style, "arrows")) county_pts)
     session$sendCustomMessage("rwb-restyle", msg)
   })
 
@@ -214,6 +222,12 @@ server <- function(input, output, session) {
     any(build_info$units[build_info$state %in% st] < build_info$expected_units[build_info$state %in% st])
   })
   output$map_head <- renderUI({
+    if (identical(input$map_style, "arrows")) {
+      d <- filtered()
+      return(plot_head(paste(if (input$state == "ALL") "Shift arrows by county" else paste(STATE_NAMES[[input$state]], "shift arrows")),
+                       paste(measure_subtitle("shift", input$baseline, d), "\u00b7 arrows always show the margin shift"),
+                       arrow_key(sc_arrow_max(d$shift), ind = ind_view())))
+    }
     plot_head(measure_title(input$measure, input$state),
               measure_subtitle(input$measure, input$baseline, filtered()),
               legend_strip(scale(), legend_title(input$measure),
