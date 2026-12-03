@@ -2901,12 +2901,12 @@ CO,Yuma,08125,Bob Chew,FWD,OTHER,107,"CO SOS Clarity ENR (Certified 64/64, Dec 1
 CO,Yuma,08125,Blake Huber,LBR,OTHER,52,"CO SOS Clarity ENR (Certified 64/64, Dec 1; read in browser)",official_certified
 CO,Yuma,08125,Adam Withrow,UNI,OTHER,5,"CO SOS Clarity ENR (Certified 64/64, Dec 1; read in browser)",official_certified
 CO,Yuma,08125,Christopher Baum,APV,OTHER,4,"CO SOS Clarity ENR (Certified 64/64, Dec 1; read in browser)",official_certified
-DE,Kent,10001,Chris Coons,DEMOCRAT,DEM,36437,"MEDSL 2026-elections-official (de26.parquet, from state official results)",medsl_official
-DE,Kent,10001,"Michael ""Dr Mike"" Katz",REPUBLICAN,REP,27023,"MEDSL 2026-elections-official (de26.parquet, from state official results)",medsl_official
-DE,New Castle,10003,Chris Coons,DEMOCRAT,DEM,144910,"MEDSL 2026-elections-official (de26.parquet, from state official results)",medsl_official
-DE,New Castle,10003,"Michael ""Dr Mike"" Katz",REPUBLICAN,REP,54919,"MEDSL 2026-elections-official (de26.parquet, from state official results)",medsl_official
-DE,Sussex,10005,Chris Coons,DEMOCRAT,DEM,59240,"MEDSL 2026-elections-official (de26.parquet, from state official results)",medsl_official
-DE,Sussex,10005,"Michael ""Dr Mike"" Katz",REPUBLICAN,REP,55895,"MEDSL 2026-elections-official (de26.parquet, from state official results)",medsl_official
+DE,Kent,10001,Chris Coons,DEM,DEM,36437,Delaware Dept. of Elections county results (Wilmington + rest of New Castle combined; matches MEDSL exactly),official
+DE,Kent,10001,"Michael ""Dr. Mike"" Katz",REP,REP,27023,Delaware Dept. of Elections county results (Wilmington + rest of New Castle combined; matches MEDSL exactly),official
+DE,New Castle,10003,Chris Coons,DEM,DEM,144910,Delaware Dept. of Elections county results (Wilmington + rest of New Castle combined; matches MEDSL exactly),official
+DE,New Castle,10003,"Michael ""Dr. Mike"" Katz",REP,REP,54919,Delaware Dept. of Elections county results (Wilmington + rest of New Castle combined; matches MEDSL exactly),official
+DE,Sussex,10005,Chris Coons,DEM,DEM,59240,Delaware Dept. of Elections county results (Wilmington + rest of New Castle combined; matches MEDSL exactly),official
+DE,Sussex,10005,"Michael ""Dr. Mike"" Katz",REP,REP,55895,Delaware Dept. of Elections county results (Wilmington + rest of New Castle combined; matches MEDSL exactly),official
 FL,Alachua,12001,Angie Nixon,DEM,DEM,69813,FL DOS county TXT (uploaded),official
 FL,Alachua,12001,Ashley Moody,REP,REP,34835,FL DOS county TXT (uploaded),official
 FL,Alachua,12001,Neil Gillespie,NPA,OTHER,983,FL DOS county TXT (uploaded),official

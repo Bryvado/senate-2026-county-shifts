@@ -1,0 +1,7 @@
+county,candidate,party,votes,wilmington_part,rest_of_new_castle_part,source,status
+New Castle,Chris Coons,DEM,144910,18123,126787,Delaware Department of Elections county results file uploaded by Bryson (raw/delaware_county_results_2026_general.txt),official; New Castle = Wilmington + Rest of New Castle
+New Castle,"Michael ""Dr. Mike"" Katz",REP,54919,2044,52875,Delaware Department of Elections county results file uploaded by Bryson (raw/delaware_county_results_2026_general.txt),official; New Castle = Wilmington + Rest of New Castle
+Kent,Chris Coons,DEM,36437,,,Delaware Department of Elections county results file uploaded by Bryson (raw/delaware_county_results_2026_general.txt),official
+Kent,"Michael ""Dr. Mike"" Katz",REP,27023,,,Delaware Department of Elections county results file uploaded by Bryson (raw/delaware_county_results_2026_general.txt),official
+Sussex,Chris Coons,DEM,59240,,,Delaware Department of Elections county results file uploaded by Bryson (raw/delaware_county_results_2026_general.txt),official
+Sussex,"Michael ""Dr. Mike"" Katz",REP,55895,,,Delaware Department of Elections county results file uploaded by Bryson (raw/delaware_county_results_2026_general.txt),official
