@@ -1,0 +1,279 @@
+County with Wilmington
+U.S. Senator
+Candidate Name	Party Name	Wilmington	Rest of New Castle	Kent	Sussex	State	Percentage
+CHRIS COONS	Democratic Party	18123	126787	36437	59240	240587	63.58
+MICHAEL "DR. MIKE" KATZ	Republican Party	2044	52875	27023	55895	137837	36.42
+Representative In Congress
+Candidate Name	Party Name	Wilmington	Rest of New Castle	Kent	Sussex	State	Percentage
+SARAH MCBRIDE	Democratic Party	18054	127662	36823	61148	243687	64.35
+JOSEPH "DR. JOE" ARMINIO	Republican Party	2014	51644	26565	54793	135016	35.65
+Attorney General
+Candidate Name	Party Name	Wilmington	Rest of New Castle	Kent	Sussex	State	Percentage
+KATHY JENNINGS	Democratic Party	17951	126532	36358	59785	240626	63.63
+DAVID C. "DAVE" GRAHAM	Republican Party	2116	52448	27071	55881	137516	36.37
+Auditor of Accounts
+Candidate Name	Party Name	Wilmington	Rest of New Castle	Kent	Sussex	State	Percentage
+LYDIA YORK	Democratic Party	17067	119356	34969	56293	227685	60.4
+APRIL CALLAWAY	Republican Party	1824	48851	25427	54826	130928	34.73
+AUSTIN CASSIDY	Independent Party of Delaware	1033	10256	2896	4195	18380	4.88
+State Treasurer
+Candidate Name	Party Name	Wilmington	Rest of New Castle	Kent	Sussex	State	Percentage
+TED LAUZEN	Democratic Party	17782	123375	36205	58417	235779	62.44
+MICHAEL RAMONE	Republican Party	2224	55485	27087	57016	141812	37.56
+State Senator District 1
+Candidate Name	Party Name	Wilmington	Rest of New Castle	Kent	Sussex	State	Percentage
+DAN CRUCE	Democratic Party	6199	8368	0	0	14567	76.29
+HILDI BACHTLE	Republican Party	827	2733	0	0	3560	18.64
+STEVEN WASHINGTON	Independent Party of Delaware	398	569	0	0	967	5.06
+State Senator District 5
+Candidate Name	Party Name	Wilmington	Rest of New Castle	Kent	Sussex	State	Percentage
+SHAY FRISBY	Democratic Party	0	12280	0	0	12280	68.62
+BRENT BURDGE	Republican Party	0	4823	0	0	4823	26.95
+CAROLYN FRANK	Independent Party of Delaware	0	792	0	0	792	4.43
+State Senator District 7
+Candidate Name	Party Name	Wilmington	Rest of New Castle	Kent	Sussex	State	Percentage
+SPIROS MANTZAVINOS	Democratic Party	0	10141	0	0	10141	67.27
+CHRIS ROWE	Republican Party	0	4935	0	0	4935	32.73
+State Senator District 8
+Candidate Name	Party Name	Wilmington	Rest of New Castle	Kent	Sussex	State	Percentage
+MARA GORMAN	Democratic Party	0	9547	0	0	9547	66.4
+SHANE CAVANAUGH	Republican Party	0	4831	0	0	4831	33.6
+State Senator District 9
+Candidate Name	Party Name	Wilmington	Rest of New Castle	Kent	Sussex	State	Percentage
+JACK WALSH	Democratic Party	0	10073	0	0	10073	100
+State Senator District 12
+Candidate Name	Party Name	Wilmington	Rest of New Castle	Kent	Sussex	State	Percentage
+NICOLE POORE	Democratic Party	0	14514	0	0	14514	72.48
+MARK ESPOSITO	Republican Party	0	5510	0	0	5510	27.52
+State Senator District 13
+Candidate Name	Party Name	Wilmington	Rest of New Castle	Kent	Sussex	State	Percentage
+MARIE PINKNEY	Democratic Party	0	12325	0	0	12325	100
+State Senator District 14
+Candidate Name	Party Name	Wilmington	Rest of New Castle	Kent	Sussex	State	Percentage
+KYRA L. HOFFNER	Democratic Party	0	4099	8151	0	12250	62.17
+MARK PUGH	Republican Party	0	3285	4170	0	7455	37.83
+State Senator District 15
+Candidate Name	Party Name	Wilmington	Rest of New Castle	Kent	Sussex	State	Percentage
+NISHA LODHAVIA	Democratic Party	0	0	7828	0	7828	43.22
+EMILY A. THOMPSON	Republican Party	0	0	10286	0	10286	56.78
+State Senator District 19
+Candidate Name	Party Name	Wilmington	Rest of New Castle	Kent	Sussex	State	Percentage
+BRIAN G. PETTYJOHN	Republican Party	0	0	0	13943	13943	100
+State Senator District 20
+Candidate Name	Party Name	Wilmington	Rest of New Castle	Kent	Sussex	State	Percentage
+HARRY S. GOLD	Democratic Party	0	0	0	12863	12863	43.52
+GERALD W. HOCKER	Republican Party	0	0	0	16694	16694	56.48
+State Representative District 1
+Candidate Name	Party Name	Wilmington	Rest of New Castle	Kent	Sussex	State	Percentage
+NNAMDI O. CHUKWUOCHA	Democratic Party	6459	691	0	0	7150	91.27
+LISA MCINNIS	Republican Party	584	100	0	0	684	8.73
+State Representative District 2
+Candidate Name	Party Name	Wilmington	Rest of New Castle	Kent	Sussex	State	Percentage
+MICHELLE H. BOOKER	Democratic Party	4146	764	0	0	4910	100
+State Representative District 3
+Candidate Name	Party Name	Wilmington	Rest of New Castle	Kent	Sussex	State	Percentage
+BRANDEN FLETCHER-DOMINGUEZ	Democratic Party	4363	0	0	0	4363	82.13
+SHAWN L. DOTTERY	Republican Party	543	0	0	0	543	10.22
+DEXTER "DIZZY" BLAND	Independent Party of Delaware	406	0	0	0	406	7.64
+State Representative District 4
+Candidate Name	Party Name	Wilmington	Rest of New Castle	Kent	Sussex	State	Percentage
+GREGG LINDNER	Democratic Party	0	0	0	8044	8044	51.22
+DAN ZITOFSKY	Republican Party	0	0	0	7661	7661	48.78
+State Representative District 5
+Candidate Name	Party Name	Wilmington	Rest of New Castle	Kent	Sussex	State	Percentage
+KENDRA JOHNSON	Democratic Party	0	6292	0	0	6292	100
+State Representative District 6
+Candidate Name	Party Name	Wilmington	Rest of New Castle	Kent	Sussex	State	Percentage
+RACHEL "RAE" KRANTZ	Democratic Party	0	7459	0	0	7459	73.04
+TANYA HETTLER	Republican Party	0	2753	0	0	2753	26.96
+State Representative District 7
+Candidate Name	Party Name	Wilmington	Rest of New Castle	Kent	Sussex	State	Percentage
+LARRY LAMBERT	Democratic Party	0	5956	0	0	5956	77.99
+SHANE STONEMAN	Republican Party	0	1681	0	0	1681	22.01
+State Representative District 8
+Candidate Name	Party Name	Wilmington	Rest of New Castle	Kent	Sussex	State	Percentage
+SHERAE'A "RAE" MOORE	Democratic Party	0	6763	0	0	6763	66.11
+GARY TAYLOR	Republican Party	0	3467	0	0	3467	33.89
+State Representative District 9
+Candidate Name	Party Name	Wilmington	Rest of New Castle	Kent	Sussex	State	Percentage
+AYANNA KHAN-FLOWERS	Democratic Party	0	8453	0	0	8453	64
+JAMAR MONEY	Republican Party	0	4754	0	0	4754	36
+State Representative District 10
+Candidate Name	Party Name	Wilmington	Rest of New Castle	Kent	Sussex	State	Percentage
+MELANIE ROSS LEVIN	Democratic Party	0	6826	0	0	6826	69.1
+DOLORES DUNLEAVY	Republican Party	0	3052	0	0	3052	30.9
+State Representative District 11
+Candidate Name	Party Name	Wilmington	Rest of New Castle	Kent	Sussex	State	Percentage
+TORI PARKER	Democratic Party	0	2103	1344	0	3447	38.69
+JEFFREY N. SPIEGELMAN	Republican Party	0	2348	3115	0	5463	61.31
+State Representative District 12
+Candidate Name	Party Name	Wilmington	Rest of New Castle	Kent	Sussex	State	Percentage
+KRISTA GRIFFITH	Democratic Party	2079	6845	0	0	8924	69.36
+STEVE PICKERING	Republican Party	505	3438	0	0	3943	30.64
+State Representative District 13
+Candidate Name	Party Name	Wilmington	Rest of New Castle	Kent	Sussex	State	Percentage
+DESHANNA U. NEAL	Democratic Party	180	5047	0	0	5227	100
+State Representative District 14
+Candidate Name	Party Name	Wilmington	Rest of New Castle	Kent	Sussex	State	Percentage
+CLAIRE SNYDER-HALL	Democratic Party	0	0	0	9566	9566	64.43
+MIKE SIMPLER	Republican Party	0	0	0	5281	5281	35.57
+State Representative District 15
+Candidate Name	Party Name	Wilmington	Rest of New Castle	Kent	Sussex	State	Percentage
+KAMELA T. SMITH	Democratic Party	0	7013	0	0	7013	100
+State Representative District 16
+Candidate Name	Party Name	Wilmington	Rest of New Castle	Kent	Sussex	State	Percentage
+PAMELA SALAAM	Democratic Party	561	5466	0	0	6027	84.89
+ENALA A. MWASHITETE	Republican Party	50	1023	0	0	1073	15.11
+State Representative District 17
+Candidate Name	Party Name	Wilmington	Rest of New Castle	Kent	Sussex	State	Percentage
+MELISSA MINOR BROWN	Democratic Party	0	5965	0	0	5965	100
+State Representative District 18
+Candidate Name	Party Name	Wilmington	Rest of New Castle	Kent	Sussex	State	Percentage
+SOPHIE PHILLIPS	Democratic Party	0	5889	0	0	5889	100
+State Representative District 19
+Candidate Name	Party Name	Wilmington	Rest of New Castle	Kent	Sussex	State	Percentage
+KIM WILLIAMS	Democratic Party	0	5443	0	0	5443	68.54
+JANYCE COLMERY	Republican Party	0	2498	0	0	2498	31.46
+State Representative District 20
+Candidate Name	Party Name	Wilmington	Rest of New Castle	Kent	Sussex	State	Percentage
+ALONNA BERRY	Democratic Party	0	0	0	8398	8398	56.07
+GENE DVORNICK	Republican Party	0	0	0	6580	6580	43.93
+State Representative District 21
+Candidate Name	Party Name	Wilmington	Rest of New Castle	Kent	Sussex	State	Percentage
+FRANK BURNS	Democratic Party	0	6694	0	0	6694	100
+State Representative District 22
+Candidate Name	Party Name	Wilmington	Rest of New Castle	Kent	Sussex	State	Percentage
+ALEX GREEN	Democratic Party	0	5497	0	0	5497	46.2
+MIKE SMITH	Republican Party	0	6402	0	0	6402	53.8
+State Representative District 23
+Candidate Name	Party Name	Wilmington	Rest of New Castle	Kent	Sussex	State	Percentage
+DAVE REDLAWSK	Democratic Party	0	6275	0	0	6275	100
+State Representative District 24
+Candidate Name	Party Name	Wilmington	Rest of New Castle	Kent	Sussex	State	Percentage
+ED OSIENSKI	Democratic Party	0	5055	0	0	5055	75.55
+STEPHEN P. ONDICH	Republican Party	0	1636	0	0	1636	24.45
+State Representative District 25
+Candidate Name	Party Name	Wilmington	Rest of New Castle	Kent	Sussex	State	Percentage
+CYNDIE ROMER	Democratic Party	0	5282	0	0	5282	100
+State Representative District 26
+Candidate Name	Party Name	Wilmington	Rest of New Castle	Kent	Sussex	State	Percentage
+MADINAH WILSON-ANTON	Democratic Party	0	5417	0	0	5417	100
+State Representative District 27
+Candidate Name	Party Name	Wilmington	Rest of New Castle	Kent	Sussex	State	Percentage
+ERIC MORRISON	Democratic Party	0	6395	0	0	6395	61.84
+MARY "PENNY" KUBIN	Republican Party	0	3947	0	0	3947	38.16
+State Representative District 28
+Candidate Name	Party Name	Wilmington	Rest of New Castle	Kent	Sussex	State	Percentage
+TYEISHA "TYE" GRIER	Democratic Party	0	33	5657	0	5690	100
+State Representative District 29
+Candidate Name	Party Name	Wilmington	Rest of New Castle	Kent	Sussex	State	Percentage
+WILLIAM BUSH	Democratic Party	0	0	8197	0	8197	100
+State Representative District 30
+Candidate Name	Party Name	Wilmington	Rest of New Castle	Kent	Sussex	State	Percentage
+WM SHANNON MORRIS	Republican Party	0	0	6280	0	6280	100
+State Representative District 31
+Candidate Name	Party Name	Wilmington	Rest of New Castle	Kent	Sussex	State	Percentage
+SEAN M. LYNN	Democratic Party	0	0	5151	0	5151	76.87
+ANTON BROGDEN	Republican Party	0	0	1550	0	1550	23.13
+State Representative District 32
+Candidate Name	Party Name	Wilmington	Rest of New Castle	Kent	Sussex	State	Percentage
+KERRI EVELYN HARRIS	Democratic Party	0	0	4210	0	4210	100
+State Representative District 33
+Candidate Name	Party Name	Wilmington	Rest of New Castle	Kent	Sussex	State	Percentage
+JOSHUA PENNINGTON	Democratic Party	0	0	4124	0	4124	45.49
+MORGAN HUDSON	Republican Party	0	0	4942	0	4942	54.51
+State Representative District 34
+Candidate Name	Party Name	Wilmington	Rest of New Castle	Kent	Sussex	State	Percentage
+ANNIE NORMAN	Democratic Party	0	0	4908	0	4908	50.78
+LYNDON D. YEARICK	Republican Party	0	0	4758	0	4758	49.22
+State Representative District 35
+Candidate Name	Party Name	Wilmington	Rest of New Castle	Kent	Sussex	State	Percentage
+JESSE R. VANDERWENDE	Republican Party	0	0	0	5450	5450	100
+State Representative District 36
+Candidate Name	Party Name	Wilmington	Rest of New Castle	Kent	Sussex	State	Percentage
+ANDREW "ANDY" GORLICH	Democratic Party	0	0	0	4470	4470	46.12
+BRYAN WILLIAM SHUPE	Republican Party	0	0	0	5223	5223	53.88
+State Representative District 37
+Candidate Name	Party Name	Wilmington	Rest of New Castle	Kent	Sussex	State	Percentage
+VALERIE JONES GILTNER	Republican Party	0	0	0	5425	5425	100
+State Representative District 38
+Candidate Name	Party Name	Wilmington	Rest of New Castle	Kent	Sussex	State	Percentage
+MAUREEN MADDEN	Democratic Party	0	0	0	8071	8071	45.15
+CARLIE CAREY	Republican Party	0	0	0	9806	9806	54.85
+State Representative District 39
+Candidate Name	Party Name	Wilmington	Rest of New Castle	Kent	Sussex	State	Percentage
+DANIEL B. SHORT	Republican Party	0	0	0	4400	4400	100
+State Representative District 40
+Candidate Name	Party Name	Wilmington	Rest of New Castle	Kent	Sussex	State	Percentage
+TIMOTHY DALE DUKES	Republican Party	0	0	0	5350	5350	100
+State Representative District 41
+Candidate Name	Party Name	Wilmington	Rest of New Castle	Kent	Sussex	State	Percentage
+RYAN STUCKEY	Democratic Party	0	0	0	5444	5444	46.85
+JOHN ATKINS	Republican Party	0	0	0	6176	6176	53.15
+New Castle County Recorder of Deeds
+Candidate Name	Party Name	Wilmington	Rest of New Castle	Kent	Sussex	State	Percentage
+DAVID TACKETT	Democratic Party	18399	137297	0	0	155696	100
+New Castle County Register of Wills
+Candidate Name	Party Name	Wilmington	Rest of New Castle	Kent	Sussex	State	Percentage
+CIRO POPPITI	Democratic Party	18466	137809	0	0	156275	100
+New Castle County Sheriff
+Candidate Name	Party Name	Wilmington	Rest of New Castle	Kent	Sussex	State	Percentage
+SCOTT PHILLIPS	Democratic Party	18388	137071	0	0	155459	100
+New Castle County Council District 1
+Candidate Name	Party Name	Wilmington	Rest of New Castle	Kent	Sussex	State	Percentage
+BRANDON TOOLE	Democratic Party	0	10719	0	0	10719	100
+New Castle County Council District 2
+Candidate Name	Party Name	Wilmington	Rest of New Castle	Kent	Sussex	State	Percentage
+DEE DURHAM	Democratic Party	0	14228	0	0	14228	66.98
+JAMIE COLLINS	Republican Party	0	7013	0	0	7013	33.02
+New Castle County Council District 3
+Candidate Name	Party Name	Wilmington	Rest of New Castle	Kent	Sussex	State	Percentage
+KIRA ALEJANDRO	Democratic Party	0	13121	0	0	13121	63.36
+MELISSA S. BRAYMAN	Republican Party	0	7589	0	0	7589	36.64
+New Castle County Council District 4
+Candidate Name	Party Name	Wilmington	Rest of New Castle	Kent	Sussex	State	Percentage
+JASON HOOVER	Democratic Party	12819	743	0	0	13562	100
+New Castle County Council District 5
+Candidate Name	Party Name	Wilmington	Rest of New Castle	Kent	Sussex	State	Percentage
+VALERIE GEORGE	Democratic Party	0	10925	0	0	10925	100
+New Castle County Council District 6
+Candidate Name	Party Name	Wilmington	Rest of New Castle	Kent	Sussex	State	Percentage
+DAVID CARTER	Democratic Party	0	13024	0	0	13024	64.22
+ALISON T. GIBBS	Republican Party	0	7255	0	0	7255	35.78
+Kent County Recorder of Deeds
+Candidate Name	Party Name	Wilmington	Rest of New Castle	Kent	Sussex	State	Percentage
+RAMONA BRACY	Democratic Party	0	0	36257	0	36257	57.39
+EUGENIA THORNTON	Republican Party	0	0	26915	0	26915	42.61
+Kent County Sheriff
+Candidate Name	Party Name	Wilmington	Rest of New Castle	Kent	Sussex	State	Percentage
+NORMAN R. BARLOW	Republican Party	0	0	35223	0	35223	100
+Kent County Levy Court At-Large
+Candidate Name	Party Name	Wilmington	Rest of New Castle	Kent	Sussex	State	Percentage
+TERRY L. PEPPER	Democratic Party	0	0	38882	0	38882	61.39
+FRANK E. COLEMAN	Republican Party	0	0	24457	0	24457	38.61
+Kent County Levy Court District 2
+Candidate Name	Party Name	Wilmington	Rest of New Castle	Kent	Sussex	State	Percentage
+JEFF HALL	Democratic Party	0	0	6880	0	6880	100
+Kent County Levy Court District 4
+Candidate Name	Party Name	Wilmington	Rest of New Castle	Kent	Sussex	State	Percentage
+ROBERT "BOBBY" SCOTT	Republican Party	0	0	7183	0	7183	100
+Kent County Levy Court District 6
+Candidate Name	Party Name	Wilmington	Rest of New Castle	Kent	Sussex	State	Percentage
+PAUL HERTZ	Republican Party	0	0	7939	0	7939	100
+Sussex County Recorder of Deeds
+Candidate Name	Party Name	Wilmington	Rest of New Castle	Kent	Sussex	State	Percentage
+ALEXANDRA REED BAKER	Republican Party	0	0	0	69521	69521	100
+Sussex County Register of Wills
+Candidate Name	Party Name	Wilmington	Rest of New Castle	Kent	Sussex	State	Percentage
+GREG FULLER	Republican Party	0	0	0	69819	69819	100
+Sussex County Sheriff
+Candidate Name	Party Name	Wilmington	Rest of New Castle	Kent	Sussex	State	Percentage
+ROBERT T. LEE	Republican Party	0	0	0	69433	69433	100
+Sussex County Council District 4
+Candidate Name	Party Name	Wilmington	Rest of New Castle	Kent	Sussex	State	Percentage
+JUSTINE CUCCIA	Democratic Party	0	0	0	12995	12995	44.5
+DOUGLAS B. HUDSON	Republican Party	0	0	0	16206	16206	55.5
+Sussex County Council District 5
+Candidate Name	Party Name	Wilmington	Rest of New Castle	Kent	Sussex	State	Percentage
+JILL HICKS	Democratic Party	0	0	0	11256	11256	51.36
+JOHN L. RIELEY	Republican Party	0	0	0	10660	10660	48.64

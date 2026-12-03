@@ -15,8 +15,8 @@ Researched 2026-11-24 (three weeks after the Nov 3 election). Towns, parishes, A
 
 | Source quality | States |
 |---|---|
-| Official file, certified or final | CO (certified Dec 1†), IA (certified†), FL, MA (towns), ME, MI, NC (post-canvass Nov 30), NJ (certified Dec 2*), RI (official Nov 25*, towns rolled up to counties), WY |
-| MIT MEDSL official precinct files | DE, ID, LA |
+| Official file, certified or final | DE (state county file from Bryson, Wilmington folded into New Castle; same numbers as MEDSL), CO (certified Dec 1†), IA (certified†), FL, MA (towns), ME, MI, NC (post-canvass Nov 30), NJ (certified Dec 2*), RI (official Nov 25*, towns rolled up to counties), WY |
+| MIT MEDSL official precinct files | ID, LA |
 | Official but pre-certification | AK (House districts), AL, AR (Nov 24*), KY**, MT, NE, NH, OR (Dec 3*), TN**, WV |
 | OpenElections (third-party) | MN, OK, SC, SD; MS (all 82 counties, read from official PDFs) |
 | usavote repo (third-party, from state feeds, unofficial) | GA (Nov 7), KS (Nov 6, no provisionals), NM (Nov 6), VA (Nov 19) |
@@ -156,7 +156,7 @@ Researched 2026-11-24 (three weeks after the Nov 3 election). Towns, parishes, A
 - **Dem/Rep/Total present?:** Yes once posted (by party)
 - **Registration link + date:** https://elections.il.gov/VotingAndRegistrationSystems/RegistrationCounts.aspx (copy seen dated 6/6/2025, likely stale); no party registration
 - **Backup source:** None verified (pushbuild has no IL Senate rows)
-- **Files in project data folder:** data/2026_senate/IL/IL_2026_US_Senate_county_from_clerks.csv (14 of 102 counties: Bond, Cook, DeKalb, DuPage, Grundy, Kane, LaSalle, Macoupin, Madison, McHenry, Montgomery, Rock Island, St. Clair, Tazewell); IL_2026_US_Senate_cook_parts.csv (suburban Cook + Chicago); margin-only file for all 102
+- **Files in project data folder:** data/2026_senate/IL/IL_2026_US_Senate_county_from_clerks.csv (24 of 102 counties, ~84% of statewide vote; source_url per row); raw uploads in IL/raw/uploads_dec3/; IL_2026_US_Senate_cook_parts.csv; margin-only file for all 102
 - **Notes:** PASS 3 (Dec 3): 9 counties from county clerk canvass/summary reports (Bond, DeKalb, Grundy, Kane, LaSalle, Montgomery, Rock Island, St. Clair, Tazewell), read via web reader; each checks against the pasted margins (LaSalle differs: official count 1,170 votes higher). Chicago city (unofficial Nov 17) obtained but suburban Cook not, so no Cook row. 93 counties still missing. PASS 2 (Dec 3): ISBE still shows no 2026 general totals; county clerk sites blocked. Only partial lead: Chicago Board unofficial summary (Stratton 675,842 / Tracy 93,434). IL is the one state with no county vote counts. PASTED: 102 counties with margin points and total votes only, no candidate votes; source not recorded (if it came from NYT/AP, do not reuse). Not in combined vote file. Stratton (D) ~61%, Tracy (R) ~37% at 73% counted. ISBE rows are election authorities (e.g., Chicago separate from Cook); merge into counties.
 
 ### KS (Regular)

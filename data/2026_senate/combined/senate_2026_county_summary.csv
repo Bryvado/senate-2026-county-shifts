@@ -246,9 +246,9 @@ CO,Teller,08119,4817,8473,0,513,13803,"CO SOS Clarity ENR (Certified 64/64, Dec 
 CO,Washington,08121,355,1829,0,92,2276,"CO SOS Clarity ENR (Certified 64/64, Dec 1; read in browser)",official_certified,0.1625
 CO,Weld,08123,68938,73312,0,7638,149888,"CO SOS Clarity ENR (Certified 64/64, Dec 1; read in browser)",official_certified,0.4846
 CO,Yuma,08125,789,2797,0,168,3754,"CO SOS Clarity ENR (Certified 64/64, Dec 1; read in browser)",official_certified,0.22
-DE,Kent,10001,36437,27023,0,0,63460,"MEDSL 2026-elections-official (de26.parquet, from state official results)",medsl_official,0.5742
-DE,New Castle,10003,144910,54919,0,0,199829,"MEDSL 2026-elections-official (de26.parquet, from state official results)",medsl_official,0.7252
-DE,Sussex,10005,59240,55895,0,0,115135,"MEDSL 2026-elections-official (de26.parquet, from state official results)",medsl_official,0.5145
+DE,Kent,10001,36437,27023,0,0,63460,Delaware Dept. of Elections county results (Wilmington + rest of New Castle combined; matches MEDSL exactly),official,0.5742
+DE,New Castle,10003,144910,54919,0,0,199829,Delaware Dept. of Elections county results (Wilmington + rest of New Castle combined; matches MEDSL exactly),official,0.7252
+DE,Sussex,10005,59240,55895,0,0,115135,Delaware Dept. of Elections county results (Wilmington + rest of New Castle combined; matches MEDSL exactly),official,0.5145
 FL,Alachua,12001,69813,34835,0,983,105631,FL DOS county TXT (uploaded),official,0.6671
 FL,Baker,12003,1571,8171,0,84,9826,FL DOS county TXT (uploaded),official,0.1613
 FL,Bay,12005,20773,48770,0,805,70348,FL DOS county TXT (uploaded),official,0.2987

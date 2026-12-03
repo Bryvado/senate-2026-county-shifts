@@ -242,7 +242,7 @@ for st in ['mn', 'ok', 'sc', 'sd']:
         if x['office'] == 'U.S. Senate' and x['candidate'].lower() not in ('over votes', 'under votes', 'overvotes', 'undervotes', 'blank'):
             add(st.upper(), x['county'], x['candidate'], x['party'], x['votes'] or 0, 'OpenElections (third-party)', 'backup_openelections')
 # ---- MEDSL 2026-elections-official precinct parquet (ID, DE, LA)
-for st in ['id', 'de', 'la']:
+for st in ['id', 'la']:  # DE now from the state's own county file (identical numbers)
     df = pd.read_parquet(f"{S}/_medsl_2026_official/{st}26.parquet")
     df = df[df['office'] == 'US SENATE']
     df = df.assign(v=pd.to_numeric(df['votes'], errors='coerce').fillna(0))
@@ -263,7 +263,8 @@ for st, f, src, stype in [
         ('RI', 'RI/RI_2026_US_Senate_county_rollup_enhancedvoting_official.csv', 'RI Board of Elections results API (official, Nov 25; towns rolled up; read via web reader)', 'official_via_web_reader'),
         ('IL', 'IL/IL_2026_US_Senate_county_from_clerks.csv', 'IL county clerk / election authority results (web reader or browser; see source_url in IL file)', 'official_partial_state'),
         ('CO', 'CO/CO_2026_US_Senate_county_clarity_certified.csv', 'CO SOS Clarity ENR (Certified 64/64, Dec 1; read in browser)', 'official_certified'),
-        ('IA', 'IA/IA_2026_US_Senate_county_clarity_official.csv', 'Iowa SOS Clarity ENR (Official, certified 99/99; read in browser)', 'official_certified')]:
+        ('IA', 'IA/IA_2026_US_Senate_county_clarity_official.csv', 'Iowa SOS Clarity ENR (Official, certified 99/99; read in browser)', 'official_certified'),
+        ('DE', 'DE/DE_2026_US_Senate_county_official.csv', 'Delaware Dept. of Elections county results (Wilmington + rest of New Castle combined; matches MEDSL exactly)', 'official')]:
     for x in csv.DictReader(open(f"{S}/{f}")):
         add(st, x['county'], x['candidate'], x['party'], x['votes'], src, stype)
 # ---- usavote (third-party, built from state results feeds; county rows = [D, R, other, total])
