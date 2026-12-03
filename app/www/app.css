@@ -48,6 +48,7 @@ body { background: var(--paper); color: var(--ink); font-family: var(--sans); fo
 .plot-caption { font-size: 10px; color: var(--ink-soft); padding: var(--space-2) var(--space-3) 0; }
 
 /* Map */
+.leaflet-cartoLabels-pane { pointer-events: none; }
 .leaflet-container { background: var(--paper); font-family: var(--sans); }
 .rwb-tip { font-family: var(--sans); font-size: 12px; line-height: 16px; color: var(--ink); background: #fff;
            border: 1px solid var(--rule); border-radius: 2px; box-shadow: 0 1px 3px rgba(31,29,26,.12); }
