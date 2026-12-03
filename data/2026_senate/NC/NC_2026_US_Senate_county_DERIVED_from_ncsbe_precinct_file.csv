@@ -1,0 +1,401 @@
+county,candidate,party,votes
+ALAMANCE,Michael Dublin,GRE,614
+ALAMANCE,Michael Whatley,REP,28222
+ALAMANCE,Roy Cooper,DEM,38359
+ALAMANCE,Shannon W. Bray,LIB,998
+ALEXANDER,Michael Dublin,GRE,123
+ALEXANDER,Michael Whatley,REP,9425
+ALEXANDER,Roy Cooper,DEM,3734
+ALEXANDER,Shannon W. Bray,LIB,228
+ALLEGHANY,Michael Dublin,GRE,52
+ALLEGHANY,Michael Whatley,REP,2966
+ALLEGHANY,Roy Cooper,DEM,1591
+ALLEGHANY,Shannon W. Bray,LIB,96
+ANSON,Michael Dublin,GRE,65
+ANSON,Michael Whatley,REP,3503
+ANSON,Roy Cooper,DEM,4429
+ANSON,Shannon W. Bray,LIB,109
+ASHE,Michael Dublin,GRE,129
+ASHE,Michael Whatley,REP,6973
+ASHE,Roy Cooper,DEM,4479
+ASHE,Shannon W. Bray,LIB,231
+AVERY,Michael Dublin,GRE,70
+AVERY,Michael Whatley,REP,4461
+AVERY,Roy Cooper,DEM,2150
+AVERY,Shannon W. Bray,LIB,113
+BEAUFORT,Michael Dublin,GRE,158
+BEAUFORT,Michael Whatley,REP,11309
+BEAUFORT,Roy Cooper,DEM,8162
+BEAUFORT,Shannon W. Bray,LIB,324
+BERTIE,Michael Dublin,GRE,31
+BERTIE,Michael Whatley,REP,2368
+BERTIE,Roy Cooper,DEM,4262
+BERTIE,Shannon W. Bray,LIB,47
+BLADEN,Michael Dublin,GRE,134
+BLADEN,Michael Whatley,REP,6101
+BLADEN,Roy Cooper,DEM,5598
+BLADEN,Shannon W. Bray,LIB,182
+BRUNSWICK,Michael Dublin,GRE,692
+BRUNSWICK,Michael Whatley,REP,45106
+BRUNSWICK,Roy Cooper,DEM,39904
+BRUNSWICK,Shannon W. Bray,LIB,1277
+BUNCOMBE,Michael Dublin,GRE,1557
+BUNCOMBE,Michael Whatley,REP,33832
+BUNCOMBE,Roy Cooper,DEM,94675
+BUNCOMBE,Shannon W. Bray,LIB,1659
+BURKE,Michael Dublin,GRE,294
+BURKE,Michael Whatley,REP,17440
+BURKE,Roy Cooper,DEM,12032
+BURKE,Shannon W. Bray,LIB,444
+CABARRUS,Michael Dublin,GRE,828
+CABARRUS,Michael Whatley,REP,35015
+CABARRUS,Roy Cooper,DEM,50300
+CABARRUS,Shannon W. Bray,LIB,1167
+CALDWELL,Michael Dublin,GRE,266
+CALDWELL,Michael Whatley,REP,17545
+CALDWELL,Roy Cooper,DEM,9060
+CALDWELL,Shannon W. Bray,LIB,540
+CAMDEN,Michael Dublin,GRE,45
+CAMDEN,Michael Whatley,REP,2936
+CAMDEN,Roy Cooper,DEM,1429
+CAMDEN,Shannon W. Bray,LIB,116
+CARTERET,Michael Dublin,GRE,312
+CARTERET,Michael Whatley,REP,22099
+CARTERET,Roy Cooper,DEM,12200
+CARTERET,Shannon W. Bray,LIB,648
+CASWELL,Michael Dublin,GRE,77
+CASWELL,Michael Whatley,REP,4508
+CASWELL,Roy Cooper,DEM,4016
+CASWELL,Shannon W. Bray,LIB,122
+CATAWBA,Michael Dublin,GRE,520
+CATAWBA,Michael Whatley,REP,33960
+CATAWBA,Roy Cooper,DEM,24886
+CATAWBA,Shannon W. Bray,LIB,912
+CHATHAM,Michael Dublin,GRE,270
+CHATHAM,Michael Whatley,REP,14139
+CHATHAM,Roy Cooper,DEM,28322
+CHATHAM,Shannon W. Bray,LIB,467
+CHEROKEE,Michael Dublin,GRE,119
+CHEROKEE,Michael Whatley,REP,8645
+CHEROKEE,Roy Cooper,DEM,3378
+CHEROKEE,Shannon W. Bray,LIB,182
+CHOWAN,Michael Dublin,GRE,37
+CHOWAN,Michael Whatley,REP,3248
+CHOWAN,Roy Cooper,DEM,2596
+CHOWAN,Shannon W. Bray,LIB,73
+CLAY,Michael Dublin,GRE,42
+CLAY,Michael Whatley,REP,3794
+CLAY,Roy Cooper,DEM,1849
+CLAY,Shannon W. Bray,LIB,70
+CLEVELAND,Michael Dublin,GRE,286
+CLEVELAND,Michael Whatley,REP,19276
+CLEVELAND,Roy Cooper,DEM,14673
+CLEVELAND,Shannon W. Bray,LIB,461
+COLUMBUS,Michael Dublin,GRE,124
+COLUMBUS,Michael Whatley,REP,9479
+COLUMBUS,Roy Cooper,DEM,7192
+COLUMBUS,Shannon W. Bray,LIB,223
+CRAVEN,Michael Dublin,GRE,354
+CRAVEN,Michael Whatley,REP,21238
+CRAVEN,Roy Cooper,DEM,19765
+CRAVEN,Shannon W. Bray,LIB,679
+CUMBERLAND,Michael Dublin,GRE,992
+CUMBERLAND,Michael Whatley,REP,29873
+CUMBERLAND,Roy Cooper,DEM,63592
+CUMBERLAND,Shannon W. Bray,LIB,1253
+CURRITUCK,Michael Dublin,GRE,120
+CURRITUCK,Michael Whatley,REP,8300
+CURRITUCK,Roy Cooper,DEM,4138
+CURRITUCK,Shannon W. Bray,LIB,206
+DARE,Michael Dublin,GRE,174
+DARE,Michael Whatley,REP,9456
+DARE,Roy Cooper,DEM,9228
+DARE,Shannon W. Bray,LIB,309
+DAVIDSON,Michael Dublin,GRE,601
+DAVIDSON,Michael Whatley,REP,36434
+DAVIDSON,Roy Cooper,DEM,22991
+DAVIDSON,Shannon W. Bray,LIB,944
+DAVIE,Michael Dublin,GRE,144
+DAVIE,Michael Whatley,REP,11371
+DAVIE,Roy Cooper,DEM,6699
+DAVIE,Shannon W. Bray,LIB,280
+DUPLIN,Michael Dublin,GRE,166
+DUPLIN,Michael Whatley,REP,8742
+DUPLIN,Roy Cooper,DEM,6993
+DUPLIN,Shannon W. Bray,LIB,222
+DURHAM,Michael Dublin,GRE,1125
+DURHAM,Michael Whatley,REP,17264
+DURHAM,Roy Cooper,DEM,132002
+DURHAM,Shannon W. Bray,LIB,1199
+EDGECOMBE,Michael Dublin,GRE,128
+EDGECOMBE,Michael Whatley,REP,5323
+EDGECOMBE,Roy Cooper,DEM,12453
+EDGECOMBE,Shannon W. Bray,LIB,166
+FORSYTH,Michael Dublin,GRE,1344
+FORSYTH,Michael Whatley,REP,47781
+FORSYTH,Roy Cooper,DEM,102553
+FORSYTH,Shannon W. Bray,LIB,2100
+FRANKLIN,Michael Dublin,GRE,235
+FRANKLIN,Michael Whatley,REP,15103
+FRANKLIN,Roy Cooper,DEM,17450
+FRANKLIN,Shannon W. Bray,LIB,487
+GASTON,Michael Dublin,GRE,751
+GASTON,Michael Whatley,REP,40564
+GASTON,Roy Cooper,DEM,40600
+GASTON,Shannon W. Bray,LIB,1208
+GATES,Michael Dublin,GRE,35
+GATES,Michael Whatley,REP,2135
+GATES,Roy Cooper,DEM,1980
+GATES,Shannon W. Bray,LIB,61
+GRAHAM,Michael Dublin,GRE,38
+GRAHAM,Michael Whatley,REP,2596
+GRAHAM,Roy Cooper,DEM,979
+GRAHAM,Shannon W. Bray,LIB,66
+GRANVILLE,Michael Dublin,GRE,159
+GRANVILLE,Michael Whatley,REP,10813
+GRANVILLE,Roy Cooper,DEM,13327
+GRANVILLE,Shannon W. Bray,LIB,310
+GREENE,Michael Dublin,GRE,45
+GREENE,Michael Whatley,REP,3065
+GREENE,Roy Cooper,DEM,3106
+GREENE,Shannon W. Bray,LIB,66
+GUILFORD,Michael Dublin,GRE,1796
+GUILFORD,Michael Whatley,REP,60946
+GUILFORD,Roy Cooper,DEM,152876
+GUILFORD,Shannon W. Bray,LIB,2359
+HALIFAX,Michael Dublin,GRE,112
+HALIFAX,Michael Whatley,REP,5827
+HALIFAX,Roy Cooper,DEM,11648
+HALIFAX,Shannon W. Bray,LIB,180
+HARNETT,Michael Dublin,GRE,458
+HARNETT,Michael Whatley,REP,21953
+HARNETT,Roy Cooper,DEM,22285
+HARNETT,Shannon W. Bray,LIB,788
+HAYWOOD,Michael Dublin,GRE,342
+HAYWOOD,Michael Whatley,REP,13651
+HAYWOOD,Roy Cooper,DEM,13791
+HAYWOOD,Shannon W. Bray,LIB,504
+HENDERSON,Michael Dublin,GRE,525
+HENDERSON,Michael Whatley,REP,26082
+HENDERSON,Roy Cooper,DEM,29487
+HENDERSON,Shannon W. Bray,LIB,859
+HERTFORD,Michael Dublin,GRE,33
+HERTFORD,Michael Whatley,REP,2080
+HERTFORD,Roy Cooper,DEM,4972
+HERTFORD,Shannon W. Bray,LIB,59
+HOKE,Michael Dublin,GRE,167
+HOKE,Michael Whatley,REP,5122
+HOKE,Roy Cooper,DEM,10436
+HOKE,Shannon W. Bray,LIB,276
+HYDE,Michael Dublin,GRE,15
+HYDE,Michael Whatley,REP,1025
+HYDE,Roy Cooper,DEM,899
+HYDE,Shannon W. Bray,LIB,31
+IREDELL,Michael Dublin,GRE,633
+IREDELL,Michael Whatley,REP,41104
+IREDELL,Roy Cooper,DEM,33064
+IREDELL,Shannon W. Bray,LIB,1213
+JACKSON,Michael Dublin,GRE,259
+JACKSON,Michael Whatley,REP,6410
+JACKSON,Roy Cooper,DEM,9227
+JACKSON,Shannon W. Bray,LIB,265
+JOHNSTON,Michael Dublin,GRE,711
+JOHNSTON,Michael Whatley,REP,40837
+JOHNSTON,Roy Cooper,DEM,46345
+JOHNSTON,Shannon W. Bray,LIB,1302
+JONES,Michael Dublin,GRE,41
+JONES,Michael Whatley,REP,2147
+JONES,Roy Cooper,DEM,1688
+JONES,Shannon W. Bray,LIB,68
+LEE,Michael Dublin,GRE,195
+LEE,Michael Whatley,REP,9243
+LEE,Roy Cooper,DEM,11435
+LEE,Shannon W. Bray,LIB,429
+LENOIR,Michael Dublin,GRE,146
+LENOIR,Michael Whatley,REP,8766
+LENOIR,Roy Cooper,DEM,10533
+LENOIR,Shannon W. Bray,LIB,217
+LINCOLN,Michael Dublin,GRE,274
+LINCOLN,Michael Whatley,REP,23750
+LINCOLN,Roy Cooper,DEM,13751
+LINCOLN,Shannon W. Bray,LIB,621
+MACON,Michael Dublin,GRE,177
+MACON,Michael Whatley,REP,9258
+MACON,Roy Cooper,DEM,6545
+MACON,Shannon W. Bray,LIB,297
+MADISON,Michael Dublin,GRE,168
+MADISON,Michael Whatley,REP,4880
+MADISON,Roy Cooper,DEM,5251
+MADISON,Shannon W. Bray,LIB,211
+MARTIN,Michael Dublin,GRE,64
+MARTIN,Michael Whatley,REP,4167
+MARTIN,Roy Cooper,DEM,4831
+MARTIN,Shannon W. Bray,LIB,125
+MCDOWELL,Michael Dublin,GRE,184
+MCDOWELL,Michael Whatley,REP,10126
+MCDOWELL,Roy Cooper,DEM,5811
+MCDOWELL,Shannon W. Bray,LIB,282
+MECKLENBURG,Michael Dublin,GRE,4013
+MECKLENBURG,Michael Whatley,REP,98087
+MECKLENBURG,Roy Cooper,DEM,334972
+MECKLENBURG,Shannon W. Bray,LIB,4611
+MITCHELL,Michael Dublin,GRE,70
+MITCHELL,Michael Whatley,REP,4063
+MITCHELL,Roy Cooper,DEM,2022
+MITCHELL,Shannon W. Bray,LIB,126
+MONTGOMERY,Michael Dublin,GRE,77
+MONTGOMERY,Michael Whatley,REP,5061
+MONTGOMERY,Roy Cooper,DEM,3779
+MONTGOMERY,Shannon W. Bray,LIB,122
+MOORE,Michael Dublin,GRE,265
+MOORE,Michael Whatley,REP,24214
+MOORE,Roy Cooper,DEM,19808
+MOORE,Shannon W. Bray,LIB,691
+NASH,Michael Dublin,GRE,207
+NASH,Michael Whatley,REP,16934
+NASH,Roy Cooper,DEM,23538
+NASH,Shannon W. Bray,LIB,382
+NEW HANOVER,Michael Dublin,GRE,937
+NEW HANOVER,Michael Whatley,REP,38871
+NEW HANOVER,Roy Cooper,DEM,61974
+NEW HANOVER,Shannon W. Bray,LIB,1555
+NORTHAMPTON,Michael Dublin,GRE,39
+NORTHAMPTON,Michael Whatley,REP,2493
+NORTHAMPTON,Roy Cooper,DEM,4410
+NORTHAMPTON,Shannon W. Bray,LIB,78
+ONSLOW,Michael Dublin,GRE,566
+ONSLOW,Michael Whatley,REP,27653
+ONSLOW,Roy Cooper,DEM,21235
+ONSLOW,Shannon W. Bray,LIB,1134
+ORANGE,Michael Dublin,GRE,517
+ORANGE,Michael Whatley,REP,11013
+ORANGE,Roy Cooper,DEM,60186
+ORANGE,Shannon W. Bray,LIB,615
+PAMLICO,Michael Dublin,GRE,34
+PAMLICO,Michael Whatley,REP,3513
+PAMLICO,Roy Cooper,DEM,2479
+PAMLICO,Shannon W. Bray,LIB,92
+PASQUOTANK,Michael Dublin,GRE,130
+PASQUOTANK,Michael Whatley,REP,6333
+PASQUOTANK,Roy Cooper,DEM,8298
+PASQUOTANK,Shannon W. Bray,LIB,216
+PENDER,Michael Dublin,GRE,215
+PENDER,Michael Whatley,REP,14126
+PENDER,Roy Cooper,DEM,10955
+PENDER,Shannon W. Bray,LIB,472
+PERQUIMANS,Michael Dublin,GRE,42
+PERQUIMANS,Michael Whatley,REP,3497
+PERQUIMANS,Roy Cooper,DEM,2007
+PERQUIMANS,Shannon W. Bray,LIB,65
+PERSON,Michael Dublin,GRE,139
+PERSON,Michael Whatley,REP,8145
+PERSON,Roy Cooper,DEM,7410
+PERSON,Shannon W. Bray,LIB,247
+PITT,Michael Dublin,GRE,463
+PITT,Michael Whatley,REP,23152
+PITT,Roy Cooper,DEM,38784
+PITT,Shannon W. Bray,LIB,754
+POLK,Michael Dublin,GRE,88
+POLK,Michael Whatley,REP,5217
+POLK,Roy Cooper,DEM,4681
+POLK,Shannon W. Bray,LIB,141
+RANDOLPH,Michael Dublin,GRE,419
+RANDOLPH,Michael Whatley,REP,31447
+RANDOLPH,Roy Cooper,DEM,15280
+RANDOLPH,Shannon W. Bray,LIB,661
+RICHMOND,Michael Dublin,GRE,166
+RICHMOND,Michael Whatley,REP,6458
+RICHMOND,Roy Cooper,DEM,6707
+RICHMOND,Shannon W. Bray,LIB,164
+ROBESON,Michael Dublin,GRE,338
+ROBESON,Michael Whatley,REP,14616
+ROBESON,Roy Cooper,DEM,14488
+ROBESON,Shannon W. Bray,LIB,377
+ROCKINGHAM,Michael Dublin,GRE,342
+ROCKINGHAM,Michael Whatley,REP,19129
+ROCKINGHAM,Roy Cooper,DEM,14218
+ROCKINGHAM,Shannon W. Bray,LIB,663
+ROWAN,Michael Dublin,GRE,483
+ROWAN,Michael Whatley,REP,28208
+ROWAN,Roy Cooper,DEM,21470
+ROWAN,Shannon W. Bray,LIB,760
+RUTHERFORD,Michael Dublin,GRE,229
+RUTHERFORD,Michael Whatley,REP,14371
+RUTHERFORD,Roy Cooper,DEM,8035
+RUTHERFORD,Shannon W. Bray,LIB,358
+SAMPSON,Michael Dublin,GRE,110
+SAMPSON,Michael Whatley,REP,9670
+SAMPSON,Roy Cooper,DEM,8559
+SAMPSON,Shannon W. Bray,LIB,194
+SCOTLAND,Michael Dublin,GRE,76
+SCOTLAND,Michael Whatley,REP,4456
+SCOTLAND,Roy Cooper,DEM,5776
+SCOTLAND,Shannon W. Bray,LIB,131
+STANLY,Michael Dublin,GRE,245
+STANLY,Michael Whatley,REP,15841
+STANLY,Roy Cooper,DEM,8092
+STANLY,Shannon W. Bray,LIB,382
+STOKES,Michael Dublin,GRE,206
+STOKES,Michael Whatley,REP,11624
+STOKES,Roy Cooper,DEM,5298
+STOKES,Shannon W. Bray,LIB,384
+SURRY,Michael Dublin,GRE,223
+SURRY,Michael Whatley,REP,15068
+SURRY,Roy Cooper,DEM,8595
+SURRY,Shannon W. Bray,LIB,371
+SWAIN,Michael Dublin,GRE,72
+SWAIN,Michael Whatley,REP,2509
+SWAIN,Roy Cooper,DEM,2473
+SWAIN,Shannon W. Bray,LIB,98
+TRANSYLVANIA,Michael Dublin,GRE,170
+TRANSYLVANIA,Michael Whatley,REP,7105
+TRANSYLVANIA,Roy Cooper,DEM,8726
+TRANSYLVANIA,Shannon W. Bray,LIB,265
+TYRRELL,Michael Dublin,GRE,14
+TYRRELL,Michael Whatley,REP,693
+TYRRELL,Roy Cooper,DEM,615
+TYRRELL,Shannon W. Bray,LIB,38
+UNION,Michael Dublin,GRE,851
+UNION,Michael Whatley,REP,50807
+UNION,Roy Cooper,DEM,48001
+UNION,Shannon W. Bray,LIB,1364
+VANCE,Michael Dublin,GRE,82
+VANCE,Michael Whatley,REP,5011
+VANCE,Roy Cooper,DEM,9518
+VANCE,Shannon W. Bray,LIB,155
+WAKE,Michael Dublin,GRE,3917
+WAKE,Michael Whatley,REP,133310
+WAKE,Roy Cooper,DEM,381791
+WAKE,Shannon W. Bray,LIB,6034
+WARREN,Michael Dublin,GRE,52
+WARREN,Michael Whatley,REP,2698
+WARREN,Roy Cooper,DEM,5264
+WARREN,Shannon W. Bray,LIB,75
+WASHINGTON,Michael Dublin,GRE,32
+WASHINGTON,Michael Whatley,REP,1742
+WASHINGTON,Roy Cooper,DEM,2720
+WASHINGTON,Shannon W. Bray,LIB,53
+WATAUGA,Michael Dublin,GRE,287
+WATAUGA,Michael Whatley,REP,8329
+WATAUGA,Roy Cooper,DEM,15064
+WATAUGA,Shannon W. Bray,LIB,371
+WAYNE,Michael Dublin,GRE,268
+WAYNE,Michael Whatley,REP,18487
+WAYNE,Roy Cooper,DEM,19649
+WAYNE,Shannon W. Bray,LIB,406
+WILKES,Michael Dublin,GRE,291
+WILKES,Michael Whatley,REP,15929
+WILKES,Roy Cooper,DEM,6963
+WILKES,Shannon W. Bray,LIB,446
+WILSON,Michael Dublin,GRE,221
+WILSON,Michael Whatley,REP,11548
+WILSON,Roy Cooper,DEM,17171
+WILSON,Shannon W. Bray,LIB,308
+YADKIN,Michael Dublin,GRE,147
+YADKIN,Michael Whatley,REP,9339
+YADKIN,Roy Cooper,DEM,3843
+YADKIN,Shannon W. Bray,LIB,245
+YANCEY,Michael Dublin,GRE,111
+YANCEY,Michael Whatley,REP,4321
+YANCEY,Roy Cooper,DEM,3779
+YANCEY,Shannon W. Bray,LIB,149

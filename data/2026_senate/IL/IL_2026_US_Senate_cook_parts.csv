@@ -1,0 +1,7 @@
+part,county,candidate,party,votes,source_url,status,as_of
+City of Chicago (Chicago BOE),Chicago,Juliana Stratton,DEM,675842,https://results.chicagoelections.gov/results/Summary%20Report%20%282%20Column%29.pdf,unofficial (Chicago BOE summary report; 1291/1291 precincts),2026-11-17
+City of Chicago (Chicago BOE),Chicago,Don Tracy,REP,93434,https://results.chicagoelections.gov/results/Summary%20Report%20%282%20Column%29.pdf,unofficial (Chicago BOE summary report; 1291/1291 precincts),2026-11-17
+City of Chicago (Chicago BOE),Chicago,Whitfield Harrington Jr.,AMC,11527,https://results.chicagoelections.gov/results/Summary%20Report%20%282%20Column%29.pdf,unofficial (Chicago BOE summary report; 1291/1291 precincts),2026-11-17
+Suburban Cook (Cook County Clerk),Cook,Juliana Stratton,DEM,573313,https://results1126.cookcountyclerkil.gov/,"Cook County Clerk results site, race category U.S.; 1430/1430 precincts; write-ins not shown; read in browser",2026-11-24
+Suburban Cook (Cook County Clerk),Cook,Don Tracy,REP,198366,https://results1126.cookcountyclerkil.gov/,"Cook County Clerk results site, race category U.S.; 1430/1430 precincts; write-ins not shown; read in browser",2026-11-24
+Suburban Cook (Cook County Clerk),Cook,Whitfield Harrington Jr.,AMC,11917,https://results1126.cookcountyclerkil.gov/,"Cook County Clerk results site, race category U.S.; 1430/1430 precincts; write-ins not shown; read in browser",2026-11-24

@@ -1,0 +1,624 @@
+state,level,county,contest,candidate,party,votes,pct,contestTotalVotes,precinctsReporting,precinctsTotal,source,sourceUrl,sourceUpdatedAt,fetchedAt
+OH,state,,U.S. Senator - Unexpired Term Ending 01/03/2029,Sherrod Brown,D,2301042,50.0017,4601925,8834,8834,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:37+00:00
+OH,state,,U.S. Senator - Unexpired Term Ending 01/03/2029,Jon Husted,R,2077748,45.1495,4601925,8834,8834,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:37+00:00
+OH,state,,U.S. Senator - Unexpired Term Ending 01/03/2029,William B. Redpath,L,128272,2.7874,4601925,8834,8834,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:37+00:00
+OH,state,,U.S. Senator - Unexpired Term Ending 01/03/2029,Greg Levy,OP,94509,2.0537,4601925,8834,8834,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:37+00:00
+OH,state,,U.S. Senator - Unexpired Term Ending 01/03/2029,Stephen Faris,WI,291,0.0063,4601925,8834,8834,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:37+00:00
+OH,state,,U.S. Senator - Unexpired Term Ending 01/03/2029,Anthony Holliman,WI,36,0.0008,4601925,8834,8834,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:37+00:00
+OH,state,,U.S. Senator - Unexpired Term Ending 01/03/2029,Timothy Telymonde,WI,27,0.0006,4601925,8834,8834,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:37+00:00
+OH,county,Adams,U.S. Senator - Unexpired Term Ending 01/03/2029,Jon Husted,R,6099,68.3285,8926,21,21,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Adams,U.S. Senator - Unexpired Term Ending 01/03/2029,Sherrod Brown,D,2123,23.7844,8926,21,21,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Adams,U.S. Senator - Unexpired Term Ending 01/03/2029,William B. Redpath,L,413,4.6269,8926,21,21,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Adams,U.S. Senator - Unexpired Term Ending 01/03/2029,Greg Levy,OP,289,3.2377,8926,21,21,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Adams,U.S. Senator - Unexpired Term Ending 01/03/2029,Stephen Faris,WI,2,0.0224,8926,21,21,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Adams,U.S. Senator - Unexpired Term Ending 01/03/2029,Anthony Holliman,WI,0,0.0,8926,21,21,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Adams,U.S. Senator - Unexpired Term Ending 01/03/2029,Timothy Telymonde,WI,0,0.0,8926,21,21,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Allen,U.S. Senator - Unexpired Term Ending 01/03/2029,Jon Husted,R,21992,62.4382,35222,88,88,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Allen,U.S. Senator - Unexpired Term Ending 01/03/2029,Sherrod Brown,D,11066,31.4179,35222,88,88,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Allen,U.S. Senator - Unexpired Term Ending 01/03/2029,William B. Redpath,L,1337,3.7959,35222,88,88,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Allen,U.S. Senator - Unexpired Term Ending 01/03/2029,Greg Levy,OP,823,2.3366,35222,88,88,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Allen,U.S. Senator - Unexpired Term Ending 01/03/2029,Stephen Faris,WI,3,0.0085,35222,88,88,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Allen,U.S. Senator - Unexpired Term Ending 01/03/2029,Timothy Telymonde,WI,1,0.0028,35222,88,88,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Allen,U.S. Senator - Unexpired Term Ending 01/03/2029,Anthony Holliman,WI,0,0.0,35222,88,88,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Ashland,U.S. Senator - Unexpired Term Ending 01/03/2029,Jon Husted,R,12685,63.8046,19881,39,39,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Ashland,U.S. Senator - Unexpired Term Ending 01/03/2029,Sherrod Brown,D,5850,29.4251,19881,39,39,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Ashland,U.S. Senator - Unexpired Term Ending 01/03/2029,William B. Redpath,L,825,4.1497,19881,39,39,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Ashland,U.S. Senator - Unexpired Term Ending 01/03/2029,Greg Levy,OP,519,2.6105,19881,39,39,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Ashland,U.S. Senator - Unexpired Term Ending 01/03/2029,Stephen Faris,WI,1,0.005,19881,39,39,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Ashland,U.S. Senator - Unexpired Term Ending 01/03/2029,Timothy Telymonde,WI,1,0.005,19881,39,39,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Ashland,U.S. Senator - Unexpired Term Ending 01/03/2029,Anthony Holliman,WI,0,0.0,19881,39,39,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Ashtabula,U.S. Senator - Unexpired Term Ending 01/03/2029,Jon Husted,R,16910,51.2129,33019,104,104,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Ashtabula,U.S. Senator - Unexpired Term Ending 01/03/2029,Sherrod Brown,D,13879,42.0334,33019,104,104,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Ashtabula,U.S. Senator - Unexpired Term Ending 01/03/2029,William B. Redpath,L,1262,3.822,33019,104,104,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Ashtabula,U.S. Senator - Unexpired Term Ending 01/03/2029,Greg Levy,OP,965,2.9226,33019,104,104,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Ashtabula,U.S. Senator - Unexpired Term Ending 01/03/2029,Stephen Faris,WI,3,0.0091,33019,104,104,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Ashtabula,U.S. Senator - Unexpired Term Ending 01/03/2029,Anthony Holliman,WI,0,0.0,33019,104,104,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Ashtabula,U.S. Senator - Unexpired Term Ending 01/03/2029,Timothy Telymonde,WI,0,0.0,33019,104,104,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Athens,U.S. Senator - Unexpired Term Ending 01/03/2029,Sherrod Brown,D,12700,62.4693,20330,50,50,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Athens,U.S. Senator - Unexpired Term Ending 01/03/2029,Jon Husted,R,6508,32.0118,20330,50,50,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Athens,U.S. Senator - Unexpired Term Ending 01/03/2029,Greg Levy,OP,575,2.8283,20330,50,50,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Athens,U.S. Senator - Unexpired Term Ending 01/03/2029,William B. Redpath,L,544,2.6758,20330,50,50,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Athens,U.S. Senator - Unexpired Term Ending 01/03/2029,Stephen Faris,WI,3,0.0148,20330,50,50,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Athens,U.S. Senator - Unexpired Term Ending 01/03/2029,Anthony Holliman,WI,0,0.0,20330,50,50,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Athens,U.S. Senator - Unexpired Term Ending 01/03/2029,Timothy Telymonde,WI,0,0.0,20330,50,50,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Auglaize,U.S. Senator - Unexpired Term Ending 01/03/2029,Jon Husted,R,14223,73.9049,19245,42,42,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Auglaize,U.S. Senator - Unexpired Term Ending 01/03/2029,Sherrod Brown,D,3950,20.5248,19245,42,42,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Auglaize,U.S. Senator - Unexpired Term Ending 01/03/2029,William B. Redpath,L,691,3.5905,19245,42,42,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Auglaize,U.S. Senator - Unexpired Term Ending 01/03/2029,Greg Levy,OP,379,1.9693,19245,42,42,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Auglaize,U.S. Senator - Unexpired Term Ending 01/03/2029,Stephen Faris,WI,2,0.0104,19245,42,42,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Auglaize,U.S. Senator - Unexpired Term Ending 01/03/2029,Anthony Holliman,WI,0,0.0,19245,42,42,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Auglaize,U.S. Senator - Unexpired Term Ending 01/03/2029,Timothy Telymonde,WI,0,0.0,19245,42,42,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Belmont,U.S. Senator - Unexpired Term Ending 01/03/2029,Jon Husted,R,13263,60.2672,22007,69,69,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Belmont,U.S. Senator - Unexpired Term Ending 01/03/2029,Sherrod Brown,D,7479,33.9846,22007,69,69,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Belmont,U.S. Senator - Unexpired Term Ending 01/03/2029,William B. Redpath,L,796,3.617,22007,69,69,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Belmont,U.S. Senator - Unexpired Term Ending 01/03/2029,Greg Levy,OP,466,2.1175,22007,69,69,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Belmont,U.S. Senator - Unexpired Term Ending 01/03/2029,Stephen Faris,WI,3,0.0136,22007,69,69,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Belmont,U.S. Senator - Unexpired Term Ending 01/03/2029,Anthony Holliman,WI,0,0.0,22007,69,69,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Belmont,U.S. Senator - Unexpired Term Ending 01/03/2029,Timothy Telymonde,WI,0,0.0,22007,69,69,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Brown,U.S. Senator - Unexpired Term Ending 01/03/2029,Jon Husted,R,10189,68.1675,14947,33,33,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Brown,U.S. Senator - Unexpired Term Ending 01/03/2029,Sherrod Brown,D,3791,25.3629,14947,33,33,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Brown,U.S. Senator - Unexpired Term Ending 01/03/2029,William B. Redpath,L,637,4.2617,14947,33,33,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Brown,U.S. Senator - Unexpired Term Ending 01/03/2029,Greg Levy,OP,330,2.2078,14947,33,33,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Brown,U.S. Senator - Unexpired Term Ending 01/03/2029,Stephen Faris,WI,0,0.0,14947,33,33,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Brown,U.S. Senator - Unexpired Term Ending 01/03/2029,Anthony Holliman,WI,0,0.0,14947,33,33,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Brown,U.S. Senator - Unexpired Term Ending 01/03/2029,Timothy Telymonde,WI,0,0.0,14947,33,33,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Butler,U.S. Senator - Unexpired Term Ending 01/03/2029,Jon Husted,R,77463,52.8451,146585,292,292,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Butler,U.S. Senator - Unexpired Term Ending 01/03/2029,Sherrod Brown,D,62334,42.5241,146585,292,292,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Butler,U.S. Senator - Unexpired Term Ending 01/03/2029,William B. Redpath,L,4024,2.7452,146585,292,292,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Butler,U.S. Senator - Unexpired Term Ending 01/03/2029,Greg Levy,OP,2760,1.8829,146585,292,292,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Butler,U.S. Senator - Unexpired Term Ending 01/03/2029,Stephen Faris,WI,3,0.002,146585,292,292,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Butler,U.S. Senator - Unexpired Term Ending 01/03/2029,Anthony Holliman,WI,1,0.0007,146585,292,292,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Butler,U.S. Senator - Unexpired Term Ending 01/03/2029,Timothy Telymonde,WI,0,0.0,146585,292,292,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Carroll,U.S. Senator - Unexpired Term Ending 01/03/2029,Jon Husted,R,6720,65.4142,10273,23,23,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Carroll,U.S. Senator - Unexpired Term Ending 01/03/2029,Sherrod Brown,D,2789,27.1488,10273,23,23,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Carroll,U.S. Senator - Unexpired Term Ending 01/03/2029,William B. Redpath,L,467,4.5459,10273,23,23,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Carroll,U.S. Senator - Unexpired Term Ending 01/03/2029,Greg Levy,OP,292,2.8424,10273,23,23,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Carroll,U.S. Senator - Unexpired Term Ending 01/03/2029,Stephen Faris,WI,4,0.0389,10273,23,23,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Carroll,U.S. Senator - Unexpired Term Ending 01/03/2029,Anthony Holliman,WI,1,0.0097,10273,23,23,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Carroll,U.S. Senator - Unexpired Term Ending 01/03/2029,Timothy Telymonde,WI,0,0.0,10273,23,23,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Champaign,U.S. Senator - Unexpired Term Ending 01/03/2029,Jon Husted,R,9623,62.0398,15511,31,31,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Champaign,U.S. Senator - Unexpired Term Ending 01/03/2029,Sherrod Brown,D,4670,30.1077,15511,31,31,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Champaign,U.S. Senator - Unexpired Term Ending 01/03/2029,William B. Redpath,L,735,4.7386,15511,31,31,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Champaign,U.S. Senator - Unexpired Term Ending 01/03/2029,Greg Levy,OP,474,3.0559,15511,31,31,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Champaign,U.S. Senator - Unexpired Term Ending 01/03/2029,Stephen Faris,WI,5,0.0322,15511,31,31,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Champaign,U.S. Senator - Unexpired Term Ending 01/03/2029,Anthony Holliman,WI,3,0.0193,15511,31,31,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Champaign,U.S. Senator - Unexpired Term Ending 01/03/2029,Timothy Telymonde,WI,1,0.0064,15511,31,31,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Clark,U.S. Senator - Unexpired Term Ending 01/03/2029,Jon Husted,R,26179,53.6268,48817,78,78,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Clark,U.S. Senator - Unexpired Term Ending 01/03/2029,Sherrod Brown,D,19722,40.3999,48817,78,78,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Clark,U.S. Senator - Unexpired Term Ending 01/03/2029,William B. Redpath,L,1655,3.3902,48817,78,78,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Clark,U.S. Senator - Unexpired Term Ending 01/03/2029,Greg Levy,OP,1250,2.5606,48817,78,78,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Clark,U.S. Senator - Unexpired Term Ending 01/03/2029,Stephen Faris,WI,7,0.0143,48817,78,78,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Clark,U.S. Senator - Unexpired Term Ending 01/03/2029,Anthony Holliman,WI,3,0.0061,48817,78,78,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Clark,U.S. Senator - Unexpired Term Ending 01/03/2029,Timothy Telymonde,WI,1,0.002,48817,78,78,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Clermont,U.S. Senator - Unexpired Term Ending 01/03/2029,Jon Husted,R,51134,57.2033,89390,168,168,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Clermont,U.S. Senator - Unexpired Term Ending 01/03/2029,Sherrod Brown,D,33442,37.4113,89390,168,168,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Clermont,U.S. Senator - Unexpired Term Ending 01/03/2029,William B. Redpath,L,3030,3.3896,89390,168,168,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Clermont,U.S. Senator - Unexpired Term Ending 01/03/2029,Greg Levy,OP,1777,1.9879,89390,168,168,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Clermont,U.S. Senator - Unexpired Term Ending 01/03/2029,Stephen Faris,WI,5,0.0056,89390,168,168,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Clermont,U.S. Senator - Unexpired Term Ending 01/03/2029,Anthony Holliman,WI,1,0.0011,89390,168,168,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Clermont,U.S. Senator - Unexpired Term Ending 01/03/2029,Timothy Telymonde,WI,1,0.0011,89390,168,168,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Clinton,U.S. Senator - Unexpired Term Ending 01/03/2029,Jon Husted,R,10056,65.2817,15404,36,36,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Clinton,U.S. Senator - Unexpired Term Ending 01/03/2029,Sherrod Brown,D,4242,27.5383,15404,36,36,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Clinton,U.S. Senator - Unexpired Term Ending 01/03/2029,William B. Redpath,L,666,4.3236,15404,36,36,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Clinton,U.S. Senator - Unexpired Term Ending 01/03/2029,Greg Levy,OP,439,2.8499,15404,36,36,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Clinton,U.S. Senator - Unexpired Term Ending 01/03/2029,Stephen Faris,WI,1,0.0065,15404,36,36,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Clinton,U.S. Senator - Unexpired Term Ending 01/03/2029,Anthony Holliman,WI,0,0.0,15404,36,36,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Clinton,U.S. Senator - Unexpired Term Ending 01/03/2029,Timothy Telymonde,WI,0,0.0,15404,36,36,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Columbiana,U.S. Senator - Unexpired Term Ending 01/03/2029,Jon Husted,R,21637,62.0612,34864,73,73,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Columbiana,U.S. Senator - Unexpired Term Ending 01/03/2029,Sherrod Brown,D,10928,31.3447,34864,73,73,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Columbiana,U.S. Senator - Unexpired Term Ending 01/03/2029,William B. Redpath,L,1458,4.182,34864,73,73,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Columbiana,U.S. Senator - Unexpired Term Ending 01/03/2029,Greg Levy,OP,836,2.3979,34864,73,73,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Columbiana,U.S. Senator - Unexpired Term Ending 01/03/2029,Stephen Faris,WI,5,0.0143,34864,73,73,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Columbiana,U.S. Senator - Unexpired Term Ending 01/03/2029,Anthony Holliman,WI,0,0.0,34864,73,73,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Columbiana,U.S. Senator - Unexpired Term Ending 01/03/2029,Timothy Telymonde,WI,0,0.0,34864,73,73,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Coshocton,U.S. Senator - Unexpired Term Ending 01/03/2029,Jon Husted,R,7466,63.6488,11730,23,23,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Coshocton,U.S. Senator - Unexpired Term Ending 01/03/2029,Sherrod Brown,D,3439,29.318,11730,23,23,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Coshocton,U.S. Senator - Unexpired Term Ending 01/03/2029,William B. Redpath,L,519,4.4246,11730,23,23,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Coshocton,U.S. Senator - Unexpired Term Ending 01/03/2029,Greg Levy,OP,305,2.6002,11730,23,23,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Coshocton,U.S. Senator - Unexpired Term Ending 01/03/2029,Stephen Faris,WI,1,0.0085,11730,23,23,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Coshocton,U.S. Senator - Unexpired Term Ending 01/03/2029,Anthony Holliman,WI,0,0.0,11730,23,23,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Coshocton,U.S. Senator - Unexpired Term Ending 01/03/2029,Timothy Telymonde,WI,0,0.0,11730,23,23,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Crawford,U.S. Senator - Unexpired Term Ending 01/03/2029,Jon Husted,R,9505,64.7127,14688,35,35,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Crawford,U.S. Senator - Unexpired Term Ending 01/03/2029,Sherrod Brown,D,4217,28.7105,14688,35,35,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Crawford,U.S. Senator - Unexpired Term Ending 01/03/2029,William B. Redpath,L,604,4.1122,14688,35,35,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Crawford,U.S. Senator - Unexpired Term Ending 01/03/2029,Greg Levy,OP,359,2.4442,14688,35,35,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Crawford,U.S. Senator - Unexpired Term Ending 01/03/2029,Stephen Faris,WI,3,0.0204,14688,35,35,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Crawford,U.S. Senator - Unexpired Term Ending 01/03/2029,Anthony Holliman,WI,0,0.0,14688,35,35,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Crawford,U.S. Senator - Unexpired Term Ending 01/03/2029,Timothy Telymonde,WI,0,0.0,14688,35,35,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Cuyahoga,U.S. Senator - Unexpired Term Ending 01/03/2029,Sherrod Brown,D,333139,70.0597,475507,897,897,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Cuyahoga,U.S. Senator - Unexpired Term Ending 01/03/2029,Jon Husted,R,125283,26.3472,475507,897,897,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Cuyahoga,U.S. Senator - Unexpired Term Ending 01/03/2029,Greg Levy,OP,9153,1.9249,475507,897,897,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Cuyahoga,U.S. Senator - Unexpired Term Ending 01/03/2029,William B. Redpath,L,7913,1.6641,475507,897,897,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Cuyahoga,U.S. Senator - Unexpired Term Ending 01/03/2029,Stephen Faris,WI,15,0.0032,475507,897,897,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Cuyahoga,U.S. Senator - Unexpired Term Ending 01/03/2029,Anthony Holliman,WI,4,0.0008,475507,897,897,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Cuyahoga,U.S. Senator - Unexpired Term Ending 01/03/2029,Timothy Telymonde,WI,0,0.0,475507,897,897,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Darke,U.S. Senator - Unexpired Term Ending 01/03/2029,Jon Husted,R,14682,73.2525,20043,43,43,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Darke,U.S. Senator - Unexpired Term Ending 01/03/2029,Sherrod Brown,D,4169,20.8003,20043,43,43,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Darke,U.S. Senator - Unexpired Term Ending 01/03/2029,William B. Redpath,L,743,3.707,20043,43,43,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Darke,U.S. Senator - Unexpired Term Ending 01/03/2029,Greg Levy,OP,447,2.2302,20043,43,43,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Darke,U.S. Senator - Unexpired Term Ending 01/03/2029,Stephen Faris,WI,2,0.01,20043,43,43,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Darke,U.S. Senator - Unexpired Term Ending 01/03/2029,Anthony Holliman,WI,0,0.0,20043,43,43,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Darke,U.S. Senator - Unexpired Term Ending 01/03/2029,Timothy Telymonde,WI,0,0.0,20043,43,43,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Defiance,U.S. Senator - Unexpired Term Ending 01/03/2029,Jon Husted,R,8592,59.1695,14521,33,33,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Defiance,U.S. Senator - Unexpired Term Ending 01/03/2029,Sherrod Brown,D,4974,34.2538,14521,33,33,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Defiance,U.S. Senator - Unexpired Term Ending 01/03/2029,William B. Redpath,L,587,4.0424,14521,33,33,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Defiance,U.S. Senator - Unexpired Term Ending 01/03/2029,Greg Levy,OP,368,2.5343,14521,33,33,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Defiance,U.S. Senator - Unexpired Term Ending 01/03/2029,Stephen Faris,WI,0,0.0,14521,33,33,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Defiance,U.S. Senator - Unexpired Term Ending 01/03/2029,Anthony Holliman,WI,0,0.0,14521,33,33,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Defiance,U.S. Senator - Unexpired Term Ending 01/03/2029,Timothy Telymonde,WI,0,0.0,14521,33,33,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Delaware,U.S. Senator - Unexpired Term Ending 01/03/2029,Sherrod Brown,D,59368,50.6147,117294,180,180,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Delaware,U.S. Senator - Unexpired Term Ending 01/03/2029,Jon Husted,R,54128,46.1473,117294,180,180,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Delaware,U.S. Senator - Unexpired Term Ending 01/03/2029,William B. Redpath,L,2421,2.064,117294,180,180,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Delaware,U.S. Senator - Unexpired Term Ending 01/03/2029,Greg Levy,OP,1368,1.1663,117294,180,180,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Delaware,U.S. Senator - Unexpired Term Ending 01/03/2029,Stephen Faris,WI,8,0.0068,117294,180,180,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Delaware,U.S. Senator - Unexpired Term Ending 01/03/2029,Timothy Telymonde,WI,1,0.0009,117294,180,180,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Delaware,U.S. Senator - Unexpired Term Ending 01/03/2029,Anthony Holliman,WI,0,0.0,117294,180,180,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Erie,U.S. Senator - Unexpired Term Ending 01/03/2029,Sherrod Brown,D,15343,48.0009,31964,62,62,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Erie,U.S. Senator - Unexpired Term Ending 01/03/2029,Jon Husted,R,15021,46.9935,31964,62,62,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Erie,U.S. Senator - Unexpired Term Ending 01/03/2029,William B. Redpath,L,920,2.8782,31964,62,62,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Erie,U.S. Senator - Unexpired Term Ending 01/03/2029,Greg Levy,OP,679,2.1243,31964,62,62,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Erie,U.S. Senator - Unexpired Term Ending 01/03/2029,Stephen Faris,WI,1,0.0031,31964,62,62,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Erie,U.S. Senator - Unexpired Term Ending 01/03/2029,Anthony Holliman,WI,0,0.0,31964,62,62,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Erie,U.S. Senator - Unexpired Term Ending 01/03/2029,Timothy Telymonde,WI,0,0.0,31964,62,62,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Fairfield,U.S. Senator - Unexpired Term Ending 01/03/2029,Jon Husted,R,34785,50.9917,68217,111,111,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Fairfield,U.S. Senator - Unexpired Term Ending 01/03/2029,Sherrod Brown,D,30259,44.357,68217,111,111,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Fairfield,U.S. Senator - Unexpired Term Ending 01/03/2029,William B. Redpath,L,1945,2.8512,68217,111,111,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Fairfield,U.S. Senator - Unexpired Term Ending 01/03/2029,Greg Levy,OP,1218,1.7855,68217,111,111,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Fairfield,U.S. Senator - Unexpired Term Ending 01/03/2029,Stephen Faris,WI,8,0.0117,68217,111,111,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Fairfield,U.S. Senator - Unexpired Term Ending 01/03/2029,Anthony Holliman,WI,1,0.0015,68217,111,111,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Fairfield,U.S. Senator - Unexpired Term Ending 01/03/2029,Timothy Telymonde,WI,1,0.0015,68217,111,111,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Fayette,U.S. Senator - Unexpired Term Ending 01/03/2029,Jon Husted,R,6083,67.0229,9076,25,25,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Fayette,U.S. Senator - Unexpired Term Ending 01/03/2029,Sherrod Brown,D,2485,27.3799,9076,25,25,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Fayette,U.S. Senator - Unexpired Term Ending 01/03/2029,William B. Redpath,L,314,3.4597,9076,25,25,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Fayette,U.S. Senator - Unexpired Term Ending 01/03/2029,Greg Levy,OP,194,2.1375,9076,25,25,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Fayette,U.S. Senator - Unexpired Term Ending 01/03/2029,Stephen Faris,WI,0,0.0,9076,25,25,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Fayette,U.S. Senator - Unexpired Term Ending 01/03/2029,Anthony Holliman,WI,0,0.0,9076,25,25,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Fayette,U.S. Senator - Unexpired Term Ending 01/03/2029,Timothy Telymonde,WI,0,0.0,9076,25,25,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Franklin,U.S. Senator - Unexpired Term Ending 01/03/2029,Sherrod Brown,D,349983,69.2497,505393,889,889,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Franklin,U.S. Senator - Unexpired Term Ending 01/03/2029,Jon Husted,R,136999,27.1074,505393,889,889,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Franklin,U.S. Senator - Unexpired Term Ending 01/03/2029,Greg Levy,OP,9345,1.8491,505393,889,889,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Franklin,U.S. Senator - Unexpired Term Ending 01/03/2029,William B. Redpath,L,9025,1.7857,505393,889,889,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Franklin,U.S. Senator - Unexpired Term Ending 01/03/2029,Stephen Faris,WI,32,0.0063,505393,889,889,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Franklin,U.S. Senator - Unexpired Term Ending 01/03/2029,Anthony Holliman,WI,5,0.001,505393,889,889,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Franklin,U.S. Senator - Unexpired Term Ending 01/03/2029,Timothy Telymonde,WI,4,0.0008,505393,889,889,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Fulton,U.S. Senator - Unexpired Term Ending 01/03/2029,Jon Husted,R,10632,61.2407,17361,29,29,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Fulton,U.S. Senator - Unexpired Term Ending 01/03/2029,Sherrod Brown,D,5743,33.0799,17361,29,29,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Fulton,U.S. Senator - Unexpired Term Ending 01/03/2029,William B. Redpath,L,650,3.744,17361,29,29,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Fulton,U.S. Senator - Unexpired Term Ending 01/03/2029,Greg Levy,OP,334,1.9239,17361,29,29,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Fulton,U.S. Senator - Unexpired Term Ending 01/03/2029,Stephen Faris,WI,1,0.0058,17361,29,29,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Fulton,U.S. Senator - Unexpired Term Ending 01/03/2029,Anthony Holliman,WI,1,0.0058,17361,29,29,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Fulton,U.S. Senator - Unexpired Term Ending 01/03/2029,Timothy Telymonde,WI,0,0.0,17361,29,29,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Gallia,U.S. Senator - Unexpired Term Ending 01/03/2029,Jon Husted,R,5812,67.0667,8666,26,26,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Gallia,U.S. Senator - Unexpired Term Ending 01/03/2029,Sherrod Brown,D,2328,26.8636,8666,26,26,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Gallia,U.S. Senator - Unexpired Term Ending 01/03/2029,William B. Redpath,L,335,3.8657,8666,26,26,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Gallia,U.S. Senator - Unexpired Term Ending 01/03/2029,Greg Levy,OP,187,2.1579,8666,26,26,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Gallia,U.S. Senator - Unexpired Term Ending 01/03/2029,Timothy Telymonde,WI,2,0.0231,8666,26,26,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Gallia,U.S. Senator - Unexpired Term Ending 01/03/2029,Stephen Faris,WI,1,0.0115,8666,26,26,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Gallia,U.S. Senator - Unexpired Term Ending 01/03/2029,Anthony Holliman,WI,1,0.0115,8666,26,26,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Geauga,U.S. Senator - Unexpired Term Ending 01/03/2029,Jon Husted,R,24531,53.9843,45441,79,79,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Geauga,U.S. Senator - Unexpired Term Ending 01/03/2029,Sherrod Brown,D,19173,42.1932,45441,79,79,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Geauga,U.S. Senator - Unexpired Term Ending 01/03/2029,William B. Redpath,L,1226,2.698,45441,79,79,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Geauga,U.S. Senator - Unexpired Term Ending 01/03/2029,Greg Levy,OP,509,1.1201,45441,79,79,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Geauga,U.S. Senator - Unexpired Term Ending 01/03/2029,Stephen Faris,WI,2,0.0044,45441,79,79,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Geauga,U.S. Senator - Unexpired Term Ending 01/03/2029,Anthony Holliman,WI,0,0.0,45441,79,79,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Geauga,U.S. Senator - Unexpired Term Ending 01/03/2029,Timothy Telymonde,WI,0,0.0,45441,79,79,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Greene,U.S. Senator - Unexpired Term Ending 01/03/2029,Jon Husted,R,38276,51.5349,74272,151,151,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Greene,U.S. Senator - Unexpired Term Ending 01/03/2029,Sherrod Brown,D,32693,44.0179,74272,151,151,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Greene,U.S. Senator - Unexpired Term Ending 01/03/2029,William B. Redpath,L,2089,2.8126,74272,151,151,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Greene,U.S. Senator - Unexpired Term Ending 01/03/2029,Greg Levy,OP,1201,1.617,74272,151,151,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Greene,U.S. Senator - Unexpired Term Ending 01/03/2029,Stephen Faris,WI,12,0.0162,74272,151,151,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Greene,U.S. Senator - Unexpired Term Ending 01/03/2029,Anthony Holliman,WI,1,0.0013,74272,151,151,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Greene,U.S. Senator - Unexpired Term Ending 01/03/2029,Timothy Telymonde,WI,0,0.0,74272,151,151,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Guernsey,U.S. Senator - Unexpired Term Ending 01/03/2029,Jon Husted,R,7959,62.7236,12689,35,35,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Guernsey,U.S. Senator - Unexpired Term Ending 01/03/2029,Sherrod Brown,D,3845,30.3018,12689,35,35,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Guernsey,U.S. Senator - Unexpired Term Ending 01/03/2029,William B. Redpath,L,562,4.429,12689,35,35,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Guernsey,U.S. Senator - Unexpired Term Ending 01/03/2029,Greg Levy,OP,323,2.5455,12689,35,35,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Guernsey,U.S. Senator - Unexpired Term Ending 01/03/2029,Stephen Faris,WI,0,0.0,12689,35,35,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Guernsey,U.S. Senator - Unexpired Term Ending 01/03/2029,Anthony Holliman,WI,0,0.0,12689,35,35,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Guernsey,U.S. Senator - Unexpired Term Ending 01/03/2029,Timothy Telymonde,WI,0,0.0,12689,35,35,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Hamilton,U.S. Senator - Unexpired Term Ending 01/03/2029,Sherrod Brown,D,207080,60.5136,342204,563,563,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Hamilton,U.S. Senator - Unexpired Term Ending 01/03/2029,Jon Husted,R,120368,35.1743,342204,563,563,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Hamilton,U.S. Senator - Unexpired Term Ending 01/03/2029,Greg Levy,OP,7456,2.1788,342204,563,563,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Hamilton,U.S. Senator - Unexpired Term Ending 01/03/2029,William B. Redpath,L,7283,2.1283,342204,563,563,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Hamilton,U.S. Senator - Unexpired Term Ending 01/03/2029,Stephen Faris,WI,14,0.0041,342204,563,563,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Hamilton,U.S. Senator - Unexpired Term Ending 01/03/2029,Timothy Telymonde,WI,2,0.0006,342204,563,563,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Hamilton,U.S. Senator - Unexpired Term Ending 01/03/2029,Anthony Holliman,WI,1,0.0003,342204,563,563,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Hancock,U.S. Senator - Unexpired Term Ending 01/03/2029,Jon Husted,R,16996,58.8036,28903,60,60,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Hancock,U.S. Senator - Unexpired Term Ending 01/03/2029,Sherrod Brown,D,10193,35.2662,28903,60,60,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Hancock,U.S. Senator - Unexpired Term Ending 01/03/2029,William B. Redpath,L,1187,4.1068,28903,60,60,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Hancock,U.S. Senator - Unexpired Term Ending 01/03/2029,Greg Levy,OP,526,1.8199,28903,60,60,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Hancock,U.S. Senator - Unexpired Term Ending 01/03/2029,Stephen Faris,WI,1,0.0035,28903,60,60,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Hancock,U.S. Senator - Unexpired Term Ending 01/03/2029,Anthony Holliman,WI,0,0.0,28903,60,60,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Hancock,U.S. Senator - Unexpired Term Ending 01/03/2029,Timothy Telymonde,WI,0,0.0,28903,60,60,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Hardin,U.S. Senator - Unexpired Term Ending 01/03/2029,Jon Husted,R,5886,64.7881,9085,21,21,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Hardin,U.S. Senator - Unexpired Term Ending 01/03/2029,Sherrod Brown,D,2519,27.727,9085,21,21,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Hardin,U.S. Senator - Unexpired Term Ending 01/03/2029,William B. Redpath,L,424,4.667,9085,21,21,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Hardin,U.S. Senator - Unexpired Term Ending 01/03/2029,Greg Levy,OP,254,2.7958,9085,21,21,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Hardin,U.S. Senator - Unexpired Term Ending 01/03/2029,Stephen Faris,WI,2,0.022,9085,21,21,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Hardin,U.S. Senator - Unexpired Term Ending 01/03/2029,Anthony Holliman,WI,0,0.0,9085,21,21,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Hardin,U.S. Senator - Unexpired Term Ending 01/03/2029,Timothy Telymonde,WI,0,0.0,9085,21,21,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Harrison,U.S. Senator - Unexpired Term Ending 01/03/2029,Jon Husted,R,3155,62.7611,5027,16,16,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Harrison,U.S. Senator - Unexpired Term Ending 01/03/2029,Sherrod Brown,D,1433,28.5061,5027,16,16,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Harrison,U.S. Senator - Unexpired Term Ending 01/03/2029,William B. Redpath,L,275,5.4705,5027,16,16,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Harrison,U.S. Senator - Unexpired Term Ending 01/03/2029,Greg Levy,OP,164,3.2624,5027,16,16,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Harrison,U.S. Senator - Unexpired Term Ending 01/03/2029,Stephen Faris,WI,0,0.0,5027,16,16,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Harrison,U.S. Senator - Unexpired Term Ending 01/03/2029,Anthony Holliman,WI,0,0.0,5027,16,16,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Harrison,U.S. Senator - Unexpired Term Ending 01/03/2029,Timothy Telymonde,WI,0,0.0,5027,16,16,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Henry,U.S. Senator - Unexpired Term Ending 01/03/2029,Jon Husted,R,7062,63.2966,11157,23,23,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Henry,U.S. Senator - Unexpired Term Ending 01/03/2029,Sherrod Brown,D,3420,30.6534,11157,23,23,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Henry,U.S. Senator - Unexpired Term Ending 01/03/2029,William B. Redpath,L,437,3.9168,11157,23,23,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Henry,U.S. Senator - Unexpired Term Ending 01/03/2029,Greg Levy,OP,238,2.1332,11157,23,23,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Henry,U.S. Senator - Unexpired Term Ending 01/03/2029,Stephen Faris,WI,0,0.0,11157,23,23,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Henry,U.S. Senator - Unexpired Term Ending 01/03/2029,Anthony Holliman,WI,0,0.0,11157,23,23,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Henry,U.S. Senator - Unexpired Term Ending 01/03/2029,Timothy Telymonde,WI,0,0.0,11157,23,23,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Highland,U.S. Senator - Unexpired Term Ending 01/03/2029,Jon Husted,R,9792,68.6243,14269,31,31,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Highland,U.S. Senator - Unexpired Term Ending 01/03/2029,Sherrod Brown,D,3520,24.6689,14269,31,31,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Highland,U.S. Senator - Unexpired Term Ending 01/03/2029,William B. Redpath,L,602,4.2189,14269,31,31,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Highland,U.S. Senator - Unexpired Term Ending 01/03/2029,Greg Levy,OP,355,2.4879,14269,31,31,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Highland,U.S. Senator - Unexpired Term Ending 01/03/2029,Stephen Faris,WI,0,0.0,14269,31,31,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Highland,U.S. Senator - Unexpired Term Ending 01/03/2029,Anthony Holliman,WI,0,0.0,14269,31,31,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Highland,U.S. Senator - Unexpired Term Ending 01/03/2029,Timothy Telymonde,WI,0,0.0,14269,31,31,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Hocking,U.S. Senator - Unexpired Term Ending 01/03/2029,Jon Husted,R,5766,59.3821,9710,20,20,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Hocking,U.S. Senator - Unexpired Term Ending 01/03/2029,Sherrod Brown,D,3348,34.4799,9710,20,20,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Hocking,U.S. Senator - Unexpired Term Ending 01/03/2029,William B. Redpath,L,356,3.6663,9710,20,20,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Hocking,U.S. Senator - Unexpired Term Ending 01/03/2029,Greg Levy,OP,240,2.4717,9710,20,20,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Hocking,U.S. Senator - Unexpired Term Ending 01/03/2029,Stephen Faris,WI,0,0.0,9710,20,20,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Hocking,U.S. Senator - Unexpired Term Ending 01/03/2029,Anthony Holliman,WI,0,0.0,9710,20,20,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Hocking,U.S. Senator - Unexpired Term Ending 01/03/2029,Timothy Telymonde,WI,0,0.0,9710,20,20,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Holmes,U.S. Senator - Unexpired Term Ending 01/03/2029,Jon Husted,R,6764,76.0855,8890,17,17,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Holmes,U.S. Senator - Unexpired Term Ending 01/03/2029,Sherrod Brown,D,1684,18.9426,8890,17,17,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Holmes,U.S. Senator - Unexpired Term Ending 01/03/2029,William B. Redpath,L,292,3.2846,8890,17,17,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Holmes,U.S. Senator - Unexpired Term Ending 01/03/2029,Greg Levy,OP,150,1.6873,8890,17,17,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Holmes,U.S. Senator - Unexpired Term Ending 01/03/2029,Stephen Faris,WI,0,0.0,8890,17,17,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Holmes,U.S. Senator - Unexpired Term Ending 01/03/2029,Anthony Holliman,WI,0,0.0,8890,17,17,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Holmes,U.S. Senator - Unexpired Term Ending 01/03/2029,Timothy Telymonde,WI,0,0.0,8890,17,17,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Huron,U.S. Senator - Unexpired Term Ending 01/03/2029,Jon Husted,R,11372,57.8639,19653,46,46,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Huron,U.S. Senator - Unexpired Term Ending 01/03/2029,Sherrod Brown,D,6826,34.7326,19653,46,46,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Huron,U.S. Senator - Unexpired Term Ending 01/03/2029,William B. Redpath,L,898,4.5693,19653,46,46,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Huron,U.S. Senator - Unexpired Term Ending 01/03/2029,Greg Levy,OP,554,2.8189,19653,46,46,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Huron,U.S. Senator - Unexpired Term Ending 01/03/2029,Stephen Faris,WI,3,0.0153,19653,46,46,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Huron,U.S. Senator - Unexpired Term Ending 01/03/2029,Anthony Holliman,WI,0,0.0,19653,46,46,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Huron,U.S. Senator - Unexpired Term Ending 01/03/2029,Timothy Telymonde,WI,0,0.0,19653,46,46,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Jackson,U.S. Senator - Unexpired Term Ending 01/03/2029,Jon Husted,R,6353,65.1122,9757,29,29,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Jackson,U.S. Senator - Unexpired Term Ending 01/03/2029,Sherrod Brown,D,2846,29.1688,9757,29,29,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Jackson,U.S. Senator - Unexpired Term Ending 01/03/2029,William B. Redpath,L,352,3.6077,9757,29,29,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Jackson,U.S. Senator - Unexpired Term Ending 01/03/2029,Greg Levy,OP,206,2.1113,9757,29,29,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Jackson,U.S. Senator - Unexpired Term Ending 01/03/2029,Stephen Faris,WI,0,0.0,9757,29,29,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Jackson,U.S. Senator - Unexpired Term Ending 01/03/2029,Anthony Holliman,WI,0,0.0,9757,29,29,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Jackson,U.S. Senator - Unexpired Term Ending 01/03/2029,Timothy Telymonde,WI,0,0.0,9757,29,29,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Jefferson,U.S. Senator - Unexpired Term Ending 01/03/2029,Jon Husted,R,13049,59.1068,22077,55,55,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Jefferson,U.S. Senator - Unexpired Term Ending 01/03/2029,Sherrod Brown,D,7680,34.7873,22077,55,55,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Jefferson,U.S. Senator - Unexpired Term Ending 01/03/2029,William B. Redpath,L,775,3.5104,22077,55,55,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Jefferson,U.S. Senator - Unexpired Term Ending 01/03/2029,Greg Levy,OP,568,2.5728,22077,55,55,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Jefferson,U.S. Senator - Unexpired Term Ending 01/03/2029,Stephen Faris,WI,5,0.0226,22077,55,55,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Jefferson,U.S. Senator - Unexpired Term Ending 01/03/2029,Anthony Holliman,WI,0,0.0,22077,55,55,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Jefferson,U.S. Senator - Unexpired Term Ending 01/03/2029,Timothy Telymonde,WI,0,0.0,22077,55,55,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Knox,U.S. Senator - Unexpired Term Ending 01/03/2029,Jon Husted,R,15218,62.9545,24173,53,53,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Knox,U.S. Senator - Unexpired Term Ending 01/03/2029,Sherrod Brown,D,7632,31.5724,24173,53,53,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Knox,U.S. Senator - Unexpired Term Ending 01/03/2029,William B. Redpath,L,840,3.475,24173,53,53,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Knox,U.S. Senator - Unexpired Term Ending 01/03/2029,Greg Levy,OP,482,1.994,24173,53,53,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Knox,U.S. Senator - Unexpired Term Ending 01/03/2029,Stephen Faris,WI,1,0.0041,24173,53,53,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Knox,U.S. Senator - Unexpired Term Ending 01/03/2029,Anthony Holliman,WI,0,0.0,24173,53,53,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Knox,U.S. Senator - Unexpired Term Ending 01/03/2029,Timothy Telymonde,WI,0,0.0,24173,53,53,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Lake,U.S. Senator - Unexpired Term Ending 01/03/2029,Sherrod Brown,D,51326,48.4926,105843,163,163,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Lake,U.S. Senator - Unexpired Term Ending 01/03/2029,Jon Husted,R,49617,46.8779,105843,163,163,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Lake,U.S. Senator - Unexpired Term Ending 01/03/2029,William B. Redpath,L,3023,2.8561,105843,163,163,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Lake,U.S. Senator - Unexpired Term Ending 01/03/2029,Greg Levy,OP,1875,1.7715,105843,163,163,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Lake,U.S. Senator - Unexpired Term Ending 01/03/2029,Stephen Faris,WI,2,0.0019,105843,163,163,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Lake,U.S. Senator - Unexpired Term Ending 01/03/2029,Anthony Holliman,WI,0,0.0,105843,163,163,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Lake,U.S. Senator - Unexpired Term Ending 01/03/2029,Timothy Telymonde,WI,0,0.0,105843,163,163,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Lawrence,U.S. Senator - Unexpired Term Ending 01/03/2029,Jon Husted,R,11023,61.1234,18034,84,84,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Lawrence,U.S. Senator - Unexpired Term Ending 01/03/2029,Sherrod Brown,D,5961,33.0542,18034,84,84,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Lawrence,U.S. Senator - Unexpired Term Ending 01/03/2029,William B. Redpath,L,636,3.5267,18034,84,84,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Lawrence,U.S. Senator - Unexpired Term Ending 01/03/2029,Greg Levy,OP,414,2.2957,18034,84,84,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Lawrence,U.S. Senator - Unexpired Term Ending 01/03/2029,Stephen Faris,WI,0,0.0,18034,84,84,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Lawrence,U.S. Senator - Unexpired Term Ending 01/03/2029,Anthony Holliman,WI,0,0.0,18034,84,84,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Lawrence,U.S. Senator - Unexpired Term Ending 01/03/2029,Timothy Telymonde,WI,0,0.0,18034,84,84,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Licking,U.S. Senator - Unexpired Term Ending 01/03/2029,Jon Husted,R,39622,53.4011,74197,96,96,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Licking,U.S. Senator - Unexpired Term Ending 01/03/2029,Sherrod Brown,D,30611,41.2564,74197,96,96,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Licking,U.S. Senator - Unexpired Term Ending 01/03/2029,William B. Redpath,L,2537,3.4193,74197,96,96,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Licking,U.S. Senator - Unexpired Term Ending 01/03/2029,Greg Levy,OP,1419,1.9125,74197,96,96,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Licking,U.S. Senator - Unexpired Term Ending 01/03/2029,Stephen Faris,WI,7,0.0094,74197,96,96,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Licking,U.S. Senator - Unexpired Term Ending 01/03/2029,Anthony Holliman,WI,1,0.0013,74197,96,96,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Licking,U.S. Senator - Unexpired Term Ending 01/03/2029,Timothy Telymonde,WI,0,0.0,74197,96,96,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Logan,U.S. Senator - Unexpired Term Ending 01/03/2029,Jon Husted,R,11929,67.047,17792,36,36,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Logan,U.S. Senator - Unexpired Term Ending 01/03/2029,Sherrod Brown,D,4647,26.1185,17792,36,36,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Logan,U.S. Senator - Unexpired Term Ending 01/03/2029,William B. Redpath,L,796,4.4739,17792,36,36,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Logan,U.S. Senator - Unexpired Term Ending 01/03/2029,Greg Levy,OP,419,2.355,17792,36,36,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Logan,U.S. Senator - Unexpired Term Ending 01/03/2029,Stephen Faris,WI,1,0.0056,17792,36,36,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Logan,U.S. Senator - Unexpired Term Ending 01/03/2029,Anthony Holliman,WI,0,0.0,17792,36,36,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Logan,U.S. Senator - Unexpired Term Ending 01/03/2029,Timothy Telymonde,WI,0,0.0,17792,36,36,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Lorain,U.S. Senator - Unexpired Term Ending 01/03/2029,Sherrod Brown,D,69179,53.2892,129818,210,210,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Lorain,U.S. Senator - Unexpired Term Ending 01/03/2029,Jon Husted,R,54610,42.0666,129818,210,210,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Lorain,U.S. Senator - Unexpired Term Ending 01/03/2029,William B. Redpath,L,3579,2.7569,129818,210,210,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Lorain,U.S. Senator - Unexpired Term Ending 01/03/2029,Greg Levy,OP,2438,1.878,129818,210,210,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Lorain,U.S. Senator - Unexpired Term Ending 01/03/2029,Stephen Faris,WI,9,0.0069,129818,210,210,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Lorain,U.S. Senator - Unexpired Term Ending 01/03/2029,Anthony Holliman,WI,3,0.0023,129818,210,210,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Lorain,U.S. Senator - Unexpired Term Ending 01/03/2029,Timothy Telymonde,WI,0,0.0,129818,210,210,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Lucas,U.S. Senator - Unexpired Term Ending 01/03/2029,Sherrod Brown,D,92287,60.4459,152677,280,280,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Lucas,U.S. Senator - Unexpired Term Ending 01/03/2029,Jon Husted,R,52982,34.702,152677,280,280,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Lucas,U.S. Senator - Unexpired Term Ending 01/03/2029,William B. Redpath,L,4066,2.6631,152677,280,280,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Lucas,U.S. Senator - Unexpired Term Ending 01/03/2029,Greg Levy,OP,3339,2.187,152677,280,280,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Lucas,U.S. Senator - Unexpired Term Ending 01/03/2029,Stephen Faris,WI,3,0.002,152677,280,280,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Lucas,U.S. Senator - Unexpired Term Ending 01/03/2029,Anthony Holliman,WI,0,0.0,152677,280,280,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Lucas,U.S. Senator - Unexpired Term Ending 01/03/2029,Timothy Telymonde,WI,0,0.0,152677,280,280,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Madison,U.S. Senator - Unexpired Term Ending 01/03/2029,Jon Husted,R,9934,61.1022,16258,24,24,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Madison,U.S. Senator - Unexpired Term Ending 01/03/2029,Sherrod Brown,D,5411,33.2821,16258,24,24,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Madison,U.S. Senator - Unexpired Term Ending 01/03/2029,William B. Redpath,L,574,3.5306,16258,24,24,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Madison,U.S. Senator - Unexpired Term Ending 01/03/2029,Greg Levy,OP,337,2.0728,16258,24,24,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Madison,U.S. Senator - Unexpired Term Ending 01/03/2029,Stephen Faris,WI,1,0.0062,16258,24,24,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Madison,U.S. Senator - Unexpired Term Ending 01/03/2029,Anthony Holliman,WI,1,0.0062,16258,24,24,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Madison,U.S. Senator - Unexpired Term Ending 01/03/2029,Timothy Telymonde,WI,0,0.0,16258,24,24,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Mahoning,U.S. Senator - Unexpired Term Ending 01/03/2029,Sherrod Brown,D,45595,51.1447,89149,212,212,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Mahoning,U.S. Senator - Unexpired Term Ending 01/03/2029,Jon Husted,R,39192,43.9624,89149,212,212,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Mahoning,U.S. Senator - Unexpired Term Ending 01/03/2029,William B. Redpath,L,2398,2.6899,89149,212,212,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Mahoning,U.S. Senator - Unexpired Term Ending 01/03/2029,Greg Levy,OP,1961,2.1997,89149,212,212,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Mahoning,U.S. Senator - Unexpired Term Ending 01/03/2029,Stephen Faris,WI,3,0.0034,89149,212,212,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Mahoning,U.S. Senator - Unexpired Term Ending 01/03/2029,Anthony Holliman,WI,0,0.0,89149,212,212,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Mahoning,U.S. Senator - Unexpired Term Ending 01/03/2029,Timothy Telymonde,WI,0,0.0,89149,212,212,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Marion,U.S. Senator - Unexpired Term Ending 01/03/2029,Jon Husted,R,11480,57.5554,19946,45,45,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Marion,U.S. Senator - Unexpired Term Ending 01/03/2029,Sherrod Brown,D,7076,35.4758,19946,45,45,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Marion,U.S. Senator - Unexpired Term Ending 01/03/2029,William B. Redpath,L,866,4.3417,19946,45,45,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Marion,U.S. Senator - Unexpired Term Ending 01/03/2029,Greg Levy,OP,518,2.597,19946,45,45,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Marion,U.S. Senator - Unexpired Term Ending 01/03/2029,Stephen Faris,WI,5,0.0251,19946,45,45,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Marion,U.S. Senator - Unexpired Term Ending 01/03/2029,Timothy Telymonde,WI,1,0.005,19946,45,45,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Marion,U.S. Senator - Unexpired Term Ending 01/03/2029,Anthony Holliman,WI,0,0.0,19946,45,45,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Medina,U.S. Senator - Unexpired Term Ending 01/03/2029,Jon Husted,R,44892,52.5507,85426,124,124,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Medina,U.S. Senator - Unexpired Term Ending 01/03/2029,Sherrod Brown,D,36900,43.1953,85426,124,124,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Medina,U.S. Senator - Unexpired Term Ending 01/03/2029,William B. Redpath,L,2339,2.738,85426,124,124,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Medina,U.S. Senator - Unexpired Term Ending 01/03/2029,Greg Levy,OP,1293,1.5136,85426,124,124,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Medina,U.S. Senator - Unexpired Term Ending 01/03/2029,Stephen Faris,WI,2,0.0023,85426,124,124,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Medina,U.S. Senator - Unexpired Term Ending 01/03/2029,Anthony Holliman,WI,0,0.0,85426,124,124,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Medina,U.S. Senator - Unexpired Term Ending 01/03/2029,Timothy Telymonde,WI,0,0.0,85426,124,124,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Meigs,U.S. Senator - Unexpired Term Ending 01/03/2029,Jon Husted,R,4877,64.9833,7505,27,27,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Meigs,U.S. Senator - Unexpired Term Ending 01/03/2029,Sherrod Brown,D,2159,28.7675,7505,27,27,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Meigs,U.S. Senator - Unexpired Term Ending 01/03/2029,William B. Redpath,L,290,3.8641,7505,27,27,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Meigs,U.S. Senator - Unexpired Term Ending 01/03/2029,Greg Levy,OP,179,2.3851,7505,27,27,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Meigs,U.S. Senator - Unexpired Term Ending 01/03/2029,Stephen Faris,WI,0,0.0,7505,27,27,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Meigs,U.S. Senator - Unexpired Term Ending 01/03/2029,Anthony Holliman,WI,0,0.0,7505,27,27,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Meigs,U.S. Senator - Unexpired Term Ending 01/03/2029,Timothy Telymonde,WI,0,0.0,7505,27,27,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Mercer,U.S. Senator - Unexpired Term Ending 01/03/2029,Jon Husted,R,13755,76.3276,18021,36,36,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Mercer,U.S. Senator - Unexpired Term Ending 01/03/2029,Sherrod Brown,D,3489,19.3607,18021,36,36,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Mercer,U.S. Senator - Unexpired Term Ending 01/03/2029,William B. Redpath,L,491,2.7246,18021,36,36,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Mercer,U.S. Senator - Unexpired Term Ending 01/03/2029,Greg Levy,OP,286,1.587,18021,36,36,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Mercer,U.S. Senator - Unexpired Term Ending 01/03/2029,Stephen Faris,WI,0,0.0,18021,36,36,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Mercer,U.S. Senator - Unexpired Term Ending 01/03/2029,Anthony Holliman,WI,0,0.0,18021,36,36,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Mercer,U.S. Senator - Unexpired Term Ending 01/03/2029,Timothy Telymonde,WI,0,0.0,18021,36,36,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Miami,U.S. Senator - Unexpired Term Ending 01/03/2029,Jon Husted,R,28590,62.6452,45638,87,87,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Miami,U.S. Senator - Unexpired Term Ending 01/03/2029,Sherrod Brown,D,14473,31.7126,45638,87,87,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Miami,U.S. Senator - Unexpired Term Ending 01/03/2029,William B. Redpath,L,1704,3.7337,45638,87,87,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Miami,U.S. Senator - Unexpired Term Ending 01/03/2029,Greg Levy,OP,869,1.9041,45638,87,87,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Miami,U.S. Senator - Unexpired Term Ending 01/03/2029,Stephen Faris,WI,2,0.0044,45638,87,87,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Miami,U.S. Senator - Unexpired Term Ending 01/03/2029,Anthony Holliman,WI,0,0.0,45638,87,87,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Miami,U.S. Senator - Unexpired Term Ending 01/03/2029,Timothy Telymonde,WI,0,0.0,45638,87,87,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Monroe,U.S. Senator - Unexpired Term Ending 01/03/2029,Jon Husted,R,3141,65.7113,4780,20,20,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Monroe,U.S. Senator - Unexpired Term Ending 01/03/2029,Sherrod Brown,D,1311,27.4268,4780,20,20,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Monroe,U.S. Senator - Unexpired Term Ending 01/03/2029,William B. Redpath,L,193,4.0377,4780,20,20,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Monroe,U.S. Senator - Unexpired Term Ending 01/03/2029,Greg Levy,OP,135,2.8243,4780,20,20,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Monroe,U.S. Senator - Unexpired Term Ending 01/03/2029,Stephen Faris,WI,0,0.0,4780,20,20,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Monroe,U.S. Senator - Unexpired Term Ending 01/03/2029,Anthony Holliman,WI,0,0.0,4780,20,20,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Monroe,U.S. Senator - Unexpired Term Ending 01/03/2029,Timothy Telymonde,WI,0,0.0,4780,20,20,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Montgomery,U.S. Senator - Unexpired Term Ending 01/03/2029,Sherrod Brown,D,111957,55.1945,202841,381,381,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Montgomery,U.S. Senator - Unexpired Term Ending 01/03/2029,Jon Husted,R,81630,40.2433,202841,381,381,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Montgomery,U.S. Senator - Unexpired Term Ending 01/03/2029,William B. Redpath,L,5345,2.6351,202841,381,381,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Montgomery,U.S. Senator - Unexpired Term Ending 01/03/2029,Greg Levy,OP,3897,1.9212,202841,381,381,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Montgomery,U.S. Senator - Unexpired Term Ending 01/03/2029,Stephen Faris,WI,10,0.0049,202841,381,381,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Montgomery,U.S. Senator - Unexpired Term Ending 01/03/2029,Timothy Telymonde,WI,2,0.001,202841,381,381,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Montgomery,U.S. Senator - Unexpired Term Ending 01/03/2029,Anthony Holliman,WI,0,0.0,202841,381,381,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Morgan,U.S. Senator - Unexpired Term Ending 01/03/2029,Jon Husted,R,3125,64.6864,4831,13,13,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Morgan,U.S. Senator - Unexpired Term Ending 01/03/2029,Sherrod Brown,D,1408,29.1451,4831,13,13,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Morgan,U.S. Senator - Unexpired Term Ending 01/03/2029,William B. Redpath,L,178,3.6845,4831,13,13,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Morgan,U.S. Senator - Unexpired Term Ending 01/03/2029,Greg Levy,OP,120,2.484,4831,13,13,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Morgan,U.S. Senator - Unexpired Term Ending 01/03/2029,Stephen Faris,WI,0,0.0,4831,13,13,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Morgan,U.S. Senator - Unexpired Term Ending 01/03/2029,Anthony Holliman,WI,0,0.0,4831,13,13,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Morgan,U.S. Senator - Unexpired Term Ending 01/03/2029,Timothy Telymonde,WI,0,0.0,4831,13,13,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Morrow,U.S. Senator - Unexpired Term Ending 01/03/2029,Jon Husted,R,9362,66.3548,14109,33,33,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Morrow,U.S. Senator - Unexpired Term Ending 01/03/2029,Sherrod Brown,D,3772,26.7347,14109,33,33,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Morrow,U.S. Senator - Unexpired Term Ending 01/03/2029,William B. Redpath,L,632,4.4794,14109,33,33,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Morrow,U.S. Senator - Unexpired Term Ending 01/03/2029,Greg Levy,OP,342,2.424,14109,33,33,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Morrow,U.S. Senator - Unexpired Term Ending 01/03/2029,Stephen Faris,WI,1,0.0071,14109,33,33,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Morrow,U.S. Senator - Unexpired Term Ending 01/03/2029,Anthony Holliman,WI,0,0.0,14109,33,33,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Morrow,U.S. Senator - Unexpired Term Ending 01/03/2029,Timothy Telymonde,WI,0,0.0,14109,33,33,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Muskingum,U.S. Senator - Unexpired Term Ending 01/03/2029,Jon Husted,R,17403,60.3768,28824,68,68,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Muskingum,U.S. Senator - Unexpired Term Ending 01/03/2029,Sherrod Brown,D,9642,33.4513,28824,68,68,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Muskingum,U.S. Senator - Unexpired Term Ending 01/03/2029,William B. Redpath,L,1119,3.8822,28824,68,68,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Muskingum,U.S. Senator - Unexpired Term Ending 01/03/2029,Greg Levy,OP,656,2.2759,28824,68,68,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Muskingum,U.S. Senator - Unexpired Term Ending 01/03/2029,Anthony Holliman,WI,2,0.0069,28824,68,68,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Muskingum,U.S. Senator - Unexpired Term Ending 01/03/2029,Timothy Telymonde,WI,2,0.0069,28824,68,68,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Muskingum,U.S. Senator - Unexpired Term Ending 01/03/2029,Stephen Faris,WI,0,0.0,28824,68,68,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Noble,U.S. Senator - Unexpired Term Ending 01/03/2029,Jon Husted,R,3114,69.4624,4483,19,19,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Noble,U.S. Senator - Unexpired Term Ending 01/03/2029,Sherrod Brown,D,1049,23.3995,4483,19,19,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Noble,U.S. Senator - Unexpired Term Ending 01/03/2029,William B. Redpath,L,198,4.4167,4483,19,19,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Noble,U.S. Senator - Unexpired Term Ending 01/03/2029,Greg Levy,OP,122,2.7214,4483,19,19,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Noble,U.S. Senator - Unexpired Term Ending 01/03/2029,Stephen Faris,WI,0,0.0,4483,19,19,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Noble,U.S. Senator - Unexpired Term Ending 01/03/2029,Anthony Holliman,WI,0,0.0,4483,19,19,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Noble,U.S. Senator - Unexpired Term Ending 01/03/2029,Timothy Telymonde,WI,0,0.0,4483,19,19,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Ottawa,U.S. Senator - Unexpired Term Ending 01/03/2029,Jon Husted,R,10362,53.8818,19231,36,36,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Ottawa,U.S. Senator - Unexpired Term Ending 01/03/2029,Sherrod Brown,D,7932,41.2459,19231,36,36,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Ottawa,U.S. Senator - Unexpired Term Ending 01/03/2029,William B. Redpath,L,595,3.094,19231,36,36,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Ottawa,U.S. Senator - Unexpired Term Ending 01/03/2029,Greg Levy,OP,342,1.7784,19231,36,36,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Ottawa,U.S. Senator - Unexpired Term Ending 01/03/2029,Stephen Faris,WI,0,0.0,19231,36,36,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Ottawa,U.S. Senator - Unexpired Term Ending 01/03/2029,Anthony Holliman,WI,0,0.0,19231,36,36,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Ottawa,U.S. Senator - Unexpired Term Ending 01/03/2029,Timothy Telymonde,WI,0,0.0,19231,36,36,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Paulding,U.S. Senator - Unexpired Term Ending 01/03/2029,Jon Husted,R,5879,65.8195,8932,16,16,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Paulding,U.S. Senator - Unexpired Term Ending 01/03/2029,Sherrod Brown,D,2459,27.5302,8932,16,16,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Paulding,U.S. Senator - Unexpired Term Ending 01/03/2029,William B. Redpath,L,399,4.4671,8932,16,16,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Paulding,U.S. Senator - Unexpired Term Ending 01/03/2029,Greg Levy,OP,194,2.172,8932,16,16,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Paulding,U.S. Senator - Unexpired Term Ending 01/03/2029,Stephen Faris,WI,1,0.0112,8932,16,16,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Paulding,U.S. Senator - Unexpired Term Ending 01/03/2029,Anthony Holliman,WI,0,0.0,8932,16,16,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Paulding,U.S. Senator - Unexpired Term Ending 01/03/2029,Timothy Telymonde,WI,0,0.0,8932,16,16,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Perry,U.S. Senator - Unexpired Term Ending 01/03/2029,Jon Husted,R,8020,64.2937,12474,33,33,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Perry,U.S. Senator - Unexpired Term Ending 01/03/2029,Sherrod Brown,D,3654,29.2929,12474,33,33,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Perry,U.S. Senator - Unexpired Term Ending 01/03/2029,William B. Redpath,L,500,4.0083,12474,33,33,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Perry,U.S. Senator - Unexpired Term Ending 01/03/2029,Greg Levy,OP,300,2.405,12474,33,33,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Perry,U.S. Senator - Unexpired Term Ending 01/03/2029,Stephen Faris,WI,0,0.0,12474,33,33,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Perry,U.S. Senator - Unexpired Term Ending 01/03/2029,Anthony Holliman,WI,0,0.0,12474,33,33,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Perry,U.S. Senator - Unexpired Term Ending 01/03/2029,Timothy Telymonde,WI,0,0.0,12474,33,33,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Pickaway,U.S. Senator - Unexpired Term Ending 01/03/2029,Jon Husted,R,13926,62.8685,22151,46,46,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Pickaway,U.S. Senator - Unexpired Term Ending 01/03/2029,Sherrod Brown,D,7031,31.7412,22151,46,46,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Pickaway,U.S. Senator - Unexpired Term Ending 01/03/2029,William B. Redpath,L,755,3.4084,22151,46,46,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Pickaway,U.S. Senator - Unexpired Term Ending 01/03/2029,Greg Levy,OP,433,1.9548,22151,46,46,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Pickaway,U.S. Senator - Unexpired Term Ending 01/03/2029,Stephen Faris,WI,4,0.0181,22151,46,46,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Pickaway,U.S. Senator - Unexpired Term Ending 01/03/2029,Anthony Holliman,WI,1,0.0045,22151,46,46,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Pickaway,U.S. Senator - Unexpired Term Ending 01/03/2029,Timothy Telymonde,WI,1,0.0045,22151,46,46,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Pike,U.S. Senator - Unexpired Term Ending 01/03/2029,Jon Husted,R,5348,62.7331,8525,22,22,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Pike,U.S. Senator - Unexpired Term Ending 01/03/2029,Sherrod Brown,D,2683,31.4721,8525,22,22,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Pike,U.S. Senator - Unexpired Term Ending 01/03/2029,William B. Redpath,L,311,3.6481,8525,22,22,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Pike,U.S. Senator - Unexpired Term Ending 01/03/2029,Greg Levy,OP,183,2.1466,8525,22,22,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Pike,U.S. Senator - Unexpired Term Ending 01/03/2029,Stephen Faris,WI,0,0.0,8525,22,22,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Pike,U.S. Senator - Unexpired Term Ending 01/03/2029,Anthony Holliman,WI,0,0.0,8525,22,22,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Pike,U.S. Senator - Unexpired Term Ending 01/03/2029,Timothy Telymonde,WI,0,0.0,8525,22,22,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Portage,U.S. Senator - Unexpired Term Ending 01/03/2029,Sherrod Brown,D,31974,48.5123,65909,126,126,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Portage,U.S. Senator - Unexpired Term Ending 01/03/2029,Jon Husted,R,30196,45.8147,65909,126,126,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Portage,U.S. Senator - Unexpired Term Ending 01/03/2029,William B. Redpath,L,2080,3.1559,65909,126,126,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Portage,U.S. Senator - Unexpired Term Ending 01/03/2029,Greg Levy,OP,1650,2.5035,65909,126,126,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Portage,U.S. Senator - Unexpired Term Ending 01/03/2029,Stephen Faris,WI,7,0.0106,65909,126,126,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Portage,U.S. Senator - Unexpired Term Ending 01/03/2029,Anthony Holliman,WI,1,0.0015,65909,126,126,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Portage,U.S. Senator - Unexpired Term Ending 01/03/2029,Timothy Telymonde,WI,1,0.0015,65909,126,126,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Preble,U.S. Senator - Unexpired Term Ending 01/03/2029,Jon Husted,R,10453,68.0578,15359,65,65,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Preble,U.S. Senator - Unexpired Term Ending 01/03/2029,Sherrod Brown,D,3893,25.3467,15359,65,65,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Preble,U.S. Senator - Unexpired Term Ending 01/03/2029,William B. Redpath,L,694,4.5185,15359,65,65,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Preble,U.S. Senator - Unexpired Term Ending 01/03/2029,Greg Levy,OP,312,2.0314,15359,65,65,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Preble,U.S. Senator - Unexpired Term Ending 01/03/2029,Stephen Faris,WI,6,0.0391,15359,65,65,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Preble,U.S. Senator - Unexpired Term Ending 01/03/2029,Anthony Holliman,WI,1,0.0065,15359,65,65,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Preble,U.S. Senator - Unexpired Term Ending 01/03/2029,Timothy Telymonde,WI,0,0.0,15359,65,65,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Putnam,U.S. Senator - Unexpired Term Ending 01/03/2029,Jon Husted,R,11891,77.2243,15398,25,25,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Putnam,U.S. Senator - Unexpired Term Ending 01/03/2029,Sherrod Brown,D,2767,17.9699,15398,25,25,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Putnam,U.S. Senator - Unexpired Term Ending 01/03/2029,William B. Redpath,L,438,2.8445,15398,25,25,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Putnam,U.S. Senator - Unexpired Term Ending 01/03/2029,Greg Levy,OP,301,1.9548,15398,25,25,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Putnam,U.S. Senator - Unexpired Term Ending 01/03/2029,Stephen Faris,WI,1,0.0065,15398,25,25,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Putnam,U.S. Senator - Unexpired Term Ending 01/03/2029,Anthony Holliman,WI,0,0.0,15398,25,25,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Putnam,U.S. Senator - Unexpired Term Ending 01/03/2029,Timothy Telymonde,WI,0,0.0,15398,25,25,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Richland,U.S. Senator - Unexpired Term Ending 01/03/2029,Jon Husted,R,26596,60.3508,44069,83,83,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Richland,U.S. Senator - Unexpired Term Ending 01/03/2029,Sherrod Brown,D,15058,34.1691,44069,83,83,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Richland,U.S. Senator - Unexpired Term Ending 01/03/2029,William B. Redpath,L,1568,3.5581,44069,83,83,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Richland,U.S. Senator - Unexpired Term Ending 01/03/2029,Greg Levy,OP,842,1.9106,44069,83,83,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Richland,U.S. Senator - Unexpired Term Ending 01/03/2029,Stephen Faris,WI,5,0.0113,44069,83,83,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Richland,U.S. Senator - Unexpired Term Ending 01/03/2029,Anthony Holliman,WI,0,0.0,44069,83,83,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Richland,U.S. Senator - Unexpired Term Ending 01/03/2029,Timothy Telymonde,WI,0,0.0,44069,83,83,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Ross,U.S. Senator - Unexpired Term Ending 01/03/2029,Jon Husted,R,14390,58.3536,24660,65,65,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Ross,U.S. Senator - Unexpired Term Ending 01/03/2029,Sherrod Brown,D,9097,36.8897,24660,65,65,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Ross,U.S. Senator - Unexpired Term Ending 01/03/2029,William B. Redpath,L,756,3.0657,24660,65,65,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Ross,U.S. Senator - Unexpired Term Ending 01/03/2029,Greg Levy,OP,417,1.691,24660,65,65,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Ross,U.S. Senator - Unexpired Term Ending 01/03/2029,Stephen Faris,WI,0,0.0,24660,65,65,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Ross,U.S. Senator - Unexpired Term Ending 01/03/2029,Anthony Holliman,WI,0,0.0,24660,65,65,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Ross,U.S. Senator - Unexpired Term Ending 01/03/2029,Timothy Telymonde,WI,0,0.0,24660,65,65,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Sandusky,U.S. Senator - Unexpired Term Ending 01/03/2029,Jon Husted,R,11982,53.0529,22585,58,58,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Sandusky,U.S. Senator - Unexpired Term Ending 01/03/2029,Sherrod Brown,D,9034,40.0,22585,58,58,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Sandusky,U.S. Senator - Unexpired Term Ending 01/03/2029,William B. Redpath,L,964,4.2683,22585,58,58,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Sandusky,U.S. Senator - Unexpired Term Ending 01/03/2029,Greg Levy,OP,597,2.6433,22585,58,58,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Sandusky,U.S. Senator - Unexpired Term Ending 01/03/2029,Stephen Faris,WI,8,0.0354,22585,58,58,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Sandusky,U.S. Senator - Unexpired Term Ending 01/03/2029,Anthony Holliman,WI,0,0.0,22585,58,58,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Sandusky,U.S. Senator - Unexpired Term Ending 01/03/2029,Timothy Telymonde,WI,0,0.0,22585,58,58,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Scioto,U.S. Senator - Unexpired Term Ending 01/03/2029,Jon Husted,R,12944,60.1879,21506,77,77,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Scioto,U.S. Senator - Unexpired Term Ending 01/03/2029,Sherrod Brown,D,7464,34.7066,21506,77,77,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Scioto,U.S. Senator - Unexpired Term Ending 01/03/2029,William B. Redpath,L,603,2.8039,21506,77,77,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Scioto,U.S. Senator - Unexpired Term Ending 01/03/2029,Greg Levy,OP,487,2.2645,21506,77,77,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Scioto,U.S. Senator - Unexpired Term Ending 01/03/2029,Stephen Faris,WI,7,0.0325,21506,77,77,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Scioto,U.S. Senator - Unexpired Term Ending 01/03/2029,Timothy Telymonde,WI,1,0.0046,21506,77,77,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Scioto,U.S. Senator - Unexpired Term Ending 01/03/2029,Anthony Holliman,WI,0,0.0,21506,77,77,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Seneca,U.S. Senator - Unexpired Term Ending 01/03/2029,Jon Husted,R,10500,55.8719,18793,51,51,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Seneca,U.S. Senator - Unexpired Term Ending 01/03/2029,Sherrod Brown,D,6912,36.7797,18793,51,51,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Seneca,U.S. Senator - Unexpired Term Ending 01/03/2029,William B. Redpath,L,855,4.5496,18793,51,51,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Seneca,U.S. Senator - Unexpired Term Ending 01/03/2029,Greg Levy,OP,522,2.7776,18793,51,51,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Seneca,U.S. Senator - Unexpired Term Ending 01/03/2029,Timothy Telymonde,WI,2,0.0106,18793,51,51,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Seneca,U.S. Senator - Unexpired Term Ending 01/03/2029,Stephen Faris,WI,1,0.0053,18793,51,51,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Seneca,U.S. Senator - Unexpired Term Ending 01/03/2029,Anthony Holliman,WI,1,0.0053,18793,51,51,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Shelby,U.S. Senator - Unexpired Term Ending 01/03/2029,Jon Husted,R,13993,73.7211,18981,36,36,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Shelby,U.S. Senator - Unexpired Term Ending 01/03/2029,Sherrod Brown,D,3928,20.6944,18981,36,36,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Shelby,U.S. Senator - Unexpired Term Ending 01/03/2029,William B. Redpath,L,649,3.4192,18981,36,36,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Shelby,U.S. Senator - Unexpired Term Ending 01/03/2029,Greg Levy,OP,411,2.1653,18981,36,36,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Shelby,U.S. Senator - Unexpired Term Ending 01/03/2029,Stephen Faris,WI,0,0.0,18981,36,36,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Shelby,U.S. Senator - Unexpired Term Ending 01/03/2029,Anthony Holliman,WI,0,0.0,18981,36,36,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Shelby,U.S. Senator - Unexpired Term Ending 01/03/2029,Timothy Telymonde,WI,0,0.0,18981,36,36,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Stark,U.S. Senator - Unexpired Term Ending 01/03/2029,Jon Husted,R,72025,49.7991,144631,274,274,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Stark,U.S. Senator - Unexpired Term Ending 01/03/2029,Sherrod Brown,D,64324,44.4746,144631,274,274,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Stark,U.S. Senator - Unexpired Term Ending 01/03/2029,William B. Redpath,L,4809,3.325,144631,274,274,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Stark,U.S. Senator - Unexpired Term Ending 01/03/2029,Greg Levy,OP,3464,2.3951,144631,274,274,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Stark,U.S. Senator - Unexpired Term Ending 01/03/2029,Stephen Faris,WI,8,0.0055,144631,274,274,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Stark,U.S. Senator - Unexpired Term Ending 01/03/2029,Timothy Telymonde,WI,1,0.0007,144631,274,274,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Stark,U.S. Senator - Unexpired Term Ending 01/03/2029,Anthony Holliman,WI,0,0.0,144631,274,274,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Summit,U.S. Senator - Unexpired Term Ending 01/03/2029,Sherrod Brown,D,132890,58.9851,225294,371,371,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Summit,U.S. Senator - Unexpired Term Ending 01/03/2029,Jon Husted,R,82026,36.4084,225294,371,371,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Summit,U.S. Senator - Unexpired Term Ending 01/03/2029,William B. Redpath,L,5597,2.4843,225294,371,371,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Summit,U.S. Senator - Unexpired Term Ending 01/03/2029,Greg Levy,OP,4761,2.1132,225294,371,371,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Summit,U.S. Senator - Unexpired Term Ending 01/03/2029,Stephen Faris,WI,19,0.0084,225294,371,371,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Summit,U.S. Senator - Unexpired Term Ending 01/03/2029,Timothy Telymonde,WI,1,0.0004,225294,371,371,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Summit,U.S. Senator - Unexpired Term Ending 01/03/2029,Anthony Holliman,WI,0,0.0,225294,371,371,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Trumbull,U.S. Senator - Unexpired Term Ending 01/03/2029,Sherrod Brown,D,35990,48.4049,74352,158,158,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Trumbull,U.S. Senator - Unexpired Term Ending 01/03/2029,Jon Husted,R,34046,45.7903,74352,158,158,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Trumbull,U.S. Senator - Unexpired Term Ending 01/03/2029,William B. Redpath,L,2409,3.24,74352,158,158,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Trumbull,U.S. Senator - Unexpired Term Ending 01/03/2029,Greg Levy,OP,1905,2.5621,74352,158,158,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Trumbull,U.S. Senator - Unexpired Term Ending 01/03/2029,Stephen Faris,WI,2,0.0027,74352,158,158,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Trumbull,U.S. Senator - Unexpired Term Ending 01/03/2029,Anthony Holliman,WI,0,0.0,74352,158,158,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Trumbull,U.S. Senator - Unexpired Term Ending 01/03/2029,Timothy Telymonde,WI,0,0.0,74352,158,158,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Tuscarawas,U.S. Senator - Unexpired Term Ending 01/03/2029,Jon Husted,R,18735,58.3336,32117,81,81,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Tuscarawas,U.S. Senator - Unexpired Term Ending 01/03/2029,Sherrod Brown,D,11221,34.9379,32117,81,81,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Tuscarawas,U.S. Senator - Unexpired Term Ending 01/03/2029,William B. Redpath,L,1382,4.303,32117,81,81,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Tuscarawas,U.S. Senator - Unexpired Term Ending 01/03/2029,Greg Levy,OP,779,2.4255,32117,81,81,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Tuscarawas,U.S. Senator - Unexpired Term Ending 01/03/2029,Stephen Faris,WI,0,0.0,32117,81,81,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Tuscarawas,U.S. Senator - Unexpired Term Ending 01/03/2029,Anthony Holliman,WI,0,0.0,32117,81,81,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Tuscarawas,U.S. Senator - Unexpired Term Ending 01/03/2029,Timothy Telymonde,WI,0,0.0,32117,81,81,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Union,U.S. Senator - Unexpired Term Ending 01/03/2029,Jon Husted,R,17020,54.6055,31169,53,53,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Union,U.S. Senator - Unexpired Term Ending 01/03/2029,Sherrod Brown,D,12758,40.9317,31169,53,53,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Union,U.S. Senator - Unexpired Term Ending 01/03/2029,William B. Redpath,L,893,2.865,31169,53,53,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Union,U.S. Senator - Unexpired Term Ending 01/03/2029,Greg Levy,OP,496,1.5913,31169,53,53,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Union,U.S. Senator - Unexpired Term Ending 01/03/2029,Stephen Faris,WI,2,0.0064,31169,53,53,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Union,U.S. Senator - Unexpired Term Ending 01/03/2029,Anthony Holliman,WI,0,0.0,31169,53,53,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Union,U.S. Senator - Unexpired Term Ending 01/03/2029,Timothy Telymonde,WI,0,0.0,31169,53,53,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Van Wert,U.S. Senator - Unexpired Term Ending 01/03/2029,Jon Husted,R,7213,68.6233,10511,32,32,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Van Wert,U.S. Senator - Unexpired Term Ending 01/03/2029,Sherrod Brown,D,2547,24.2318,10511,32,32,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Van Wert,U.S. Senator - Unexpired Term Ending 01/03/2029,William B. Redpath,L,473,4.5,10511,32,32,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Van Wert,U.S. Senator - Unexpired Term Ending 01/03/2029,Greg Levy,OP,278,2.6448,10511,32,32,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Van Wert,U.S. Senator - Unexpired Term Ending 01/03/2029,Stephen Faris,WI,0,0.0,10511,32,32,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Van Wert,U.S. Senator - Unexpired Term Ending 01/03/2029,Anthony Holliman,WI,0,0.0,10511,32,32,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Van Wert,U.S. Senator - Unexpired Term Ending 01/03/2029,Timothy Telymonde,WI,0,0.0,10511,32,32,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Vinton,U.S. Senator - Unexpired Term Ending 01/03/2029,Jon Husted,R,2526,64.7194,3903,20,20,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Vinton,U.S. Senator - Unexpired Term Ending 01/03/2029,Sherrod Brown,D,1096,28.081,3903,20,20,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Vinton,U.S. Senator - Unexpired Term Ending 01/03/2029,William B. Redpath,L,199,5.0986,3903,20,20,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Vinton,U.S. Senator - Unexpired Term Ending 01/03/2029,Greg Levy,OP,82,2.1009,3903,20,20,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Vinton,U.S. Senator - Unexpired Term Ending 01/03/2029,Stephen Faris,WI,0,0.0,3903,20,20,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Vinton,U.S. Senator - Unexpired Term Ending 01/03/2029,Anthony Holliman,WI,0,0.0,3903,20,20,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Vinton,U.S. Senator - Unexpired Term Ending 01/03/2029,Timothy Telymonde,WI,0,0.0,3903,20,20,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Warren,U.S. Senator - Unexpired Term Ending 01/03/2029,Jon Husted,R,64230,56.795,113091,185,185,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Warren,U.S. Senator - Unexpired Term Ending 01/03/2029,Sherrod Brown,D,43962,38.8731,113091,185,185,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Warren,U.S. Senator - Unexpired Term Ending 01/03/2029,William B. Redpath,L,3131,2.7686,113091,185,185,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Warren,U.S. Senator - Unexpired Term Ending 01/03/2029,Greg Levy,OP,1764,1.5598,113091,185,185,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Warren,U.S. Senator - Unexpired Term Ending 01/03/2029,Stephen Faris,WI,4,0.0035,113091,185,185,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Warren,U.S. Senator - Unexpired Term Ending 01/03/2029,Anthony Holliman,WI,0,0.0,113091,185,185,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Warren,U.S. Senator - Unexpired Term Ending 01/03/2029,Timothy Telymonde,WI,0,0.0,113091,185,185,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Washington,U.S. Senator - Unexpired Term Ending 01/03/2029,Jon Husted,R,13423,59.2915,22639,50,50,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Washington,U.S. Senator - Unexpired Term Ending 01/03/2029,Sherrod Brown,D,7788,34.4008,22639,50,50,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Washington,U.S. Senator - Unexpired Term Ending 01/03/2029,William B. Redpath,L,867,3.8297,22639,50,50,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Washington,U.S. Senator - Unexpired Term Ending 01/03/2029,Greg Levy,OP,560,2.4736,22639,50,50,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Washington,U.S. Senator - Unexpired Term Ending 01/03/2029,Anthony Holliman,WI,1,0.0044,22639,50,50,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Washington,U.S. Senator - Unexpired Term Ending 01/03/2029,Stephen Faris,WI,0,0.0,22639,50,50,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Washington,U.S. Senator - Unexpired Term Ending 01/03/2029,Timothy Telymonde,WI,0,0.0,22639,50,50,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Wayne,U.S. Senator - Unexpired Term Ending 01/03/2029,Jon Husted,R,24699,59.7981,41304,66,66,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Wayne,U.S. Senator - Unexpired Term Ending 01/03/2029,Sherrod Brown,D,14278,34.5681,41304,66,66,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Wayne,U.S. Senator - Unexpired Term Ending 01/03/2029,William B. Redpath,L,1469,3.5566,41304,66,66,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Wayne,U.S. Senator - Unexpired Term Ending 01/03/2029,Greg Levy,OP,854,2.0676,41304,66,66,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Wayne,U.S. Senator - Unexpired Term Ending 01/03/2029,Stephen Faris,WI,4,0.0097,41304,66,66,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Wayne,U.S. Senator - Unexpired Term Ending 01/03/2029,Anthony Holliman,WI,0,0.0,41304,66,66,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Wayne,U.S. Senator - Unexpired Term Ending 01/03/2029,Timothy Telymonde,WI,0,0.0,41304,66,66,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Williams,U.S. Senator - Unexpired Term Ending 01/03/2029,Jon Husted,R,8619,63.7076,13529,26,26,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Williams,U.S. Senator - Unexpired Term Ending 01/03/2029,Sherrod Brown,D,3968,29.3296,13529,26,26,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Williams,U.S. Senator - Unexpired Term Ending 01/03/2029,William B. Redpath,L,558,4.1245,13529,26,26,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Williams,U.S. Senator - Unexpired Term Ending 01/03/2029,Greg Levy,OP,382,2.8236,13529,26,26,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Williams,U.S. Senator - Unexpired Term Ending 01/03/2029,Stephen Faris,WI,1,0.0074,13529,26,26,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Williams,U.S. Senator - Unexpired Term Ending 01/03/2029,Anthony Holliman,WI,1,0.0074,13529,26,26,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Williams,U.S. Senator - Unexpired Term Ending 01/03/2029,Timothy Telymonde,WI,0,0.0,13529,26,26,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Wood,U.S. Senator - Unexpired Term Ending 01/03/2029,Sherrod Brown,D,27102,49.7494,54477,99,99,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Wood,U.S. Senator - Unexpired Term Ending 01/03/2029,Jon Husted,R,24602,45.1603,54477,99,99,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Wood,U.S. Senator - Unexpired Term Ending 01/03/2029,William B. Redpath,L,1697,3.1151,54477,99,99,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Wood,U.S. Senator - Unexpired Term Ending 01/03/2029,Greg Levy,OP,1071,1.966,54477,99,99,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Wood,U.S. Senator - Unexpired Term Ending 01/03/2029,Stephen Faris,WI,5,0.0092,54477,99,99,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Wood,U.S. Senator - Unexpired Term Ending 01/03/2029,Anthony Holliman,WI,0,0.0,54477,99,99,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Wood,U.S. Senator - Unexpired Term Ending 01/03/2029,Timothy Telymonde,WI,0,0.0,54477,99,99,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Wyandot,U.S. Senator - Unexpired Term Ending 01/03/2029,Jon Husted,R,5610,56.2406,9975,23,23,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Wyandot,U.S. Senator - Unexpired Term Ending 01/03/2029,Sherrod Brown,D,2675,26.817,9975,23,23,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Wyandot,U.S. Senator - Unexpired Term Ending 01/03/2029,Greg Levy,OP,1146,11.4887,9975,23,23,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Wyandot,U.S. Senator - Unexpired Term Ending 01/03/2029,William B. Redpath,L,543,5.4436,9975,23,23,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Wyandot,U.S. Senator - Unexpired Term Ending 01/03/2029,Stephen Faris,WI,1,0.01,9975,23,23,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Wyandot,U.S. Senator - Unexpired Term Ending 01/03/2029,Anthony Holliman,WI,0,0.0,9975,23,23,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00
+OH,county,Wyandot,U.S. Senator - Unexpired Term Ending 01/03/2029,Timothy Telymonde,WI,0,0.0,9975,23,23,Ohio Secretary of State,https://liveresults.ohiosos.gov/,,2026-11-07T04:34:39+00:00

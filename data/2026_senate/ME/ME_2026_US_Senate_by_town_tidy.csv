@@ -1,0 +1,1480 @@
+county_code,town,candidate,party,votes
+AND,Auburn,Susan M. Collins,REP,4959
+AND,Auburn,Troy D. Jackson,DEM,5457
+AND,Auburn,Others,,4
+AND,Durham,Susan M. Collins,REP,1347
+AND,Durham,Troy D. Jackson,DEM,1353
+AND,Durham,Others,,0
+AND,Greene,Susan M. Collins,REP,1621
+AND,Greene,Troy D. Jackson,DEM,716
+AND,Greene,Others,,0
+AND,Leeds,Susan M. Collins,REP,837
+AND,Leeds,Troy D. Jackson,DEM,403
+AND,Leeds,Others,,0
+AND,Lewiston,Susan M. Collins,REP,6626
+AND,Lewiston,Troy D. Jackson,DEM,7731
+AND,Lewiston,Others,,5
+AND,Lisbon,Susan M. Collins,REP,2549
+AND,Lisbon,Troy D. Jackson,DEM,1953
+AND,Lisbon,Others,,3
+AND,Livermore,Susan M. Collins,REP,741
+AND,Livermore,Troy D. Jackson,DEM,422
+AND,Livermore,Others,,0
+AND,Livermore Falls,Susan M. Collins,REP,710
+AND,Livermore Falls,Troy D. Jackson,DEM,405
+AND,Livermore Falls,Others,,2
+AND,Mechanic Falls,Susan M. Collins,REP,850
+AND,Mechanic Falls,Troy D. Jackson,DEM,549
+AND,Mechanic Falls,Others,,3
+AND,Minot,Susan M. Collins,REP,1047
+AND,Minot,Troy D. Jackson,DEM,574
+AND,Minot,Others,,0
+AND,Poland,Susan M. Collins,REP,1792
+AND,Poland,Troy D. Jackson,DEM,1254
+AND,Poland,Others,,3
+AND,Sabattus,Susan M. Collins,REP,1633
+AND,Sabattus,Troy D. Jackson,DEM,903
+AND,Sabattus,Others,,0
+AND,Turner,Susan M. Collins,REP,2063
+AND,Turner,Troy D. Jackson,DEM,1072
+AND,Turner,Others,,4
+AND,Wales,Susan M. Collins,REP,601
+AND,Wales,Troy D. Jackson,DEM,218
+AND,Wales,Others,,0
+ARO,Allagash,Susan M. Collins,REP,83
+ARO,Allagash,Troy D. Jackson,DEM,53
+ARO,Allagash,Others,,0
+ARO,Amity,Susan M. Collins,REP,97
+ARO,Amity,Troy D. Jackson,DEM,28
+ARO,Amity,Others,,0
+ARO,Ashland/T11 R4 WELS,Susan M. Collins,REP,330
+ARO,Ashland/T11 R4 WELS,Troy D. Jackson,DEM,175
+ARO,Ashland/T11 R4 WELS,Others,,0
+ARO,Blaine/E TWP,Susan M. Collins,REP,249
+ARO,Blaine/E TWP,Troy D. Jackson,DEM,72
+ARO,Blaine/E TWP,Others,,0
+ARO,Bridgewater/TD R2 WELS,Susan M. Collins,REP,164
+ARO,Bridgewater/TD R2 WELS,Troy D. Jackson,DEM,62
+ARO,Bridgewater/TD R2 WELS,Others,,0
+ARO,Caribou/Connor Twp,Susan M. Collins,REP,2057
+ARO,Caribou/Connor Twp,Troy D. Jackson,DEM,1114
+ARO,Caribou/Connor Twp,Others,,1
+ARO,Castle Hill/T11 R 4 WELS,Susan M. Collins,REP,128
+ARO,Castle Hill/T11 R 4 WELS,Troy D. Jackson,DEM,71
+ARO,Castle Hill/T11 R 4 WELS,Others,,0
+ARO,Caswell,Susan M. Collins,REP,71
+ARO,Caswell,Troy D. Jackson,DEM,31
+ARO,Caswell,Others,,0
+ARO,Chapman,Susan M. Collins,REP,149
+ARO,Chapman,Troy D. Jackson,DEM,70
+ARO,Chapman,Others,,0
+ARO,Crystal,Susan M. Collins,REP,117
+ARO,Crystal,Troy D. Jackson,DEM,24
+ARO,Crystal,Others,,0
+ARO,Cyr Plt,Susan M. Collins,REP,31
+ARO,Cyr Plt,Troy D. Jackson,DEM,21
+ARO,Cyr Plt,Others,,0
+ARO,Dyer Brook,Susan M. Collins,REP,79
+ARO,Dyer Brook,Troy D. Jackson,DEM,26
+ARO,Dyer Brook,Others,,0
+ARO,Eagle Lake/T15 R6 WELS,Susan M. Collins,REP,246
+ARO,Eagle Lake/T15 R6 WELS,Troy D. Jackson,DEM,114
+ARO,Eagle Lake/T15 R6 WELS,Others,,0
+ARO,Easton,Susan M. Collins,REP,390
+ARO,Easton,Troy D. Jackson,DEM,175
+ARO,Easton,Others,,1
+ARO,Fort Fairfield,Susan M. Collins,REP,834
+ARO,Fort Fairfield,Troy D. Jackson,DEM,547
+ARO,Fort Fairfield,Others,,0
+ARO,Fort Kent,Susan M. Collins,REP,1088
+ARO,Fort Kent,Troy D. Jackson,DEM,732
+ARO,Fort Kent,Others,,6
+ARO,Frenchville,Susan M. Collins,REP,364
+ARO,Frenchville,Troy D. Jackson,DEM,182
+ARO,Frenchville,Others,,0
+ARO,Garfield Plt,Susan M. Collins,REP,33
+ARO,Garfield Plt,Troy D. Jackson,DEM,9
+ARO,Garfield Plt,Others,,0
+ARO,Glenwood Plt,Susan M. Collins,REP,1
+ARO,Glenwood Plt,Troy D. Jackson,DEM,2
+ARO,Glenwood Plt,Others,,0
+ARO,Grand Isle,Susan M. Collins,REP,115
+ARO,Grand Isle,Troy D. Jackson,DEM,82
+ARO,Grand Isle,Others,,0
+ARO,Hamlin,Susan M. Collins,REP,67
+ARO,Hamlin,Troy D. Jackson,DEM,29
+ARO,Hamlin,Others,,0
+ARO,Hammond,Susan M. Collins,REP,30
+ARO,Hammond,Troy D. Jackson,DEM,13
+ARO,Hammond,Others,,0
+ARO,Haynesville,Susan M. Collins,REP,53
+ARO,Haynesville,Troy D. Jackson,DEM,14
+ARO,Haynesville,Others,,0
+ARO,Hersey,Susan M. Collins,REP,31
+ARO,Hersey,Troy D. Jackson,DEM,6
+ARO,Hersey,Others,,0
+ARO,Hodgdon/Cary Twp,Susan M. Collins,REP,561
+ARO,Hodgdon/Cary Twp,Troy D. Jackson,DEM,131
+ARO,Hodgdon/Cary Twp,Others,,1
+ARO,Houlton,Susan M. Collins,REP,1368
+ARO,Houlton,Troy D. Jackson,DEM,757
+ARO,Houlton,Others,,0
+ARO,Island Falls,Susan M. Collins,REP,268
+ARO,Island Falls,Troy D. Jackson,DEM,98
+ARO,Island Falls,Others,,0
+ARO,Limestone,Susan M. Collins,REP,369
+ARO,Limestone,Troy D. Jackson,DEM,227
+ARO,Limestone,Others,,0
+ARO,Linneus/ Forkstown Twp,Susan M. Collins,REP,368
+ARO,Linneus/ Forkstown Twp,Troy D. Jackson,DEM,73
+ARO,Linneus/ Forkstown Twp,Others,,0
+ARO,Littleton,Susan M. Collins,REP,293
+ARO,Littleton,Troy D. Jackson,DEM,94
+ARO,Littleton,Others,,0
+ARO,Ludlow,Susan M. Collins,REP,136
+ARO,Ludlow,Troy D. Jackson,DEM,50
+ARO,Ludlow,Others,,1
+ARO,Macwahoc Plt/Molunkus Twp,Susan M. Collins,REP,25
+ARO,Macwahoc Plt/Molunkus Twp,Troy D. Jackson,DEM,6
+ARO,Macwahoc Plt/Molunkus Twp,Others,,0
+ARO,Madawaska,Susan M. Collins,REP,941
+ARO,Madawaska,Troy D. Jackson,DEM,841
+ARO,Madawaska,Others,,1
+ARO,Mapleton,Susan M. Collins,REP,702
+ARO,Mapleton,Troy D. Jackson,DEM,271
+ARO,Mapleton,Others,,1
+ARO,Mars Hill,Susan M. Collins,REP,433
+ARO,Mars Hill,Troy D. Jackson,DEM,159
+ARO,Mars Hill,Others,,0
+ARO,Masardis/Oxbow North Twp,Susan M. Collins,REP,110
+ARO,Masardis/Oxbow North Twp,Troy D. Jackson,DEM,35
+ARO,Masardis/Oxbow North Twp,Others,,0
+ARO,Merrill,Susan M. Collins,REP,103
+ARO,Merrill,Troy D. Jackson,DEM,34
+ARO,Merrill,Others,,0
+ARO,Monticello,Susan M. Collins,REP,252
+ARO,Monticello,Troy D. Jackson,DEM,65
+ARO,Monticello,Others,,0
+ARO,Moro Plt/T7 R5 WELS Twp,Susan M. Collins,REP,25
+ARO,Moro Plt/T7 R5 WELS Twp,Troy D. Jackson,DEM,1
+ARO,Moro Plt/T7 R5 WELS Twp,Others,,0
+ARO,Nashville Plt,Susan M. Collins,REP,12
+ARO,Nashville Plt,Troy D. Jackson,DEM,7
+ARO,Nashville Plt,Others,,0
+ARO,New Canada/Cross Lake Twp,Susan M. Collins,REP,184
+ARO,New Canada/Cross Lake Twp,Troy D. Jackson,DEM,97
+ARO,New Canada/Cross Lake Twp,Others,,0
+ARO,New Limerick,Susan M. Collins,REP,221
+ARO,New Limerick,Troy D. Jackson,DEM,70
+ARO,New Limerick,Others,,0
+ARO,New Sweden,Susan M. Collins,REP,187
+ARO,New Sweden,Troy D. Jackson,DEM,106
+ARO,New Sweden,Others,,0
+ARO,Oakfield,Susan M. Collins,REP,270
+ARO,Oakfield,Troy D. Jackson,DEM,84
+ARO,Oakfield,Others,,0
+ARO,Orient,Susan M. Collins,REP,61
+ARO,Orient,Troy D. Jackson,DEM,14
+ARO,Orient,Others,,0
+ARO,Perham,Susan M. Collins,REP,151
+ARO,Perham,Troy D. Jackson,DEM,39
+ARO,Perham,Others,,1
+ARO,Portage Lake,Susan M. Collins,REP,164
+ARO,Portage Lake,Troy D. Jackson,DEM,73
+ARO,Portage Lake,Others,,0
+ARO,Presque Isle,Susan M. Collins,REP,1931
+ARO,Presque Isle,Troy D. Jackson,DEM,1378
+ARO,Presque Isle,Others,,4
+ARO,Reed Plt,Susan M. Collins,REP,55
+ARO,Reed Plt,Troy D. Jackson,DEM,9
+ARO,Reed Plt,Others,,0
+ARO,Saint Agatha/Sinclair,Susan M. Collins,REP,321
+ARO,Saint Agatha/Sinclair,Troy D. Jackson,DEM,213
+ARO,Saint Agatha/Sinclair,Others,,0
+ARO,Saint Francis,Susan M. Collins,REP,106
+ARO,Saint Francis,Troy D. Jackson,DEM,104
+ARO,Saint Francis,Others,,0
+ARO,Saint John Plt,Susan M. Collins,REP,88
+ARO,Saint John Plt,Troy D. Jackson,DEM,48
+ARO,Saint John Plt,Others,,0
+ARO,Sherman,Susan M. Collins,REP,320
+ARO,Sherman,Troy D. Jackson,DEM,71
+ARO,Sherman,Others,,0
+ARO,Smyrna,Susan M. Collins,REP,105
+ARO,Smyrna,Troy D. Jackson,DEM,45
+ARO,Smyrna,Others,,0
+ARO,Stockholm/Madawaska Lake,Susan M. Collins,REP,147
+ARO,Stockholm/Madawaska Lake,Troy D. Jackson,DEM,102
+ARO,Stockholm/Madawaska Lake,Others,,0
+ARO,Van Buren,Susan M. Collins,REP,375
+ARO,Van Buren,Troy D. Jackson,DEM,327
+ARO,Van Buren,Others,,0
+ARO,Wade,Susan M. Collins,REP,98
+ARO,Wade,Troy D. Jackson,DEM,49
+ARO,Wade,Others,,1
+ARO,Wallagrass,Susan M. Collins,REP,149
+ARO,Wallagrass,Troy D. Jackson,DEM,110
+ARO,Wallagrass,Others,,1
+ARO,Washburn,Susan M. Collins,REP,455
+ARO,Washburn,Troy D. Jackson,DEM,189
+ARO,Washburn,Others,,0
+ARO,Westfield,Susan M. Collins,REP,160
+ARO,Westfield,Troy D. Jackson,DEM,58
+ARO,Westfield,Others,,0
+ARO,Westmanland,Susan M. Collins,REP,31
+ARO,Westmanland,Troy D. Jackson,DEM,22
+ARO,Westmanland,Others,,0
+ARO,Weston,Susan M. Collins,REP,144
+ARO,Weston,Troy D. Jackson,DEM,24
+ARO,Weston,Others,,0
+ARO,Winterville Plt/T15 R6 WELS,Susan M. Collins,REP,71
+ARO,Winterville Plt/T15 R6 WELS,Troy D. Jackson,DEM,46
+ARO,Winterville Plt/T15 R6 WELS,Others,,0
+ARO,Woodland,Susan M. Collins,REP,387
+ARO,Woodland,Troy D. Jackson,DEM,182
+ARO,Woodland,Others,,0
+CUM,Baldwin,Susan M. Collins,REP,566
+CUM,Baldwin,Troy D. Jackson,DEM,284
+CUM,Baldwin,Others,,0
+CUM,Bridgton,Susan M. Collins,REP,1482
+CUM,Bridgton,Troy D. Jackson,DEM,1572
+CUM,Bridgton,Others,,4
+CUM,Brunswick,Susan M. Collins,REP,3605
+CUM,Brunswick,Troy D. Jackson,DEM,9823
+CUM,Brunswick,Others,,2
+CUM,Cape Elizabeth,Susan M. Collins,REP,1602
+CUM,Cape Elizabeth,Troy D. Jackson,DEM,4661
+CUM,Cape Elizabeth,Others,,5
+CUM,Casco,Susan M. Collins,REP,1039
+CUM,Casco,Troy D. Jackson,DEM,919
+CUM,Casco,Others,,1
+CUM,Chebeague Island,Susan M. Collins,REP,84
+CUM,Chebeague Island,Troy D. Jackson,DEM,221
+CUM,Chebeague Island,Others,,0
+CUM,Cumberland,Susan M. Collins,REP,1940
+CUM,Cumberland,Troy D. Jackson,DEM,3757
+CUM,Cumberland,Others,,3
+CUM,Falmouth,Susan M. Collins,REP,2922
+CUM,Falmouth,Troy D. Jackson,DEM,5473
+CUM,Falmouth,Others,,2
+CUM,Freeport,Susan M. Collins,REP,1663
+CUM,Freeport,Troy D. Jackson,DEM,3929
+CUM,Freeport,Others,,3
+CUM,Frye Island,Susan M. Collins,REP,23
+CUM,Frye Island,Troy D. Jackson,DEM,20
+CUM,Frye Island,Others,,0
+CUM,Gorham,Susan M. Collins,REP,4189
+CUM,Gorham,Troy D. Jackson,DEM,5815
+CUM,Gorham,Others,,9
+CUM,Gray,Susan M. Collins,REP,2456
+CUM,Gray,Troy D. Jackson,DEM,2410
+CUM,Gray,Others,,0
+CUM,Harpswell,Susan M. Collins,REP,1478
+CUM,Harpswell,Troy D. Jackson,DEM,2059
+CUM,Harpswell,Others,,2
+CUM,Harrison,Susan M. Collins,REP,781
+CUM,Harrison,Troy D. Jackson,DEM,671
+CUM,Harrison,Others,,0
+CUM,Long Island,Susan M. Collins,REP,60
+CUM,Long Island,Troy D. Jackson,DEM,115
+CUM,Long Island,Others,,0
+CUM,Naples,Susan M. Collins,REP,1333
+CUM,Naples,Troy D. Jackson,DEM,891
+CUM,Naples,Others,,6
+CUM,New Gloucester,Susan M. Collins,REP,1719
+CUM,New Gloucester,Troy D. Jackson,DEM,1551
+CUM,New Gloucester,Others,,2
+CUM,North Yarmouth,Susan M. Collins,REP,1110
+CUM,North Yarmouth,Troy D. Jackson,DEM,1765
+CUM,North Yarmouth,Others,,1
+CUM,Portland,Susan M. Collins,REP,5739
+CUM,Portland,Troy D. Jackson,DEM,31200
+CUM,Portland,Others,,22
+CUM,Pownal,Susan M. Collins,REP,486
+CUM,Pownal,Troy D. Jackson,DEM,683
+CUM,Pownal,Others,,2
+CUM,Raymond,Susan M. Collins,REP,1405
+CUM,Raymond,Troy D. Jackson,DEM,1434
+CUM,Raymond,Others,,1
+CUM,Scarborough,Susan M. Collins,REP,5095
+CUM,Scarborough,Troy D. Jackson,DEM,8759
+CUM,Scarborough,Others,,8
+CUM,Sebago,Susan M. Collins,REP,630
+CUM,Sebago,Troy D. Jackson,DEM,462
+CUM,Sebago,Others,,0
+CUM,South Portland,Susan M. Collins,REP,3432
+CUM,South Portland,Troy D. Jackson,DEM,11077
+CUM,South Portland,Others,,9
+CUM,Standish,Susan M. Collins,REP,2885
+CUM,Standish,Troy D. Jackson,DEM,2413
+CUM,Standish,Others,,21
+CUM,Westbrook,Susan M. Collins,REP,3047
+CUM,Westbrook,Troy D. Jackson,DEM,6505
+CUM,Westbrook,Others,,22
+CUM,Windham,Susan M. Collins,REP,4941
+CUM,Windham,Troy D. Jackson,DEM,5196
+CUM,Windham,Others,,12
+CUM,Yarmouth,Susan M. Collins,REP,1524
+CUM,Yarmouth,Troy D. Jackson,DEM,4166
+CUM,Yarmouth,Others,,4
+FRA,Avon,Susan M. Collins,REP,160
+FRA,Avon,Troy D. Jackson,DEM,63
+FRA,Avon,Others,,0
+FRA,Carrabassett Valley,Susan M. Collins,REP,195
+FRA,Carrabassett Valley,Troy D. Jackson,DEM,312
+FRA,Carrabassett Valley,Others,,0
+FRA,Carthage,Susan M. Collins,REP,192
+FRA,Carthage,Troy D. Jackson,DEM,68
+FRA,Carthage,Others,,0
+FRA,Chesterville,Susan M. Collins,REP,456
+FRA,Chesterville,Troy D. Jackson,DEM,256
+FRA,Chesterville,Others,,1
+FRA,Coplin Plt/Wyman Twp,Susan M. Collins,REP,61
+FRA,Coplin Plt/Wyman Twp,Troy D. Jackson,DEM,43
+FRA,Coplin Plt/Wyman Twp,Others,,0
+FRA,Dallas Plt,Susan M. Collins,REP,122
+FRA,Dallas Plt,Troy D. Jackson,DEM,84
+FRA,Dallas Plt,Others,,1
+FRA,Eustis/Wyman Twp/Spring Lake Twp,Susan M. Collins,REP,275
+FRA,Eustis/Wyman Twp/Spring Lake Twp,Troy D. Jackson,DEM,152
+FRA,Eustis/Wyman Twp/Spring Lake Twp,Others,,0
+FRA,Farmington,Susan M. Collins,REP,1542
+FRA,Farmington,Troy D. Jackson,DEM,1806
+FRA,Farmington,Others,,4
+FRA,Industry,Susan M. Collins,REP,253
+FRA,Industry,Troy D. Jackson,DEM,181
+FRA,Industry,Others,,0
+FRA,Jay,Susan M. Collins,REP,1248
+FRA,Jay,Troy D. Jackson,DEM,950
+FRA,Jay,Others,,0
+FRA,Kingfield,Susan M. Collins,REP,422
+FRA,Kingfield,Troy D. Jackson,DEM,341
+FRA,Kingfield,Others,,4
+FRA,New Sharon,Susan M. Collins,REP,505
+FRA,New Sharon,Troy D. Jackson,DEM,356
+FRA,New Sharon,Others,,0
+FRA,New Vineyard,Susan M. Collins,REP,266
+FRA,New Vineyard,Troy D. Jackson,DEM,153
+FRA,New Vineyard,Others,,0
+FRA,Phillips/Madrid Twp,Susan M. Collins,REP,389
+FRA,Phillips/Madrid Twp,Troy D. Jackson,DEM,192
+FRA,Phillips/Madrid Twp,Others,,0
+FRA,Rangeley/Adamstown/Cupsuptic,Susan M. Collins,REP,468
+FRA,Rangeley/Adamstown/Cupsuptic,Troy D. Jackson,DEM,286
+FRA,Rangeley/Adamstown/Cupsuptic,Others,,0
+FRA,Rangeley Plt,Susan M. Collins,REP,89
+FRA,Rangeley Plt,Troy D. Jackson,DEM,47
+FRA,Rangeley Plt,Others,,2
+FRA,Sandy River Plt,Susan M. Collins,REP,51
+FRA,Sandy River Plt,Troy D. Jackson,DEM,53
+FRA,Sandy River Plt,Others,,0
+FRA,Strong/Freeman/Salem Twp,Susan M. Collins,REP,542
+FRA,Strong/Freeman/Salem Twp,Troy D. Jackson,DEM,256
+FRA,Strong/Freeman/Salem Twp,Others,,0
+FRA,Temple,Susan M. Collins,REP,156
+FRA,Temple,Troy D. Jackson,DEM,134
+FRA,Temple,Others,,1
+FRA,Weld,Susan M. Collins,REP,156
+FRA,Weld,Troy D. Jackson,DEM,126
+FRA,Weld,Others,,0
+FRA,Wilton/Perkins/Washington Twp,Susan M. Collins,REP,1057
+FRA,Wilton/Perkins/Washington Twp,Troy D. Jackson,DEM,782
+FRA,Wilton/Perkins/Washington Twp,Others,,2
+HAN,Amherst,Susan M. Collins,REP,100
+HAN,Amherst,Troy D. Jackson,DEM,62
+HAN,Amherst,Others,,1
+HAN,Aurora,Susan M. Collins,REP,49
+HAN,Aurora,Troy D. Jackson,DEM,16
+HAN,Aurora,Others,,0
+HAN,Bar Harbor,Susan M. Collins,REP,794
+HAN,Bar Harbor,Troy D. Jackson,DEM,2420
+HAN,Bar Harbor,Others,,3
+HAN,Blue Hill,Susan M. Collins,REP,576
+HAN,Blue Hill,Troy D. Jackson,DEM,1289
+HAN,Blue Hill,Others,,4
+HAN,Brooklin,Susan M. Collins,REP,168
+HAN,Brooklin,Troy D. Jackson,DEM,400
+HAN,Brooklin,Others,,0
+HAN,Brooksville,Susan M. Collins,REP,228
+HAN,Brooksville,Troy D. Jackson,DEM,415
+HAN,Brooksville,Others,,0
+HAN,Bucksport,Susan M. Collins,REP,1355
+HAN,Bucksport,Troy D. Jackson,DEM,1181
+HAN,Bucksport,Others,,1
+HAN,Castine,Susan M. Collins,REP,133
+HAN,Castine,Troy D. Jackson,DEM,348
+HAN,Castine,Others,,0
+HAN,Cranberry Isles,Susan M. Collins,REP,30
+HAN,Cranberry Isles,Troy D. Jackson,DEM,89
+HAN,Cranberry Isles,Others,,0
+HAN,Dedham,Susan M. Collins,REP,608
+HAN,Dedham,Troy D. Jackson,DEM,483
+HAN,Dedham,Others,,0
+HAN,Deer Isle,Susan M. Collins,REP,467
+HAN,Deer Isle,Troy D. Jackson,DEM,694
+HAN,Deer Isle,Others,,0
+HAN,Eastbrook,Susan M. Collins,REP,166
+HAN,Eastbrook,Troy D. Jackson,DEM,69
+HAN,Eastbrook,Others,,2
+HAN,Ellsworth/Fletchers Landing Twp,Susan M. Collins,REP,2202
+HAN,Ellsworth/Fletchers Landing Twp,Troy D. Jackson,DEM,2028
+HAN,Ellsworth/Fletchers Landing Twp,Others,,3
+HAN,Franklin/T10 SD/T9 SD,Susan M. Collins,REP,459
+HAN,Franklin/T10 SD/T9 SD,Troy D. Jackson,DEM,361
+HAN,Franklin/T10 SD/T9 SD,Others,,0
+HAN,Frenchboro,Susan M. Collins,REP,15
+HAN,Frenchboro,Troy D. Jackson,DEM,8
+HAN,Frenchboro,Others,,0
+HAN,Gouldsboro/T7 SD,Susan M. Collins,REP,568
+HAN,Gouldsboro/T7 SD,Troy D. Jackson,DEM,456
+HAN,Gouldsboro/T7 SD,Others,,0
+HAN,Great Pond,Susan M. Collins,REP,24
+HAN,Great Pond,Troy D. Jackson,DEM,18
+HAN,Great Pond,Others,,0
+HAN,Hancock,Susan M. Collins,REP,743
+HAN,Hancock,Troy D. Jackson,DEM,557
+HAN,Hancock,Others,,0
+HAN,Lamoine,Susan M. Collins,REP,547
+HAN,Lamoine,Troy D. Jackson,DEM,534
+HAN,Lamoine,Others,,0
+HAN,Mariaville,Susan M. Collins,REP,178
+HAN,Mariaville,Troy D. Jackson,DEM,115
+HAN,Mariaville,Others,,0
+HAN,Mount Desert,Susan M. Collins,REP,373
+HAN,Mount Desert,Troy D. Jackson,DEM,879
+HAN,Mount Desert,Others,,0
+HAN,Orland,Susan M. Collins,REP,709
+HAN,Orland,Troy D. Jackson,DEM,659
+HAN,Orland,Others,,0
+HAN,Osborn,Susan M. Collins,REP,25
+HAN,Osborn,Troy D. Jackson,DEM,5
+HAN,Osborn,Others,,0
+HAN,Otis,Susan M. Collins,REP,320
+HAN,Otis,Troy D. Jackson,DEM,118
+HAN,Otis,Others,,0
+HAN,Penobscot,Susan M. Collins,REP,337
+HAN,Penobscot,Troy D. Jackson,DEM,417
+HAN,Penobscot,Others,,3
+HAN,Sedgwick,Susan M. Collins,REP,269
+HAN,Sedgwick,Troy D. Jackson,DEM,466
+HAN,Sedgwick,Others,,2
+HAN,Sorrento,Susan M. Collins,REP,96
+HAN,Sorrento,Troy D. Jackson,DEM,83
+HAN,Sorrento,Others,,0
+HAN,Southwest Harbor,Susan M. Collins,REP,348
+HAN,Southwest Harbor,Troy D. Jackson,DEM,685
+HAN,Southwest Harbor,Others,,2
+HAN,Stonington,Susan M. Collins,REP,197
+HAN,Stonington,Troy D. Jackson,DEM,346
+HAN,Stonington,Others,,0
+HAN,Sullivan,Susan M. Collins,REP,338
+HAN,Sullivan,Troy D. Jackson,DEM,317
+HAN,Sullivan,Others,,1
+HAN,Surry,Susan M. Collins,REP,500
+HAN,Surry,Troy D. Jackson,DEM,541
+HAN,Surry,Others,,1
+HAN,Swans Island,Susan M. Collins,REP,119
+HAN,Swans Island,Troy D. Jackson,DEM,105
+HAN,Swans Island,Others,,1
+HAN,T22 MD,Susan M. Collins,REP,1
+HAN,T22 MD,Troy D. Jackson,DEM,0
+HAN,T22 MD,Others,,0
+HAN,Tremont,Susan M. Collins,REP,407
+HAN,Tremont,Troy D. Jackson,DEM,518
+HAN,Tremont,Others,,1
+HAN,Trenton,Susan M. Collins,REP,420
+HAN,Trenton,Troy D. Jackson,DEM,447
+HAN,Trenton,Others,,0
+HAN,Verona Island,Susan M. Collins,REP,172
+HAN,Verona Island,Troy D. Jackson,DEM,115
+HAN,Verona Island,Others,,0
+HAN,Waltham,Susan M. Collins,REP,177
+HAN,Waltham,Troy D. Jackson,DEM,56
+HAN,Waltham,Others,,0
+HAN,Winter Harbor,Susan M. Collins,REP,163
+HAN,Winter Harbor,Troy D. Jackson,DEM,127
+HAN,Winter Harbor,Others,,0
+KEN,Albion/Unity Twp,Susan M. Collins,REP,730
+KEN,Albion/Unity Twp,Troy D. Jackson,DEM,336
+KEN,Albion/Unity Twp,Others,,0
+KEN,Augusta,Susan M. Collins,REP,3863
+KEN,Augusta,Troy D. Jackson,DEM,4410
+KEN,Augusta,Others,,14
+KEN,Belgrade,Susan M. Collins,REP,1073
+KEN,Belgrade,Troy D. Jackson,DEM,810
+KEN,Belgrade,Others,,1
+KEN,Benton,Susan M. Collins,REP,953
+KEN,Benton,Troy D. Jackson,DEM,421
+KEN,Benton,Others,,3
+KEN,Chelsea,Susan M. Collins,REP,794
+KEN,Chelsea,Troy D. Jackson,DEM,482
+KEN,Chelsea,Others,,1
+KEN,China,Susan M. Collins,REP,1333
+KEN,China,Troy D. Jackson,DEM,871
+KEN,China,Others,,1
+KEN,Clinton,Susan M. Collins,REP,982
+KEN,Clinton,Troy D. Jackson,DEM,460
+KEN,Clinton,Others,,1
+KEN,Farmingdale,Susan M. Collins,REP,801
+KEN,Farmingdale,Troy D. Jackson,DEM,788
+KEN,Farmingdale,Others,,0
+KEN,Fayette,Susan M. Collins,REP,430
+KEN,Fayette,Troy D. Jackson,DEM,340
+KEN,Fayette,Others,,0
+KEN,Gardiner,Susan M. Collins,REP,1238
+KEN,Gardiner,Troy D. Jackson,DEM,1635
+KEN,Gardiner,Others,,0
+KEN,Hallowell,Susan M. Collins,REP,491
+KEN,Hallowell,Troy D. Jackson,DEM,1233
+KEN,Hallowell,Others,,2
+KEN,Litchfield,Susan M. Collins,REP,1236
+KEN,Litchfield,Troy D. Jackson,DEM,709
+KEN,Litchfield,Others,,1
+KEN,Manchester,Susan M. Collins,REP,837
+KEN,Manchester,Troy D. Jackson,DEM,656
+KEN,Manchester,Others,,0
+KEN,Monmouth,Susan M. Collins,REP,1403
+KEN,Monmouth,Troy D. Jackson,DEM,838
+KEN,Monmouth,Others,,0
+KEN,Mount Vernon,Susan M. Collins,REP,568
+KEN,Mount Vernon,Troy D. Jackson,DEM,504
+KEN,Mount Vernon,Others,,0
+KEN,Oakland,Susan M. Collins,REP,1758
+KEN,Oakland,Troy D. Jackson,DEM,1325
+KEN,Oakland,Others,,1
+KEN,Pittston,Susan M. Collins,REP,951
+KEN,Pittston,Troy D. Jackson,DEM,559
+KEN,Pittston,Others,,0
+KEN,Randolph,Susan M. Collins,REP,476
+KEN,Randolph,Troy D. Jackson,DEM,403
+KEN,Randolph,Others,,0
+KEN,Readfield,Susan M. Collins,REP,834
+KEN,Readfield,Troy D. Jackson,DEM,769
+KEN,Readfield,Others,,1
+KEN,Rome,Susan M. Collins,REP,308
+KEN,Rome,Troy D. Jackson,DEM,296
+KEN,Rome,Others,,0
+KEN,Sidney,Susan M. Collins,REP,1697
+KEN,Sidney,Troy D. Jackson,DEM,983
+KEN,Sidney,Others,,0
+KEN,Vassalboro,Susan M. Collins,REP,1308
+KEN,Vassalboro,Troy D. Jackson,DEM,922
+KEN,Vassalboro,Others,,0
+KEN,Vienna,Susan M. Collins,REP,198
+KEN,Vienna,Troy D. Jackson,DEM,178
+KEN,Vienna,Others,,1
+KEN,Waterville,Susan M. Collins,REP,2200
+KEN,Waterville,Troy D. Jackson,DEM,3902
+KEN,Waterville,Others,,6
+KEN,Wayne,Susan M. Collins,REP,353
+KEN,Wayne,Troy D. Jackson,DEM,426
+KEN,Wayne,Others,,0
+KEN,West Gardiner,Susan M. Collins,REP,1345
+KEN,West Gardiner,Troy D. Jackson,DEM,864
+KEN,West Gardiner,Others,,0
+KEN,Windsor,Susan M. Collins,REP,907
+KEN,Windsor,Troy D. Jackson,DEM,401
+KEN,Windsor,Others,,0
+KEN,Winslow,Susan M. Collins,REP,2173
+KEN,Winslow,Troy D. Jackson,DEM,1803
+KEN,Winslow,Others,,0
+KEN,Winthrop,Susan M. Collins,REP,1728
+KEN,Winthrop,Troy D. Jackson,DEM,1657
+KEN,Winthrop,Others,,0
+KNO,Appleton,Susan M. Collins,REP,402
+KNO,Appleton,Troy D. Jackson,DEM,459
+KNO,Appleton,Others,,3
+KNO,Camden,Susan M. Collins,REP,806
+KNO,Camden,Troy D. Jackson,DEM,2597
+KNO,Camden,Others,,2
+KNO,Cushing,Susan M. Collins,REP,512
+KNO,Cushing,Troy D. Jackson,DEM,385
+KNO,Cushing,Others,,1
+KNO,Friendship,Susan M. Collins,REP,456
+KNO,Friendship,Troy D. Jackson,DEM,260
+KNO,Friendship,Others,,0
+KNO,Hope,Susan M. Collins,REP,457
+KNO,Hope,Troy D. Jackson,DEM,586
+KNO,Hope,Others,,1
+KNO,Isle Au Haut,Susan M. Collins,REP,12
+KNO,Isle Au Haut,Troy D. Jackson,DEM,39
+KNO,Isle Au Haut,Others,,0
+KNO,Matinicus Isle Plt,Susan M. Collins,REP,18
+KNO,Matinicus Isle Plt,Troy D. Jackson,DEM,32
+KNO,Matinicus Isle Plt,Others,,0
+KNO,North Haven,Susan M. Collins,REP,70
+KNO,North Haven,Troy D. Jackson,DEM,206
+KNO,North Haven,Others,,0
+KNO,Owls Head,Susan M. Collins,REP,466
+KNO,Owls Head,Troy D. Jackson,DEM,526
+KNO,Owls Head,Others,,0
+KNO,Rockland,Susan M. Collins,REP,1090
+KNO,Rockland,Troy D. Jackson,DEM,2382
+KNO,Rockland,Others,,2
+KNO,Rockport,Susan M. Collins,REP,745
+KNO,Rockport,Troy D. Jackson,DEM,1543
+KNO,Rockport,Others,,2
+KNO,Saint George,Susan M. Collins,REP,699
+KNO,Saint George,Troy D. Jackson,DEM,964
+KNO,Saint George,Others,,0
+KNO,South Thomaston,Susan M. Collins,REP,437
+KNO,South Thomaston,Troy D. Jackson,DEM,496
+KNO,South Thomaston,Others,,1
+KNO,Thomaston,Susan M. Collins,REP,618
+KNO,Thomaston,Troy D. Jackson,DEM,802
+KNO,Thomaston,Others,,2
+KNO,Union,Susan M. Collins,REP,780
+KNO,Union,Troy D. Jackson,DEM,686
+KNO,Union,Others,,2
+KNO,Vinalhaven,Susan M. Collins,REP,271
+KNO,Vinalhaven,Troy D. Jackson,DEM,428
+KNO,Vinalhaven,Others,,0
+KNO,Warren,Susan M. Collins,REP,1220
+KNO,Warren,Troy D. Jackson,DEM,847
+KNO,Warren,Others,,0
+KNO,Washington,Susan M. Collins,REP,508
+KNO,Washington,Troy D. Jackson,DEM,349
+KNO,Washington,Others,,0
+LIN,Alna,Susan M. Collins,REP,186
+LIN,Alna,Troy D. Jackson,DEM,311
+LIN,Alna,Others,,0
+LIN,Boothbay,Susan M. Collins,REP,866
+LIN,Boothbay,Troy D. Jackson,DEM,1106
+LIN,Boothbay,Others,,1
+LIN,Boothbay Harbor,Susan M. Collins,REP,536
+LIN,Boothbay Harbor,Troy D. Jackson,DEM,723
+LIN,Boothbay Harbor,Others,,0
+LIN,Bremen,Susan M. Collins,REP,182
+LIN,Bremen,Troy D. Jackson,DEM,388
+LIN,Bremen,Others,,0
+LIN,Bristol/Louds Island Twp,Susan M. Collins,REP,799
+LIN,Bristol/Louds Island Twp,Troy D. Jackson,DEM,1219
+LIN,Bristol/Louds Island Twp,Others,,1
+LIN,Damariscotta,Susan M. Collins,REP,424
+LIN,Damariscotta,Troy D. Jackson,DEM,888
+LIN,Damariscotta,Others,,1
+LIN,Dresden,Susan M. Collins,REP,592
+LIN,Dresden,Troy D. Jackson,DEM,487
+LIN,Dresden,Others,,0
+LIN,Edgecomb,Susan M. Collins,REP,319
+LIN,Edgecomb,Troy D. Jackson,DEM,487
+LIN,Edgecomb,Others,,0
+LIN,Jefferson,Susan M. Collins,REP,901
+LIN,Jefferson,Troy D. Jackson,DEM,660
+LIN,Jefferson,Others,,0
+LIN,Monhegan Island Plt,Susan M. Collins,REP,13
+LIN,Monhegan Island Plt,Troy D. Jackson,DEM,53
+LIN,Monhegan Island Plt,Others,,0
+LIN,Newcastle,Susan M. Collins,REP,400
+LIN,Newcastle,Troy D. Jackson,DEM,913
+LIN,Newcastle,Others,,2
+LIN,Nobleboro,Susan M. Collins,REP,606
+LIN,Nobleboro,Troy D. Jackson,DEM,645
+LIN,Nobleboro,Others,,0
+LIN,Somerville,Susan M. Collins,REP,203
+LIN,Somerville,Troy D. Jackson,DEM,112
+LIN,Somerville,Others,,0
+LIN,South Bristol,Susan M. Collins,REP,261
+LIN,South Bristol,Troy D. Jackson,DEM,416
+LIN,South Bristol,Others,,1
+LIN,Southport,Susan M. Collins,REP,190
+LIN,Southport,Troy D. Jackson,DEM,231
+LIN,Southport,Others,,0
+LIN,Waldoboro,Susan M. Collins,REP,1372
+LIN,Waldoboro,Troy D. Jackson,DEM,1210
+LIN,Waldoboro,Others,,2
+LIN,Westport Island,Susan M. Collins,REP,225
+LIN,Westport Island,Troy D. Jackson,DEM,307
+LIN,Westport Island,Others,,0
+LIN,Whitefield,Susan M. Collins,REP,692
+LIN,Whitefield,Troy D. Jackson,DEM,598
+LIN,Whitefield,Others,,0
+LIN,Wiscasset,Susan M. Collins,REP,1053
+LIN,Wiscasset,Troy D. Jackson,DEM,1065
+LIN,Wiscasset,Others,,0
+OXF,Albany Twp,Susan M. Collins,REP,155
+OXF,Albany Twp,Troy D. Jackson,DEM,142
+OXF,Albany Twp,Others,,0
+OXF,Andover,Susan M. Collins,REP,287
+OXF,Andover,Troy D. Jackson,DEM,171
+OXF,Andover,Others,,0
+OXF,Bethel/Mason Twp,Susan M. Collins,REP,684
+OXF,Bethel/Mason Twp,Troy D. Jackson,DEM,868
+OXF,Bethel/Mason Twp,Others,,0
+OXF,Brownfield,Susan M. Collins,REP,461
+OXF,Brownfield,Troy D. Jackson,DEM,409
+OXF,Brownfield,Others,,0
+OXF,Buckfield,Susan M. Collins,REP,749
+OXF,Buckfield,Troy D. Jackson,DEM,369
+OXF,Buckfield,Others,,2
+OXF,Byron,Susan M. Collins,REP,69
+OXF,Byron,Troy D. Jackson,DEM,29
+OXF,Byron,Others,,0
+OXF,Canton,Susan M. Collins,REP,329
+OXF,Canton,Troy D. Jackson,DEM,128
+OXF,Canton,Others,,0
+OXF,Denmark,Susan M. Collins,REP,399
+OXF,Denmark,Troy D. Jackson,DEM,334
+OXF,Denmark,Others,,1
+OXF,Dixfield,Susan M. Collins,REP,725
+OXF,Dixfield,Troy D. Jackson,DEM,336
+OXF,Dixfield,Others,,1
+OXF,Fryeburg,Susan M. Collins,REP,728
+OXF,Fryeburg,Troy D. Jackson,DEM,943
+OXF,Fryeburg,Others,,0
+OXF,Gilead,Susan M. Collins,REP,43
+OXF,Gilead,Troy D. Jackson,DEM,54
+OXF,Gilead,Others,,2
+OXF,Greenwood,Susan M. Collins,REP,250
+OXF,Greenwood,Troy D. Jackson,DEM,273
+OXF,Greenwood,Others,,0
+OXF,Hanover,Susan M. Collins,REP,96
+OXF,Hanover,Troy D. Jackson,DEM,82
+OXF,Hanover,Others,,0
+OXF,Hartford,Susan M. Collins,REP,435
+OXF,Hartford,Troy D. Jackson,DEM,231
+OXF,Hartford,Others,,0
+OXF,Hebron,Susan M. Collins,REP,438
+OXF,Hebron,Troy D. Jackson,DEM,253
+OXF,Hebron,Others,,0
+OXF,Hiram,Susan M. Collins,REP,458
+OXF,Hiram,Troy D. Jackson,DEM,348
+OXF,Hiram,Others,,2
+OXF,Lincoln Plt/Magalloway Twp,Susan M. Collins,REP,35
+OXF,Lincoln Plt/Magalloway Twp,Troy D. Jackson,DEM,14
+OXF,Lincoln Plt/Magalloway Twp,Others,,0
+OXF,Lovell,Susan M. Collins,REP,327
+OXF,Lovell,Troy D. Jackson,DEM,382
+OXF,Lovell,Others,,0
+OXF,Mexico,Susan M. Collins,REP,603
+OXF,Mexico,Troy D. Jackson,DEM,396
+OXF,Mexico,Others,,0
+OXF,Newry,Susan M. Collins,REP,111
+OXF,Newry,Troy D. Jackson,DEM,127
+OXF,Newry,Others,,0
+OXF,Norway,Susan M. Collins,REP,1374
+OXF,Norway,Troy D. Jackson,DEM,1264
+OXF,Norway,Others,,1
+OXF,Otisfield,Susan M. Collins,REP,627
+OXF,Otisfield,Troy D. Jackson,DEM,458
+OXF,Otisfield,Others,,0
+OXF,Oxford,Susan M. Collins,REP,1329
+OXF,Oxford,Troy D. Jackson,DEM,654
+OXF,Oxford,Others,,2
+OXF,Paris,Susan M. Collins,REP,1407
+OXF,Paris,Troy D. Jackson,DEM,1001
+OXF,Paris,Others,,1
+OXF,Peru,Susan M. Collins,REP,513
+OXF,Peru,Troy D. Jackson,DEM,240
+OXF,Peru,Others,,0
+OXF,Porter,Susan M. Collins,REP,455
+OXF,Porter,Troy D. Jackson,DEM,279
+OXF,Porter,Others,,0
+OXF,Roxbury,Susan M. Collins,REP,164
+OXF,Roxbury,Troy D. Jackson,DEM,65
+OXF,Roxbury,Others,,0
+OXF,Rumford,Susan M. Collins,REP,1296
+OXF,Rumford,Troy D. Jackson,DEM,885
+OXF,Rumford,Others,,3
+OXF,Stoneham,Susan M. Collins,REP,83
+OXF,Stoneham,Troy D. Jackson,DEM,84
+OXF,Stoneham,Others,,0
+OXF,Stow,Susan M. Collins,REP,103
+OXF,Stow,Troy D. Jackson,DEM,116
+OXF,Stow,Others,,0
+OXF,Sumner,Susan M. Collins,REP,334
+OXF,Sumner,Troy D. Jackson,DEM,194
+OXF,Sumner,Others,,0
+OXF,Sweden,Susan M. Collins,REP,145
+OXF,Sweden,Troy D. Jackson,DEM,129
+OXF,Sweden,Others,,2
+OXF,Upton,Susan M. Collins,REP,39
+OXF,Upton,Troy D. Jackson,DEM,14
+OXF,Upton,Others,,0
+OXF,Waterford,Susan M. Collins,REP,509
+OXF,Waterford,Troy D. Jackson,DEM,354
+OXF,Waterford,Others,,0
+OXF,West Paris,Susan M. Collins,REP,525
+OXF,West Paris,Troy D. Jackson,DEM,303
+OXF,West Paris,Others,,0
+OXF,Woodstock/Milton Twp,Susan M. Collins,REP,466
+OXF,Woodstock/Milton Twp,Troy D. Jackson,DEM,309
+OXF,Woodstock/Milton Twp,Others,,0
+PEN,Alton,Susan M. Collins,REP,306
+PEN,Alton,Troy D. Jackson,DEM,143
+PEN,Alton,Others,,0
+PEN,Bangor,Susan M. Collins,REP,5541
+PEN,Bangor,Troy D. Jackson,DEM,7685
+PEN,Bangor,Others,,14
+PEN,Bradford,Susan M. Collins,REP,475
+PEN,Bradford,Troy D. Jackson,DEM,130
+PEN,Bradford,Others,,0
+PEN,Bradley,Susan M. Collins,REP,479
+PEN,Bradley,Troy D. Jackson,DEM,304
+PEN,Bradley,Others,,3
+PEN,Brewer,Susan M. Collins,REP,2342
+PEN,Brewer,Troy D. Jackson,DEM,2082
+PEN,Brewer,Others,,0
+PEN,Burlington/T3 ND (HAN),Susan M. Collins,REP,168
+PEN,Burlington/T3 ND (HAN),Troy D. Jackson,DEM,60
+PEN,Burlington/T3 ND (HAN),Others,,0
+PEN,Carmel,Susan M. Collins,REP,1064
+PEN,Carmel,Troy D. Jackson,DEM,457
+PEN,Carmel,Others,,0
+PEN,Carroll Plt,Susan M. Collins,REP,60
+PEN,Carroll Plt,Troy D. Jackson,DEM,14
+PEN,Carroll Plt,Others,,0
+PEN,Charleston,Susan M. Collins,REP,471
+PEN,Charleston,Troy D. Jackson,DEM,154
+PEN,Charleston,Others,,0
+PEN,Chester/Mattamiscontis Twp,Susan M. Collins,REP,239
+PEN,Chester/Mattamiscontis Twp,Troy D. Jackson,DEM,41
+PEN,Chester/Mattamiscontis Twp,Others,,0
+PEN,Clifton,Susan M. Collins,REP,278
+PEN,Clifton,Troy D. Jackson,DEM,158
+PEN,Clifton,Others,,0
+PEN,Corinna,Susan M. Collins,REP,753
+PEN,Corinna,Troy D. Jackson,DEM,261
+PEN,Corinna,Others,,0
+PEN,Corinth,Susan M. Collins,REP,1050
+PEN,Corinth,Troy D. Jackson,DEM,271
+PEN,Corinth,Others,,1
+PEN,Dexter,Susan M. Collins,REP,1073
+PEN,Dexter,Troy D. Jackson,DEM,514
+PEN,Dexter,Others,,0
+PEN,Dixmont,Susan M. Collins,REP,445
+PEN,Dixmont,Troy D. Jackson,DEM,200
+PEN,Dixmont,Others,,0
+PEN,Drew Twp,Susan M. Collins,REP,10
+PEN,Drew Twp,Troy D. Jackson,DEM,2
+PEN,Drew Twp,Others,,0
+PEN,East Millinocket,Susan M. Collins,REP,473
+PEN,East Millinocket,Troy D. Jackson,DEM,249
+PEN,East Millinocket,Others,,0
+PEN,Eddington,Susan M. Collins,REP,884
+PEN,Eddington,Troy D. Jackson,DEM,400
+PEN,Eddington,Others,,2
+PEN,Edinburg/Argyle Twp,Susan M. Collins,REP,63
+PEN,Edinburg/Argyle Twp,Troy D. Jackson,DEM,33
+PEN,Edinburg/Argyle Twp,Others,,0
+PEN,Enfield,Susan M. Collins,REP,538
+PEN,Enfield,Troy D. Jackson,DEM,200
+PEN,Enfield,Others,,0
+PEN,Etna,Susan M. Collins,REP,423
+PEN,Etna,Troy D. Jackson,DEM,181
+PEN,Etna,Others,,0
+PEN,Exeter,Susan M. Collins,REP,348
+PEN,Exeter,Troy D. Jackson,DEM,130
+PEN,Exeter,Others,,1
+PEN,Garland,Susan M. Collins,REP,391
+PEN,Garland,Troy D. Jackson,DEM,141
+PEN,Garland,Others,,0
+PEN,Glenburn,Susan M. Collins,REP,1518
+PEN,Glenburn,Troy D. Jackson,DEM,853
+PEN,Glenburn,Others,,0
+PEN,Greenbush,Susan M. Collins,REP,438
+PEN,Greenbush,Troy D. Jackson,DEM,165
+PEN,Greenbush,Others,,1
+PEN,Hampden,Susan M. Collins,REP,2346
+PEN,Hampden,Troy D. Jackson,DEM,2021
+PEN,Hampden,Others,,8
+PEN,Hermon,Susan M. Collins,REP,2280
+PEN,Hermon,Troy D. Jackson,DEM,1269
+PEN,Hermon,Others,,4
+PEN,Holden,Susan M. Collins,REP,1200
+PEN,Holden,Troy D. Jackson,DEM,717
+PEN,Holden,Others,,1
+PEN,Howland,Susan M. Collins,REP,392
+PEN,Howland,Troy D. Jackson,DEM,146
+PEN,Howland,Others,,0
+PEN,Hudson,Susan M. Collins,REP,584
+PEN,Hudson,Troy D. Jackson,DEM,187
+PEN,Hudson,Others,,1
+PEN,Kenduskeag,Susan M. Collins,REP,484
+PEN,Kenduskeag,Troy D. Jackson,DEM,175
+PEN,Kenduskeag,Others,,0
+PEN,Lagrange,Susan M. Collins,REP,199
+PEN,Lagrange,Troy D. Jackson,DEM,59
+PEN,Lagrange,Others,,0
+PEN,Lakeville,Susan M. Collins,REP,47
+PEN,Lakeville,Troy D. Jackson,DEM,28
+PEN,Lakeville,Others,,0
+PEN,Lee,Susan M. Collins,REP,343
+PEN,Lee,Troy D. Jackson,DEM,116
+PEN,Lee,Others,,1
+PEN,Levant,Susan M. Collins,REP,1060
+PEN,Levant,Troy D. Jackson,DEM,423
+PEN,Levant,Others,,2
+PEN,Lincoln,Susan M. Collins,REP,1684
+PEN,Lincoln,Troy D. Jackson,DEM,641
+PEN,Lincoln,Others,,0
+PEN,Lowell,Susan M. Collins,REP,190
+PEN,Lowell,Troy D. Jackson,DEM,60
+PEN,Lowell,Others,,0
+PEN,Mattawamkeag/ARO Twps,Susan M. Collins,REP,252
+PEN,Mattawamkeag/ARO Twps,Troy D. Jackson,DEM,100
+PEN,Mattawamkeag/ARO Twps,Others,,0
+PEN,Maxfield,Susan M. Collins,REP,53
+PEN,Maxfield,Troy D. Jackson,DEM,12
+PEN,Maxfield,Others,,0
+PEN,Medway/Molunkus Twp (ARO),Susan M. Collins,REP,462
+PEN,Medway/Molunkus Twp (ARO),Troy D. Jackson,DEM,147
+PEN,Medway/Molunkus Twp (ARO),Others,,0
+PEN,Milford/Greenfield Twp,Susan M. Collins,REP,902
+PEN,Milford/Greenfield Twp,Troy D. Jackson,DEM,664
+PEN,Milford/Greenfield Twp,Others,,1
+PEN,Millinocket/PEN and PIS Twps,Susan M. Collins,REP,1340
+PEN,Millinocket/PEN and PIS Twps,Troy D. Jackson,DEM,843
+PEN,Millinocket/PEN and PIS Twps,Others,,1
+PEN,Mount Chase,Susan M. Collins,REP,103
+PEN,Mount Chase,Troy D. Jackson,DEM,33
+PEN,Mount Chase,Others,,0
+PEN,Newburgh,Susan M. Collins,REP,607
+PEN,Newburgh,Troy D. Jackson,DEM,308
+PEN,Newburgh,Others,,2
+PEN,Newport,Susan M. Collins,REP,1044
+PEN,Newport,Troy D. Jackson,DEM,483
+PEN,Newport,Others,,2
+PEN,Old Town/Argyle Twp,Susan M. Collins,REP,1525
+PEN,Old Town/Argyle Twp,Troy D. Jackson,DEM,2036
+PEN,Old Town/Argyle Twp,Others,,0
+PEN,Orono,Susan M. Collins,REP,1007
+PEN,Orono,Troy D. Jackson,DEM,3461
+PEN,Orono,Others,,9
+PEN,Orrington,Susan M. Collins,REP,1368
+PEN,Orrington,Troy D. Jackson,DEM,917
+PEN,Orrington,Others,,1
+PEN,Passadumkeag,Susan M. Collins,REP,142
+PEN,Passadumkeag,Troy D. Jackson,DEM,42
+PEN,Passadumkeag,Others,,2
+PEN,Patten,Susan M. Collins,REP,320
+PEN,Patten,Troy D. Jackson,DEM,99
+PEN,Patten,Others,,0
+PEN,Penobscot Nation Voting District/Argyle Twp,Susan M. Collins,REP,55
+PEN,Penobscot Nation Voting District/Argyle Twp,Troy D. Jackson,DEM,221
+PEN,Penobscot Nation Voting District/Argyle Twp,Others,,0
+PEN,Plymouth,Susan M. Collins,REP,475
+PEN,Plymouth,Troy D. Jackson,DEM,173
+PEN,Plymouth,Others,,0
+PEN,Seboeis Plt,Susan M. Collins,REP,18
+PEN,Seboeis Plt,Troy D. Jackson,DEM,6
+PEN,Seboeis Plt,Others,,0
+PEN,Springfield/Kingman Twp/Prentiss Twp,Susan M. Collins,REP,239
+PEN,Springfield/Kingman Twp/Prentiss Twp,Troy D. Jackson,DEM,55
+PEN,Springfield/Kingman Twp/Prentiss Twp,Others,,0
+PEN,Stacyville/ARO and PEN Twps,Susan M. Collins,REP,261
+PEN,Stacyville/ARO and PEN Twps,Troy D. Jackson,DEM,47
+PEN,Stacyville/ARO and PEN Twps,Others,,0
+PEN,Stetson,Susan M. Collins,REP,472
+PEN,Stetson,Troy D. Jackson,DEM,175
+PEN,Stetson,Others,,0
+PEN,Veazie,Susan M. Collins,REP,487
+PEN,Veazie,Troy D. Jackson,DEM,550
+PEN,Veazie,Others,,1
+PEN,Webster Plt,Susan M. Collins,REP,19
+PEN,Webster Plt,Troy D. Jackson,DEM,8
+PEN,Webster Plt,Others,,0
+PEN,Winn,Susan M. Collins,REP,128
+PEN,Winn,Troy D. Jackson,DEM,49
+PEN,Winn,Others,,0
+PEN,Woodville,Susan M. Collins,REP,98
+PEN,Woodville,Troy D. Jackson,DEM,16
+PEN,Woodville,Others,,0
+PIS,Abbot,Susan M. Collins,REP,254
+PIS,Abbot,Troy D. Jackson,DEM,97
+PIS,Abbot,Others,,0
+PIS,Atkinson Twp,Susan M. Collins,REP,106
+PIS,Atkinson Twp,Troy D. Jackson,DEM,35
+PIS,Atkinson Twp,Others,,0
+PIS,Beaver Cove,Susan M. Collins,REP,54
+PIS,Beaver Cove,Troy D. Jackson,DEM,45
+PIS,Beaver Cove,Others,,0
+PIS,Bowerbank,Susan M. Collins,REP,79
+PIS,Bowerbank,Troy D. Jackson,DEM,28
+PIS,Bowerbank,Others,,0
+PIS,Brownville/Twps,Susan M. Collins,REP,474
+PIS,Brownville/Twps,Troy D. Jackson,DEM,183
+PIS,Brownville/Twps,Others,,0
+PIS,Dover-Foxcroft,Susan M. Collins,REP,1256
+PIS,Dover-Foxcroft,Troy D. Jackson,DEM,733
+PIS,Dover-Foxcroft,Others,,2
+PIS,Greenville/PIS and SOM Twps,Susan M. Collins,REP,628
+PIS,Greenville/PIS and SOM Twps,Troy D. Jackson,DEM,344
+PIS,Greenville/PIS and SOM Twps,Others,,0
+PIS,Guilford/Kingsbury Plt,Susan M. Collins,REP,457
+PIS,Guilford/Kingsbury Plt,Troy D. Jackson,DEM,196
+PIS,Guilford/Kingsbury Plt,Others,,1
+PIS,Lake View Plt,Susan M. Collins,REP,93
+PIS,Lake View Plt,Troy D. Jackson,DEM,43
+PIS,Lake View Plt,Others,,0
+PIS,Medford,Susan M. Collins,REP,115
+PIS,Medford,Troy D. Jackson,DEM,46
+PIS,Medford,Others,,2
+PIS,Milo/Orneville Twp,Susan M. Collins,REP,681
+PIS,Milo/Orneville Twp,Troy D. Jackson,DEM,339
+PIS,Milo/Orneville Twp,Others,,0
+PIS,Monson/Twps,Susan M. Collins,REP,300
+PIS,Monson/Twps,Troy D. Jackson,DEM,143
+PIS,Monson/Twps,Others,,0
+PIS,Parkman,Susan M. Collins,REP,300
+PIS,Parkman,Troy D. Jackson,DEM,114
+PIS,Parkman,Others,,0
+PIS,Sangerville,Susan M. Collins,REP,463
+PIS,Sangerville,Troy D. Jackson,DEM,172
+PIS,Sangerville,Others,,1
+PIS,Sebec,Susan M. Collins,REP,272
+PIS,Sebec,Troy D. Jackson,DEM,87
+PIS,Sebec,Others,,0
+PIS,Shirley,Susan M. Collins,REP,94
+PIS,Shirley,Troy D. Jackson,DEM,33
+PIS,Shirley,Others,,0
+PIS,Wellington,Susan M. Collins,REP,76
+PIS,Wellington,Troy D. Jackson,DEM,40
+PIS,Wellington,Others,,0
+PIS,Willimantic,Susan M. Collins,REP,74
+PIS,Willimantic,Troy D. Jackson,DEM,14
+PIS,Willimantic,Others,,0
+SAG,Arrowsic,Susan M. Collins,REP,102
+SAG,Arrowsic,Troy D. Jackson,DEM,243
+SAG,Arrowsic,Others,,0
+SAG,Bath,Susan M. Collins,REP,1382
+SAG,Bath,Troy D. Jackson,DEM,3297
+SAG,Bath,Others,,0
+SAG,Bowdoin,Susan M. Collins,REP,1009
+SAG,Bowdoin,Troy D. Jackson,DEM,675
+SAG,Bowdoin,Others,,0
+SAG,Bowdoinham,Susan M. Collins,REP,868
+SAG,Bowdoinham,Troy D. Jackson,DEM,1019
+SAG,Bowdoinham,Others,,1
+SAG,Georgetown,Susan M. Collins,REP,258
+SAG,Georgetown,Troy D. Jackson,DEM,514
+SAG,Georgetown,Others,,0
+SAG,Phippsburg,Susan M. Collins,REP,752
+SAG,Phippsburg,Troy D. Jackson,DEM,742
+SAG,Phippsburg,Others,,0
+SAG,Richmond,Susan M. Collins,REP,1045
+SAG,Richmond,Troy D. Jackson,DEM,870
+SAG,Richmond,Others,,0
+SAG,Topsham,Susan M. Collins,REP,2297
+SAG,Topsham,Troy D. Jackson,DEM,3676
+SAG,Topsham,Others,,7
+SAG,West Bath,Susan M. Collins,REP,601
+SAG,West Bath,Troy D. Jackson,DEM,671
+SAG,West Bath,Others,,1
+SAG,Woolwich,Susan M. Collins,REP,1069
+SAG,Woolwich,Troy D. Jackson,DEM,983
+SAG,Woolwich,Others,,0
+SOM,Anson,Susan M. Collins,REP,737
+SOM,Anson,Troy D. Jackson,DEM,294
+SOM,Anson,Others,,1
+SOM,Athens,Susan M. Collins,REP,299
+SOM,Athens,Troy D. Jackson,DEM,153
+SOM,Athens,Others,,0
+SOM,Bingham/Twps,Susan M. Collins,REP,340
+SOM,Bingham/Twps,Troy D. Jackson,DEM,132
+SOM,Bingham/Twps,Others,,0
+SOM,Brighton Plt,Susan M. Collins,REP,18
+SOM,Brighton Plt,Troy D. Jackson,DEM,18
+SOM,Brighton Plt,Others,,0
+SOM,Cambridge,Susan M. Collins,REP,174
+SOM,Cambridge,Troy D. Jackson,DEM,46
+SOM,Cambridge,Others,,0
+SOM,Canaan,Susan M. Collins,REP,687
+SOM,Canaan,Troy D. Jackson,DEM,362
+SOM,Canaan,Others,,0
+SOM,Caratunk,Susan M. Collins,REP,33
+SOM,Caratunk,Troy D. Jackson,DEM,25
+SOM,Caratunk,Others,,0
+SOM,Cornville,Susan M. Collins,REP,480
+SOM,Cornville,Troy D. Jackson,DEM,236
+SOM,Cornville,Others,,1
+SOM,Dennistown Plt,Susan M. Collins,REP,21
+SOM,Dennistown Plt,Troy D. Jackson,DEM,3
+SOM,Dennistown Plt,Others,,0
+SOM,Detroit,Susan M. Collins,REP,254
+SOM,Detroit,Troy D. Jackson,DEM,136
+SOM,Detroit,Others,,2
+SOM,Embden/Concord Twp,Susan M. Collins,REP,414
+SOM,Embden/Concord Twp,Troy D. Jackson,DEM,154
+SOM,Embden/Concord Twp,Others,,0
+SOM,Fairfield,Susan M. Collins,REP,1640
+SOM,Fairfield,Troy D. Jackson,DEM,1147
+SOM,Fairfield,Others,,4
+SOM,Harmony,Susan M. Collins,REP,290
+SOM,Harmony,Troy D. Jackson,DEM,114
+SOM,Harmony,Others,,0
+SOM,Hartland,Susan M. Collins,REP,566
+SOM,Hartland,Troy D. Jackson,DEM,215
+SOM,Hartland,Others,,1
+SOM,Highland Plt/Lexington Twp,Susan M. Collins,REP,58
+SOM,Highland Plt/Lexington Twp,Troy D. Jackson,DEM,28
+SOM,Highland Plt/Lexington Twp,Others,,0
+SOM,Jackman/Twps,Susan M. Collins,REP,369
+SOM,Jackman/Twps,Troy D. Jackson,DEM,74
+SOM,Jackman/Twps,Others,,0
+SOM,Madison,Susan M. Collins,REP,1223
+SOM,Madison,Troy D. Jackson,DEM,713
+SOM,Madison,Others,,0
+SOM,Mercer,Susan M. Collins,REP,279
+SOM,Mercer,Troy D. Jackson,DEM,153
+SOM,Mercer,Others,,0
+SOM,Moose River,Susan M. Collins,REP,79
+SOM,Moose River,Troy D. Jackson,DEM,10
+SOM,Moose River,Others,,0
+SOM,Moscow/Twps,Susan M. Collins,REP,171
+SOM,Moscow/Twps,Troy D. Jackson,DEM,52
+SOM,Moscow/Twps,Others,,0
+SOM,Moxie Gore,Susan M. Collins,REP,10
+SOM,Moxie Gore,Troy D. Jackson,DEM,1
+SOM,Moxie Gore,Others,,0
+SOM,New Portland/Twps,Susan M. Collins,REP,279
+SOM,New Portland/Twps,Troy D. Jackson,DEM,173
+SOM,New Portland/Twps,Others,,3
+SOM,Norridgewock,Susan M. Collins,REP,1011
+SOM,Norridgewock,Troy D. Jackson,DEM,539
+SOM,Norridgewock,Others,,2
+SOM,Palmyra,Susan M. Collins,REP,751
+SOM,Palmyra,Troy D. Jackson,DEM,243
+SOM,Palmyra,Others,,0
+SOM,Pittsfield,Susan M. Collins,REP,1058
+SOM,Pittsfield,Troy D. Jackson,DEM,557
+SOM,Pittsfield,Others,,3
+SOM,Pleasant Ridge Plt,Susan M. Collins,REP,28
+SOM,Pleasant Ridge Plt,Troy D. Jackson,DEM,15
+SOM,Pleasant Ridge Plt,Others,,0
+SOM,Ripley,Susan M. Collins,REP,185
+SOM,Ripley,Troy D. Jackson,DEM,80
+SOM,Ripley,Others,,1
+SOM,Rockwood Strip Twp,Susan M. Collins,REP,143
+SOM,Rockwood Strip Twp,Troy D. Jackson,DEM,52
+SOM,Rockwood Strip Twp,Others,,0
+SOM,Saint Albans,Susan M. Collins,REP,754
+SOM,Saint Albans,Troy D. Jackson,DEM,232
+SOM,Saint Albans,Others,,0
+SOM,Skowhegan,Susan M. Collins,REP,2032
+SOM,Skowhegan,Troy D. Jackson,DEM,1424
+SOM,Skowhegan,Others,,2
+SOM,Smithfield,Susan M. Collins,REP,306
+SOM,Smithfield,Troy D. Jackson,DEM,232
+SOM,Smithfield,Others,,4
+SOM,Solon/Concord Twp,Susan M. Collins,REP,305
+SOM,Solon/Concord Twp,Troy D. Jackson,DEM,171
+SOM,Solon/Concord Twp,Others,,0
+SOM,Starks,Susan M. Collins,REP,205
+SOM,Starks,Troy D. Jackson,DEM,133
+SOM,Starks,Others,,0
+SOM,The Forks Plt,Susan M. Collins,REP,20
+SOM,The Forks Plt,Troy D. Jackson,DEM,10
+SOM,The Forks Plt,Others,,0
+SOM,West Forks Plt,Susan M. Collins,REP,27
+SOM,West Forks Plt,Troy D. Jackson,DEM,12
+SOM,West Forks Plt,Others,,0
+WAL,Belfast,Susan M. Collins,REP,1128
+WAL,Belfast,Troy D. Jackson,DEM,2680
+WAL,Belfast,Others,,2
+WAL,Belmont,Susan M. Collins,REP,323
+WAL,Belmont,Troy D. Jackson,DEM,210
+WAL,Belmont,Others,,1
+WAL,Brooks,Susan M. Collins,REP,297
+WAL,Brooks,Troy D. Jackson,DEM,240
+WAL,Brooks,Others,,0
+WAL,Burnham,Susan M. Collins,REP,400
+WAL,Burnham,Troy D. Jackson,DEM,193
+WAL,Burnham,Others,,1
+WAL,Frankfort,Susan M. Collins,REP,403
+WAL,Frankfort,Troy D. Jackson,DEM,214
+WAL,Frankfort,Others,,0
+WAL,Freedom,Susan M. Collins,REP,236
+WAL,Freedom,Troy D. Jackson,DEM,229
+WAL,Freedom,Others,,0
+WAL,Islesboro,Susan M. Collins,REP,119
+WAL,Islesboro,Troy D. Jackson,DEM,295
+WAL,Islesboro,Others,,0
+WAL,Jackson,Susan M. Collins,REP,157
+WAL,Jackson,Troy D. Jackson,DEM,135
+WAL,Jackson,Others,,0
+WAL,Knox,Susan M. Collins,REP,292
+WAL,Knox,Troy D. Jackson,DEM,110
+WAL,Knox,Others,,0
+WAL,Liberty,Susan M. Collins,REP,269
+WAL,Liberty,Troy D. Jackson,DEM,285
+WAL,Liberty,Others,,0
+WAL,Lincolnville,Susan M. Collins,REP,543
+WAL,Lincolnville,Troy D. Jackson,DEM,1052
+WAL,Lincolnville,Others,,2
+WAL,Monroe,Susan M. Collins,REP,256
+WAL,Monroe,Troy D. Jackson,DEM,283
+WAL,Monroe,Others,,0
+WAL,Montville,Susan M. Collins,REP,266
+WAL,Montville,Troy D. Jackson,DEM,342
+WAL,Montville,Others,,0
+WAL,Morrill,Susan M. Collins,REP,337
+WAL,Morrill,Troy D. Jackson,DEM,218
+WAL,Morrill,Others,,0
+WAL,Northport,Susan M. Collins,REP,405
+WAL,Northport,Troy D. Jackson,DEM,636
+WAL,Northport,Others,,0
+WAL,Palermo,Susan M. Collins,REP,583
+WAL,Palermo,Troy D. Jackson,DEM,341
+WAL,Palermo,Others,,0
+WAL,Prospect,Susan M. Collins,REP,238
+WAL,Prospect,Troy D. Jackson,DEM,157
+WAL,Prospect,Others,,0
+WAL,Searsmont,Susan M. Collins,REP,448
+WAL,Searsmont,Troy D. Jackson,DEM,420
+WAL,Searsmont,Others,,0
+WAL,Searsport,Susan M. Collins,REP,689
+WAL,Searsport,Troy D. Jackson,DEM,759
+WAL,Searsport,Others,,5
+WAL,Stockton Springs,Susan M. Collins,REP,487
+WAL,Stockton Springs,Troy D. Jackson,DEM,493
+WAL,Stockton Springs,Others,,0
+WAL,Swanville,Susan M. Collins,REP,415
+WAL,Swanville,Troy D. Jackson,DEM,349
+WAL,Swanville,Others,,0
+WAL,Thorndike,Susan M. Collins,REP,227
+WAL,Thorndike,Troy D. Jackson,DEM,191
+WAL,Thorndike,Others,,1
+WAL,Troy,Susan M. Collins,REP,302
+WAL,Troy,Troy D. Jackson,DEM,198
+WAL,Troy,Others,,0
+WAL,Unity,Susan M. Collins,REP,426
+WAL,Unity,Troy D. Jackson,DEM,352
+WAL,Unity,Others,,1
+WAL,Waldo,Susan M. Collins,REP,234
+WAL,Waldo,Troy D. Jackson,DEM,215
+WAL,Waldo,Others,,0
+WAL,Winterport,Susan M. Collins,REP,1182
+WAL,Winterport,Troy D. Jackson,DEM,835
+WAL,Winterport,Others,,0
+WAS,Addison,Susan M. Collins,REP,384
+WAS,Addison,Troy D. Jackson,DEM,209
+WAS,Addison,Others,,2
+WAS,Alexander,Susan M. Collins,REP,224
+WAS,Alexander,Troy D. Jackson,DEM,74
+WAS,Alexander,Others,,0
+WAS,Baileyville,Susan M. Collins,REP,373
+WAS,Baileyville,Troy D. Jackson,DEM,153
+WAS,Baileyville,Others,,0
+WAS,Baring Plt,Susan M. Collins,REP,74
+WAS,Baring Plt,Troy D. Jackson,DEM,43
+WAS,Baring Plt,Others,,0
+WAS,Beals,Susan M. Collins,REP,160
+WAS,Beals,Troy D. Jackson,DEM,84
+WAS,Beals,Others,,0
+WAS,Beddington,Susan M. Collins,REP,47
+WAS,Beddington,Troy D. Jackson,DEM,17
+WAS,Beddington,Others,,0
+WAS,Calais,Susan M. Collins,REP,718
+WAS,Calais,Troy D. Jackson,DEM,452
+WAS,Calais,Others,,1
+WAS,Charlotte,Susan M. Collins,REP,122
+WAS,Charlotte,Troy D. Jackson,DEM,61
+WAS,Charlotte,Others,,0
+WAS,Cherryfield/T10 SD,Susan M. Collins,REP,354
+WAS,Cherryfield/T10 SD,Troy D. Jackson,DEM,202
+WAS,Cherryfield/T10 SD,Others,,0
+WAS,Columbia,Susan M. Collins,REP,154
+WAS,Columbia,Troy D. Jackson,DEM,52
+WAS,Columbia,Others,,0
+WAS,Columbia Falls/Centervile Twp,Susan M. Collins,REP,212
+WAS,Columbia Falls/Centervile Twp,Troy D. Jackson,DEM,88
+WAS,Columbia Falls/Centervile Twp,Others,,0
+WAS,Cooper,Susan M. Collins,REP,58
+WAS,Cooper,Troy D. Jackson,DEM,26
+WAS,Cooper,Others,,0
+WAS,Crawford,Susan M. Collins,REP,49
+WAS,Crawford,Troy D. Jackson,DEM,17
+WAS,Crawford,Others,,0
+WAS,Cutler,Susan M. Collins,REP,201
+WAS,Cutler,Troy D. Jackson,DEM,78
+WAS,Cutler,Others,,0
+WAS,Danforth,Susan M. Collins,REP,256
+WAS,Danforth,Troy D. Jackson,DEM,74
+WAS,Danforth,Others,,0
+WAS,Day Block Twp,Susan M. Collins,REP,7
+WAS,Day Block Twp,Troy D. Jackson,DEM,2
+WAS,Day Block Twp,Others,,0
+WAS,Deblois,Susan M. Collins,REP,37
+WAS,Deblois,Troy D. Jackson,DEM,2
+WAS,Deblois,Others,,0
+WAS,Dennysville/Edmunds Twp,Susan M. Collins,REP,196
+WAS,Dennysville/Edmunds Twp,Troy D. Jackson,DEM,91
+WAS,Dennysville/Edmunds Twp,Others,,0
+WAS,East Machias,Susan M. Collins,REP,476
+WAS,East Machias,Troy D. Jackson,DEM,250
+WAS,East Machias,Others,,0
+WAS,Eastport,Susan M. Collins,REP,330
+WAS,Eastport,Troy D. Jackson,DEM,410
+WAS,Eastport,Others,,1
+WAS,Grand Lake Stream Plt,Susan M. Collins,REP,63
+WAS,Grand Lake Stream Plt,Troy D. Jackson,DEM,25
+WAS,Grand Lake Stream Plt,Others,,0
+WAS,Greenlaw Chopping Twp,Susan M. Collins,REP,6
+WAS,Greenlaw Chopping Twp,Troy D. Jackson,DEM,1
+WAS,Greenlaw Chopping Twp,Others,,0
+WAS,Harrington/Twp,Susan M. Collins,REP,315
+WAS,Harrington/Twp,Troy D. Jackson,DEM,132
+WAS,Harrington/Twp,Others,,0
+WAS,Indian Township/Sakom Twp,Susan M. Collins,REP,64
+WAS,Indian Township/Sakom Twp,Troy D. Jackson,DEM,137
+WAS,Indian Township/Sakom Twp,Others,,0
+WAS,Jonesboro,Susan M. Collins,REP,197
+WAS,Jonesboro,Troy D. Jackson,DEM,94
+WAS,Jonesboro,Others,,0
+WAS,Jonesport,Susan M. Collins,REP,438
+WAS,Jonesport,Troy D. Jackson,DEM,197
+WAS,Jonesport,Others,,0
+WAS,Lubec,Susan M. Collins,REP,381
+WAS,Lubec,Troy D. Jackson,DEM,401
+WAS,Lubec,Others,,0
+WAS,Machias/Trescott Twp,Susan M. Collins,REP,398
+WAS,Machias/Trescott Twp,Troy D. Jackson,DEM,338
+WAS,Machias/Trescott Twp,Others,,4
+WAS,Machiasport,Susan M. Collins,REP,273
+WAS,Machiasport,Troy D. Jackson,DEM,201
+WAS,Machiasport,Others,,0
+WAS,Marshfield,Susan M. Collins,REP,196
+WAS,Marshfield,Troy D. Jackson,DEM,79
+WAS,Marshfield,Others,,0
+WAS,Meddybemps,Susan M. Collins,REP,60
+WAS,Meddybemps,Troy D. Jackson,DEM,24
+WAS,Meddybemps,Others,,0
+WAS,Milbridge/T10 SD (HAN),Susan M. Collins,REP,378
+WAS,Milbridge/T10 SD (HAN),Troy D. Jackson,DEM,270
+WAS,Milbridge/T10 SD (HAN),Others,,0
+WAS,Northfield,Susan M. Collins,REP,76
+WAS,Northfield,Troy D. Jackson,DEM,39
+WAS,Northfield,Others,,0
+WAS,Pembroke,Susan M. Collins,REP,262
+WAS,Pembroke,Troy D. Jackson,DEM,186
+WAS,Pembroke,Others,,0
+WAS,Perry,Susan M. Collins,REP,261
+WAS,Perry,Troy D. Jackson,DEM,154
+WAS,Perry,Others,,0
+WAS,Pleasant Point Voting District,Susan M. Collins,REP,59
+WAS,Pleasant Point Voting District,Troy D. Jackson,DEM,116
+WAS,Pleasant Point Voting District,Others,,0
+WAS,Princeton/Big Lake Twp,Susan M. Collins,REP,297
+WAS,Princeton/Big Lake Twp,Troy D. Jackson,DEM,93
+WAS,Princeton/Big Lake Twp,Others,,0
+WAS,Robbinston,Susan M. Collins,REP,210
+WAS,Robbinston,Troy D. Jackson,DEM,118
+WAS,Robbinston,Others,,0
+WAS,Roque Bluffs,Susan M. Collins,REP,102
+WAS,Roque Bluffs,Troy D. Jackson,DEM,92
+WAS,Roque Bluffs,Others,,0
+WAS,Steuben/T7 SD/T10 SD (HAN),Susan M. Collins,REP,372
+WAS,Steuben/T7 SD/T10 SD (HAN),Troy D. Jackson,DEM,241
+WAS,Steuben/T7 SD/T10 SD (HAN),Others,,1
+WAS,Talmadge,Susan M. Collins,REP,27
+WAS,Talmadge,Troy D. Jackson,DEM,7
+WAS,Talmadge,Others,,0
+WAS,Topsfield,Susan M. Collins,REP,90
+WAS,Topsfield,Troy D. Jackson,DEM,20
+WAS,Topsfield,Others,,0
+WAS,Vanceboro,Susan M. Collins,REP,45
+WAS,Vanceboro,Troy D. Jackson,DEM,18
+WAS,Vanceboro,Others,,0
+WAS,Waite,Susan M. Collins,REP,18
+WAS,Waite,Troy D. Jackson,DEM,14
+WAS,Waite,Others,,0
+WAS,Wesley,Susan M. Collins,REP,71
+WAS,Wesley,Troy D. Jackson,DEM,24
+WAS,Wesley,Others,,0
+WAS,Whiting,Susan M. Collins,REP,201
+WAS,Whiting,Troy D. Jackson,DEM,136
+WAS,Whiting,Others,,0
+WAS,Whitneyville,Susan M. Collins,REP,57
+WAS,Whitneyville,Troy D. Jackson,DEM,38
+WAS,Whitneyville,Others,,0
+YOR,Acton,Susan M. Collins,REP,833
+YOR,Acton,Troy D. Jackson,DEM,582
+YOR,Acton,Others,,0
+YOR,Alfred,Susan M. Collins,REP,927
+YOR,Alfred,Troy D. Jackson,DEM,788
+YOR,Alfred,Others,,0
+YOR,Arundel,Susan M. Collins,REP,1234
+YOR,Arundel,Troy D. Jackson,DEM,1271
+YOR,Arundel,Others,,4
+YOR,Berwick,Susan M. Collins,REP,1839
+YOR,Berwick,Troy D. Jackson,DEM,1893
+YOR,Berwick,Others,,1
+YOR,Biddeford,Susan M. Collins,REP,3352
+YOR,Biddeford,Troy D. Jackson,DEM,6398
+YOR,Biddeford,Others,,13
+YOR,Buxton,Susan M. Collins,REP,2402
+YOR,Buxton,Troy D. Jackson,DEM,2069
+YOR,Buxton,Others,,8
+YOR,Cornish,Susan M. Collins,REP,432
+YOR,Cornish,Troy D. Jackson,DEM,336
+YOR,Cornish,Others,,0
+YOR,Dayton,Susan M. Collins,REP,729
+YOR,Dayton,Troy D. Jackson,DEM,499
+YOR,Dayton,Others,,2
+YOR,Eliot,Susan M. Collins,REP,1589
+YOR,Eliot,Troy D. Jackson,DEM,2405
+YOR,Eliot,Others,,1
+YOR,Hollis,Susan M. Collins,REP,1405
+YOR,Hollis,Troy D. Jackson,DEM,1151
+YOR,Hollis,Others,,4
+YOR,Kennebunk,Susan M. Collins,REP,2715
+YOR,Kennebunk,Troy D. Jackson,DEM,4762
+YOR,Kennebunk,Others,,4
+YOR,Kennebunkport,Susan M. Collins,REP,1005
+YOR,Kennebunkport,Troy D. Jackson,DEM,1542
+YOR,Kennebunkport,Others,,3
+YOR,Kittery,Susan M. Collins,REP,1635
+YOR,Kittery,Troy D. Jackson,DEM,3957
+YOR,Kittery,Others,,0
+YOR,Lebanon,Susan M. Collins,REP,1682
+YOR,Lebanon,Troy D. Jackson,DEM,1004
+YOR,Lebanon,Others,,2
+YOR,Limerick,Susan M. Collins,REP,926
+YOR,Limerick,Troy D. Jackson,DEM,720
+YOR,Limerick,Others,,3
+YOR,Limington,Susan M. Collins,REP,1185
+YOR,Limington,Troy D. Jackson,DEM,757
+YOR,Limington,Others,,1
+YOR,Lyman,Susan M. Collins,REP,1483
+YOR,Lyman,Troy D. Jackson,DEM,1081
+YOR,Lyman,Others,,1
+YOR,Newfield,Susan M. Collins,REP,536
+YOR,Newfield,Troy D. Jackson,DEM,329
+YOR,Newfield,Others,,1
+YOR,North Berwick,Susan M. Collins,REP,1466
+YOR,North Berwick,Troy D. Jackson,DEM,1238
+YOR,North Berwick,Others,,7
+YOR,Ogunquit,Susan M. Collins,REP,345
+YOR,Ogunquit,Troy D. Jackson,DEM,614
+YOR,Ogunquit,Others,,0
+YOR,Old Orchard Beach,Susan M. Collins,REP,2252
+YOR,Old Orchard Beach,Troy D. Jackson,DEM,3165
+YOR,Old Orchard Beach,Others,,5
+YOR,Parsonsfield,Susan M. Collins,REP,512
+YOR,Parsonsfield,Troy D. Jackson,DEM,423
+YOR,Parsonsfield,Others,,1
+YOR,Saco,Susan M. Collins,REP,4072
+YOR,Saco,Troy D. Jackson,DEM,6974
+YOR,Saco,Others,,10
+YOR,Sanford,Susan M. Collins,REP,4299
+YOR,Sanford,Troy D. Jackson,DEM,4416
+YOR,Sanford,Others,,9
+YOR,Shapleigh,Susan M. Collins,REP,939
+YOR,Shapleigh,Troy D. Jackson,DEM,596
+YOR,Shapleigh,Others,,2
+YOR,South Berwick,Susan M. Collins,REP,1488
+YOR,South Berwick,Troy D. Jackson,DEM,2439
+YOR,South Berwick,Others,,7
+YOR,Waterboro,Susan M. Collins,REP,2205
+YOR,Waterboro,Troy D. Jackson,DEM,1577
+YOR,Waterboro,Others,,0
+YOR,Wells,Susan M. Collins,REP,3386
+YOR,Wells,Troy D. Jackson,DEM,4014
+YOR,Wells,Others,,12
+YOR,York,Susan M. Collins,REP,3160
+YOR,York,Troy D. Jackson,DEM,5336
+YOR,York,Others,,9
+,STATE UOCAVA,Susan M. Collins,REP,473
+,STATE UOCAVA,Troy D. Jackson,DEM,4350
+,STATE UOCAVA,Others,,0

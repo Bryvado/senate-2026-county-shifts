@@ -1,0 +1,26 @@
+# R / RStudio
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
+*.Rproj
+.Renviron
+renv/library/
+renv/local/
+renv/staging/
+rsconnect/
+*_cache/
+*_files/
+/.quarto/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Scratch (e.g. unzipped AL .xls for the build script)
+tmp/
+
+# OS
+.DS_Store
+Thumbs.db

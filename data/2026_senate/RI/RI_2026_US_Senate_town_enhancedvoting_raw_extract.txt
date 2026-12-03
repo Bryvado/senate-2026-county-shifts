@@ -1,0 +1,49 @@
+# Rhode Island 2026 General, "Senator in Congress" - extracted via WebFetch (model-relayed) from the Enhanced Voting public API behind
+# https://electionresults.ri.gov/results/public/rhodeisland/elections/2026StatewideGeneralElection , fetched 2026-12-03.
+# Statewide election record: isOfficialResults=true, asOf 2026-11-25T15:49:28.6342493Z, publishDate 2026-11-25T15:49:46.9504664Z
+# STATEWIDE source: https://electionresults.ri.gov/results/public/api/elections/rhodeisland/2026StatewideGeneralElection/ballot-items/01000000-59ac-daed-9906-08df1e27a27c
+#   summaryResults: Reed 240707, McKay 105459, Bahry 13563, Write-in 695, voteTotal 360424 (asOf 2026-11-25T15:49:28.6342493Z)
+# src=S: breakdownResults of that statewide endpoint (response truncated by fetcher after Lincoln)
+# src=T: https://electionresults.ri.gov/results/public/api/elections/<town>-ri/2026StatewideGeneralElection/ballot-items/<townItemId> summaryResults (all asOf 2026-11-25)
+# NOTE: town-level .../<town>-ri/2026StatewideGeneralElection/data is STALE for some towns (publishDate Nov 5/6) - not used.
+# town|Reed(DEM)|McKay(REP)|Bahry(Ind)|Write-in|voteTotal|src|townItemId
+Barrington|6059|1551|292|15||S|
+Bristol|5663|2353|325|8|8349|S|01000000-59ac-daed-f7b8-08df1e279a3b
+Burrillville|2702|2959|263|7||S|
+Central Falls|1916|309|74|5||S|
+Charlestown|2545|1435|154|3||S|
+Coventry|7402|5853|446|18||S|
+Cranston|18550|8953|979|50||S|
+Cumberland|8157|3912|564|21|12654|S|
+East Greenwich|4451|1860|162|15|6488|S|
+East Providence|11577|4074|1215|30|16896|S|
+Exeter|1592|1256|136|2|2986|S|
+Federal|753|13|8|4|778|S|
+Foster|986|1021|102|4|2113|S|
+Glocester|2085|2267|153|8|4513|S|
+Hopkinton|1943|1546|173|5|3667|S|
+Jamestown|2466|692|100|7|3265|S|
+Johnston|5381|3995|349|20|9745|S|
+Lincoln|5479|3135|405|17|9036|S|
+Little Compton|1360|703|66|4|2133|T|01000000-59ac-daed-cf0a-08df1e279dc9
+Middletown|4048|1488|202|6|5744|T|01000000-59ac-daed-d0f6-08df1e279de7
+Narragansett|4519|2095|195|11|6820|T|01000000-59ac-daed-eda3-08df1e279e0d
+New Shoreham|546|115|26|2|689|T|01000000-59ac-daed-a9d9-08df1e279e59
+Newport|5733|1416|180|21|7350|T|01000000-59ac-daed-cb21-08df1e279e38
+North Kingstown|8626|3711|597|14|12948|T|01000000-59ac-daed-3698-08df1e279e7d
+North Providence|7074|3094|347|24|10539|T|01000000-59ac-daed-95b1-08df1e279e9e
+North Smithfield|2778|1973|199|8|4958|T|01000000-59ac-daed-10d6-08df1e279ec5
+Pawtucket|12502|2842|606|35|15985|T|01000000-59ac-daed-6cc5-08df1e279eff
+Portsmouth|5347|2263|269|10|7889|T|01000000-59ac-daed-194d-08df1e279f4e
+Providence|35101|4062|1097|169|40429|T|01000000-59ac-daed-a7cc-08df1e279f93
+Richmond|2064|1423|158|4|3649|T|01000000-59ac-daed-b655-08df1e279fde
+Scituate|2160|2242|168|5|4575|T|01000000-59ac-daed-5c40-08df1e279fff
+Smithfield|4603|3391|339|10|8343|T|01000000-59ac-daed-b1f6-08df1e27a020
+South Kingstown|9204|3060|478|22|12764|T|01000000-59ac-daed-77f8-08df1e27a05f
+Tiverton|3905|2169|223|8|6305|T|01000000-59ac-daed-c667-08df1e27a086
+Warren|2926|1116|190|10|4242|T|01000000-59ac-daed-d487-08df1e27a0ca
+Warwick|20756|10495|1201|51|32503|T|01000000-59ac-daed-3bbc-08df1e27a0fb
+West Greenwich|1354|1411|95|1|2861|T|01000000-59ac-daed-d548-08df1e27a167
+West Warwick|5668|3410|410|18|9506|T|01000000-59ac-daed-8ecd-08df1e27a18e
+Westerly|5689|2993|269|11|8962|T|01000000-59ac-daed-9c14-08df1e27a13b
+Woonsocket|5037|2803|348|12|8200|T|01000000-59ac-daed-fe9c-08df1e27a1c9

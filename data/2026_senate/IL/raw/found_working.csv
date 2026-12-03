@@ -1,0 +1,32 @@
+county,candidate,party,votes,source_url,status,as_of
+Chicago,Juliana Stratton,DEM,675842,https://results.chicagoelections.gov/results/Summary%20Report%20%282%20Column%29.pdf,unofficial (Chicago BOE summary report; 1291/1291 precincts),2026-11-17
+Chicago,Don Tracy,REP,93434,https://results.chicagoelections.gov/results/Summary%20Report%20%282%20Column%29.pdf,unofficial (Chicago BOE summary report; 1291/1291 precincts),2026-11-17
+Chicago,Whitfield Harrington Jr.,AMC,11527,https://results.chicagoelections.gov/results/Summary%20Report%20%282%20Column%29.pdf,unofficial (Chicago BOE summary report; 1291/1291 precincts),2026-11-17
+Montgomery,Juliana Stratton,DEM,3165,https://montgomerycountyil.gov/wp-content/uploads/2026_nov_3_il_montgomery_Summary1.pdf,official (clerk 'Official Summary Results'; report labeled FINAL RESULTS),2026-11-18
+Montgomery,Don Tracy,REP,6731,https://montgomerycountyil.gov/wp-content/uploads/2026_nov_3_il_montgomery_Summary1.pdf,official (clerk 'Official Summary Results'; report labeled FINAL RESULTS),2026-11-18
+Montgomery,Whitfield Harrington Jr.,AMC,186,https://montgomerycountyil.gov/wp-content/uploads/2026_nov_3_il_montgomery_Summary1.pdf,official (clerk 'Official Summary Results'; report labeled FINAL RESULTS),2026-11-18
+Kane,Juliana Stratton,DEM,106486,https://clerk.kanecountyil.gov/Elections/Election%20Documents/2026-11-03/2026%20GE%20abstract%20of%20votes.pdf,official canvass (Official Abstract of Votes),2026-11-24
+Kane,Don Tracy,REP,60318,https://clerk.kanecountyil.gov/Elections/Election%20Documents/2026-11-03/2026%20GE%20abstract%20of%20votes.pdf,official canvass (Official Abstract of Votes),2026-11-24
+Kane,Whitfield Harrington Jr.,AMC,2523,https://clerk.kanecountyil.gov/Elections/Election%20Documents/2026-11-03/2026%20GE%20abstract%20of%20votes.pdf,official canvass (Official Abstract of Votes),2026-11-24
+St. Clair,Juliana Stratton,DEM,53218,https://www.stclaircountyil.gov/WebDocuments/Departments/CountyClerk/previousResults/St.%20Clair%20GENERAL%20ELECTION%2011-03-2026%20Canvass.pdf,official canvass (County Canvassing Board),2026-12-03
+St. Clair,Don Tracy,REP,36829,https://www.stclaircountyil.gov/WebDocuments/Departments/CountyClerk/previousResults/St.%20Clair%20GENERAL%20ELECTION%2011-03-2026%20Canvass.pdf,official canvass (County Canvassing Board),2026-12-03
+St. Clair,Whitfield Harrington Jr.,AMC,1803,https://www.stclaircountyil.gov/WebDocuments/Departments/CountyClerk/previousResults/St.%20Clair%20GENERAL%20ELECTION%2011-03-2026%20Canvass.pdf,official canvass (County Canvassing Board),2026-12-03
+DeKalb,Juliana Stratton,DEM,20676,https://dekalbcountyclerkil.gov/wp-content/uploads/2026/11/11032026_Official_Results.pdf,official (clerk OFFICIAL RESULTS summary report EL45A),2026-11-17
+DeKalb,Don Tracy,REP,14923,https://dekalbcountyclerkil.gov/wp-content/uploads/2026/11/11032026_Official_Results.pdf,official (clerk OFFICIAL RESULTS summary report EL45A),2026-11-17
+DeKalb,Whitfield Harrington Jr.,AMC,706,https://dekalbcountyclerkil.gov/wp-content/uploads/2026/11/11032026_Official_Results.pdf,official (clerk OFFICIAL RESULTS summary report EL45A),2026-11-17
+DeKalb,Write-in,WRI,14,https://dekalbcountyclerkil.gov/wp-content/uploads/2026/11/11032026_Official_Results.pdf,official (clerk OFFICIAL RESULTS summary report EL45A),2026-11-17
+Tazewell,Juliana Stratton,DEM,20236,https://tazewell-il.gov/wp-content/uploads/2026/11/Final-Results-2026-General-Summary-Report.pdf,final results (clerk Election Summary Report 'FINAL RESULTS' 82/82 precincts),2026-11-17
+Tazewell,Don Tracy,REP,29831,https://tazewell-il.gov/wp-content/uploads/2026/11/Final-Results-2026-General-Summary-Report.pdf,final results (clerk Election Summary Report 'FINAL RESULTS' 82/82 precincts),2026-11-17
+Tazewell,Whitfield Harrington Jr.,AMC,880,https://tazewell-il.gov/wp-content/uploads/2026/11/Final-Results-2026-General-Summary-Report.pdf,final results (clerk Election Summary Report 'FINAL RESULTS' 82/82 precincts),2026-11-17
+LaSalle,Juliana Stratton,DEM,18118,https://lasallecountyil.gov/DocumentCenter/View/6259/Official-Election-Results-PDF,official (clerk 'Official Election Results' summary; FINAL RESULTS 119/119),2026-11-23
+LaSalle,Don Tracy,REP,20203,https://lasallecountyil.gov/DocumentCenter/View/6259/Official-Election-Results-PDF,official (clerk 'Official Election Results' summary; FINAL RESULTS 119/119),2026-11-23
+LaSalle,Whitfield Harrington Jr.,AMC,589,https://lasallecountyil.gov/DocumentCenter/View/6259/Official-Election-Results-PDF,official (clerk 'Official Election Results' summary; FINAL RESULTS 119/119),2026-11-23
+Rock Island,Juliana Stratton,DEM,29624,https://rockislandcountyil.gov/DocumentCenter/View/1211/results-1,official (clerk Summary Report 'Official Results' 120/120),2026-11-20
+Rock Island,Don Tracy,REP,17427,https://rockislandcountyil.gov/DocumentCenter/View/1211/results-1,official (clerk Summary Report 'Official Results' 120/120),2026-11-20
+Rock Island,Whitfield Harrington Jr.,AMC,811,https://rockislandcountyil.gov/DocumentCenter/View/1211/results-1,official (clerk Summary Report 'Official Results' 120/120),2026-11-20
+Bond,Juliana Stratton,DEM,1862,https://bondcountyil.gov/wp-content/uploads/2026_Nov_3_il_Bond_Summary.pdf,final results (clerk summary 'FINAL RESULTS' 20/20; not labeled official canvass),2026-11-20
+Bond,Don Tracy,REP,4200,https://bondcountyil.gov/wp-content/uploads/2026_Nov_3_il_Bond_Summary.pdf,final results (clerk summary 'FINAL RESULTS' 20/20; not labeled official canvass),2026-11-20
+Bond,Whitfield Harrington Jr.,AMC,105,https://bondcountyil.gov/wp-content/uploads/2026_Nov_3_il_Bond_Summary.pdf,final results (clerk summary 'FINAL RESULTS' 20/20; not labeled official canvass),2026-11-20
+Grundy,Juliana Stratton,DEM,7654,https://www.grundycountyil.gov/County%20Clerk/Elections/2026%20General/Grundy%20County%20Canvass%20-%20FINAL.pdf,official canvass (Canvass Results Report 'Official Results' 40/40),2026-11-18
+Grundy,Don Tracy,REP,10435,https://www.grundycountyil.gov/County%20Clerk/Elections/2026%20General/Grundy%20County%20Canvass%20-%20FINAL.pdf,official canvass (Canvass Results Report 'Official Results' 40/40),2026-11-18
+Grundy,Whitfield Harrington Jr.,AMC,383,https://www.grundycountyil.gov/County%20Clerk/Elections/2026%20General/Grundy%20County%20Canvass%20-%20FINAL.pdf,official canvass (Canvass Results Report 'Official Results' 40/40),2026-11-18

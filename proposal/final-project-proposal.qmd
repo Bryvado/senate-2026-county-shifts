@@ -1,0 +1,79 @@
+---
+title: "Final Project Proposal"
+subtitle: "County-Level Shifts in the 2026 Senate Races (Shiny App Track)"
+author: "Bryson [add last name]"
+date: today
+format: html
+---
+
+<!--
+Draft to edit before submitting. Search for [check] to find guesses and
+items that depend on data availability. Delete this comment when done.
+
+Data caveat: 2026 county results are still unofficial. Most states have not
+certified yet, and the only free county-level 2026 file found so far is a
+partial, unofficial snapshot from November 4.
+-->
+
+## Step 1: Your question and your track
+
+**Team:** Bryson [add last name], working alone.
+
+**Question:** Where did the 2026 Senate races move, county by county, compared with the last time each seat was on the ballot and with the 2024 presidential vote? I want users to come away knowing whether the 2026 shift was a broad national swing or concentrated in certain kinds of counties, such as suburbs, rural areas or heavily Hispanic counties.
+
+**Track:** Shiny app. The answer depends on which state and which baseline you look at, and there are thousands of counties. A report could show a few hand-picked maps. An app lets the user pick the state and the comparison and see the pattern for themselves.
+
+**Examples I want to resemble:**
+
+- [SuperZip](https://shiny.posit.co/r/gallery/interactive-visualizations/superzip-example/index.html) from the Shiny gallery ([live app](https://gallery.shinyapps.io/063-superzip-example)). I like that a full-width interactive map is the main view and a separate tab holds a searchable data table, which is the map-plus-table split I want.
+- The [US county election results map](https://pmheideman.shinyapps.io/us-county-election-results/), built in Shiny on the same county Senate data I plan to use for my baseline. It shows that county-level Senate data works well as an interactive map. **[check: open it and add a sentence on its layout]**
+- The Democracy and Development app from [Shiny Basics](https://dataviz-gwu.rocks/modules/module-5.1). I like its simple sidebar of dropdowns driving one plot, and I will use the same sidebar pattern for my controls. From [Advanced Shiny](https://dataviz-gwu.rocks/modules/module-5.2), I will borrow the idea of a `reactive()` that filters the data once and feeds every output.
+
+## Step 2: The data
+
+I will combine three county-level election files, all joined by five-digit county FIPS code and state. The unit of observation is the county, and the time span is the 2020 through 2026 election cycles.
+
+1. **2026 Senate results.** The [us-2026-election-results](https://github.com/pushbuild/us-2026-election-results) repository collects unofficial county results from each state's official results feed, with one CSV per state. Key variables are `state`, `county`, `contest`, `candidate`, `party` and `votes`. It has no FIPS column, so I will match county names to FIPS codes with the `tidycensus::fips_codes` table. The snapshot is from November 4 and will be refreshed after certification. **[check]** I will spot-check totals against each state's election website and re-download once states certify.
+2. **Baseline: the previous race for the same seat.** The [us-county-election-results](https://github.com/pmheideman/us-county-election-results) dataset has county-level Senate results from 1990 to 2024 with FIPS codes, Democratic and Republican vote shares, and total votes. Most 2026 seats were last contested in 2020. The Florida and Ohio special elections were last contested in 2022, which the dataset also covers.
+3. **Comparison: the 2024 presidential vote.** MIT Election Data + Science Lab's [County Presidential Election Returns 2000–2024](https://electionlab.mit.edu/data) gives each county's Harris and Trump vote, so I can ask whether Senate candidates ran ahead of or behind the top of the ticket two years earlier.
+
+**Filling gaps in 2026.** No certified national county file exists yet. MIT Election Lab, OpenElections and Dave Leip's Atlas have not released 2026 county data as of November 24. For states missing from the snapshot, I have two backups. The first is [civicAPI](https://civicapi.org/api-documentation), a free election results API with no key required that advertises county-level detail. **[check: confirm it returns county rows for 2026 Senate races]** The second is downloading certified county results directly from a state's election website, such as Ohio's [results portal](https://data.ohiosos.gov/portal/past-election-results), for a few states I most want to include. Because the 2026 file has no FIPS codes and the others do, the county-name match is the one join that needs care.
+
+From these I will compute, for each county, the Democratic minus Republican margin (in percentage points) in each election, the **margin shift** from the baseline to 2026, and the change in total votes cast as a turnout measure.
+
+**Scope [check]:** I will limit the app to states that have both complete 2026 county results and a usable baseline. As of the November 4 snapshot, that looks like about 15 states, including Colorado, Florida, Georgia, Iowa, Minnesota, North Carolina, Ohio, South Carolina, Texas and Virginia. Alaska is dropped because its results are not reported by county, and Louisiana may need special handling because of its new primary system. I will also add county demographics (median income, college degree share, percent rural) from the Census ACS 5-year estimates through `tidycensus`, joined on FIPS.
+
+**Demographics.** For race and ethnicity I will use each county's citizen voting-age population (CVAP) shares for Hispanic, Black and non-Hispanic white residents, from the Census Bureau's [2020–2024 CVAP special tabulation](https://www.census.gov/programs-surveys/decennial-census/about/voting-rights/cvap/2020-2024-CVAP.html) of the ACS 5-year estimates. It includes a county file with FIPS codes ([CSV download](https://www2.census.gov/programs-surveys/decennial/rdo/datasets/2024/2024-cvap/CVAP_2020-2024_ACS_csv_files.zip)). CVAP is a better denominator than total population because it counts only people eligible to vote.
+
+## Step 3: The visualization
+
+The app will have four linked views of the same county data.
+
+1. **County shift map (the main view).** A choropleth of counties colored by margin shift on a diverging scale, blue for counties that moved toward Democrats and red for counties that moved toward Republicans, with white at no change. Users should notice whether the shift was uniform across a state or concentrated in particular places, such as suburbs, the Rio Grande Valley or rural counties.
+2. **Scatter plot: then vs. now.** Each point is a county, with the baseline margin on the x-axis and the 2026 Senate margin on the y-axis, sized by votes cast. A 45-degree line marks no change, so points above it moved toward Democrats. This shows whether strongly partisan counties moved more or less than swing counties, which the map can hide because large rural counties dominate it visually.
+3. **Table of biggest movers.** A sortable table of the counties with the largest shifts in each direction, with their margins and turnout change, so users can look up specific places.
+
+The fourth view is a **demographic scatter plot**. Each point is a county, with a demographic share (for example, Hispanic share of CVAP) on the x-axis and the margin shift on the y-axis, sized by votes cast, with a vote-weighted trend line. Users should notice whether counties with more of a given group shifted more. A toggle highlights **homogeneous counties**, those where one group is at least 85 percent of eligible voters, such as Starr, Webb and Zapata counties in South Texas. In those counties the county's shift is close to the group's shift, which is as near as county data can get to how a group voted.
+
+I will be careful not to overstate this. County data show how *places* moved, not how *groups of voters* moved, so the app will say "counties with a higher Hispanic share shifted more" rather than "Hispanic voters shifted." I am not running formal ecological inference, which needs precinct data. The app's text will also note that a county's shift can come from changes in who turned out as well as from voters changing sides, and that homogeneous counties may not be typical of the group elsewhere.
+
+A short text card at the top will state the headline finding for the selected state, for example the median county shift. All charts will have titles, labeled axes and a source note.
+
+<!-- Optional: add a photo of a sketch, e.g. ![Sketch of the map tab](sketch.jpg) -->
+
+## Step 4: Interactivity
+
+The user will control six things, all from [control widgets](https://shiny.posit.co/r/getstarted/shiny-basics/lesson3/) we covered:
+
+- **State** (`selectInput`): one state at a time, or "All states" for a national view. The map zooms to the state and every chart redraws for it.
+- **Comparison baseline** (`radioButtons`): "Last race for this seat" or "2024 presidential." Switching shows whether a county moved relative to the last Senate race or relative to the top of the ticket, which a static chart can only show one at a time.
+- **Measure** (`radioButtons`): margin shift or turnout change.
+- **Minimum county size** (`sliderInput`, total votes cast): filters out very small counties so a handful of tiny places do not dominate the scatter plots and table.
+- **Demographic** (`selectInput`): which county characteristic goes on the x-axis of the demographic scatter plot: Hispanic, Black or white share of eligible voters, college degree share, median income or percent rural. This control applies only to that tab.
+- **Highlight homogeneous counties** (`checkboxInput`): highlights counties where one group is at least 85 percent of eligible voters, so users can compare the overall trend with the places where the group's own shift is clearest.
+
+The interaction teaches something a static chart cannot. A user can check whether a pattern they see in one state, such as Hispanic-majority counties moving right, holds in another state, and whether it looks different against 2020 Senate versus 2024 presidential results.
+
+**Layout.** I will use `page_sidebar()` from bslib, with the controls in a left sidebar like the Module 5.1 app. The main area will be a `navset_card_tab()` with four tabs: Map, Then vs. now (the scatter plot), Demographics and Biggest movers (the table). The state, baseline, measure and county-size controls apply to all four tabs. A `card()` above the tabs will hold the headline finding, and a short About section in the sidebar will explain how to use the app and where the data come from, with a note that 2026 results are unofficial until certified. The map will use `leaflet` so users can hover over a county to see its name and numbers.
+
+<!-- Optional: add a layout sketch, e.g. ![Layout sketch](layout.jpg) -->
