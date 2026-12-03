@@ -224,17 +224,19 @@ map_style <- function(counties, panel, d, v, sc, state, b, measure, arrows = NUL
   in_scope <- if (state == "ALL") rep(TRUE, length(ids)) else counties$state == state
   fill <- rep(RWB$nodata, length(ids)); op <- ifelse(in_scope, 0.8, 0.12)
   # Counties in a race state that have no 2026 results yet (Illinois) are hatched
-  pending <- !counties$fips %in% panel$fips & counties$state %in% panel$state
+  pending <- !counties$fips %in% panel$fips & counties$state %in% panel$state & counties$state != "AK"
   fill[pending] <- "url(#rwb-hatch)"
   has <- !is.na(i)
   fill[has] <- sc$col(v[i[has]])
 
   nm <- paste0("<b>", htmltools::htmlEscape(counties$name), ", ", counties$state, "</b>")
-  why <- ifelse(pending, "No 2026 results yet",
+  why <- ifelse(counties$state == "AK" & !grepl("^AK-HD", counties$fips),
+                "Alaska reports by house district. See the table.",
+         ifelse(pending, "No 2026 results yet",
          ifelse(!counties$fips %in% panel$fips, "No Senate race in 2026",
          ifelse(counties$state %in% IND_STATES & state == "ALL" & !counties$state %in% d$state,
                 "Independent race: tick \"Include the independent races\" to show it",
-                "Hidden by a filter")))
+                "Hidden by a filter"))))
   lab <- paste0(nm, "<br><span class='tt-soft'>", why, "</span>")
 
   if (any(has)) {
@@ -388,14 +390,21 @@ highlight_key <- function() {
       span(class = "key-dot", style = sprintf("background:%s", RWB$nodata)), span("Other counties"))
 }
 
+RUCC_SHORT <- c(`1` = "1 Big metro", `2` = "2", `3` = "3 Small metro", `4` = "4", `5` = "5",
+                `6` = "6 Town", `7` = "7", `8` = "8", `9` = "9 Rural")
+RUCC_LONG <- c(`1` = "metro, 1 million or more", `2` = "metro, 250,000 to 1 million", `3` = "metro, under 250,000",
+               `4` = "nonmetro, 20,000+ urban, next to a metro", `5` = "nonmetro, 20,000+ urban, not next to a metro",
+               `6` = "nonmetro, 5,000-20,000 urban, next to a metro", `7` = "nonmetro, 5,000-20,000 urban, not next to a metro",
+               `8` = "nonmetro, under 5,000 urban, next to a metro", `9` = "nonmetro, under 5,000 urban, not next to a metro")
+
 # Vote-weighted slope and R-squared, for the line under the chart title
 demo_fit_text <- function(d, var) {
   d <- d[is.finite(d[[var]]) & is.finite(d$shift), ]
   if (nrow(d) < 3) return(NULL)
   fit <- stats::lm(shift ~ x, data = data.frame(shift = d$shift, x = d[[var]]), weights = d$tot26)
   b <- unname(stats::coef(fit)[2]); r2 <- summary(fit)$r.squared
-  per <- if (var == "income") "$10k more" else if (var == "turnout") "10 points more turnout change" else "10 points more"
-  b <- if (var == "income") b * 10000 else b * 10   # per $10k, or per 10 points
+  per <- if (var == "rucc") "step more rural" else if (var == "income") "$10k more" else if (var == "turnout") "10 points more turnout change" else "10 points more"
+  b <- if (var == "income") b * 10000 else if (var == "rucc") b else b * 10   # per $10k, class step, or 10 points
   sprintf("Each %s goes with a %s point %s shift (vote-weighted, R\u00b2 = %.2f)",
           per, formatC(abs(b), format = "f", digits = 1), if (b >= 0) "bluer" else "redder", r2)
 }
@@ -403,7 +412,11 @@ demo_fit_text <- function(d, var) {
 demo_plot <- function(d, var, label, homog, ind = FALSE) {
   d <- d[order(-d$tot26), ]
   x <- d[[var]]
-  fmt_x <- if (var == "income") function(t) paste0("$", trimws(format(t / 1000, big.mark = ",")), "k")
+  if (var == "rucc") {               # whole classes 1-9: spread the dots a little
+    set.seed(1); x_raw <- x; x <- x + stats::runif(length(x), -0.28, 0.28)
+  }
+  fmt_x <- if (var == "rucc") function(t) RUCC_SHORT[as.character(round(t))]
+           else if (var == "income") function(t) paste0("$", trimws(format(t / 1000, big.mark = ",")), "k")
            else if (var == "turnout") function(t) pct_lab(t)
            else function(t) paste0(t, "%")
   cols <- if (homog) ifelse(is.na(d$homog_group), RWB$nodata, RWB$accent[1])
@@ -413,7 +426,8 @@ demo_plot <- function(d, var, label, homog, ind = FALSE) {
   ys <- stats::predict(fit, data.frame(x = xs))
   ry <- range(d$shift) + c(-1, 1) * 0.04 * diff(range(d$shift))
   rx <- range(x) + c(-1, 1) * 0.03 * diff(range(x))
-  txt <- paste0(hover_text(d), "<br>", label, ": ", fmt_x(round(x, 1)),
+  if (var == "rucc") x_lab <- paste0(x_raw, " (", RUCC_LONG[as.character(x_raw)], ")") else x_lab <- fmt_x(round(x, 1))
+  txt <- paste0(hover_text(d), "<br>", label, ": ", x_lab,
                 ifelse(is.na(d$homog_group) | var == "turnout", "", paste0("<br>", d$homog_group, " 85%+")))
   plot_ly() |>
     add_trace(x = x, y = d$shift, type = "scatter", mode = "markers", text = txt, hoverinfo = "text",
@@ -421,7 +435,7 @@ demo_plot <- function(d, var, label, homog, ind = FALSE) {
                             line = list(color = "rgba(31,29,26,0.35)", width = 0.5))) |>
     add_trace(x = xs, y = ys, type = "scatter", mode = "lines", hoverinfo = "skip",
               line = list(color = RWB$ink, width = 2)) |>
-    rwb_plotly_layout(xaxis = c(list(range = rx), axis_ticks(rx, fmt_x)),
+    rwb_plotly_layout(xaxis = c(list(range = rx), if (var == "rucc") list(tickmode = "array", tickvals = 1:9, ticktext = unname(RUCC_SHORT[as.character(1:9)])) else axis_ticks(rx, fmt_x)),
                       yaxis = c(list(range = ry), axis_ticks(ry, function(t) to_ind(rwb_lab(t), ind)))) |>
     plotly::layout(
       shapes = list(list(type = "line", y0 = 0, y1 = 0, x0 = rx[1], x1 = rx[2], layer = "below",

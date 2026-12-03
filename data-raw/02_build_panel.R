@@ -116,6 +116,15 @@ if (file.exists("data-raw/demographics.csv")) {
   message("data-raw/demographics.csv not found: demographic columns left empty")
 }
 for (v in demo_cols) if (!v %in% names(p)) p[[v]] <- NA_real_
+
+# --- Urban-rural class (optional, from 06_rucc.R) ----------------------------
+if (file.exists("data-raw/rucc.csv")) {
+  rucc <- read_csv("data-raw/rucc.csv", col_types = cols(fips = "c", rucc = "i"))
+  p <- left_join(p, rucc, by = "fips")
+} else {
+  message("data-raw/rucc.csv not found: urban-rural class left empty")
+  p$rucc <- NA_integer_
+}
 p <- p |>
   mutate(homog_group = case_when(hisp_cvap >= 85 ~ "Hispanic",
                                  black_cvap >= 85 ~ "Black",
@@ -128,7 +137,7 @@ panel <- p |>
             m_sen, tot_sen, sen_one_party = sen_one_party %in% TRUE, m_pres24, tot_pres24,
             shift_sen, shift_pres, turnout_sen, turnout_pres,
             rs26, rs_sen, rs_pres24, m_osb, tot_osb, rs_osb, shift_osb, turnout_osb,
-            across(all_of(demo_cols)), homog_group,
+            across(all_of(demo_cols)), rucc, homog_group,
             source, source_type, tier) |>
   arrange(state, county)
 

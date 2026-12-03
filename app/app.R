@@ -20,6 +20,12 @@ build_info <- read.csv("data/build_info.csv", stringsAsFactors = FALSE)
 
 race_states <- sort(unique(panel$state))
 counties <- counties[counties$state %in% race_states, ]
+# Alaska house districts (data-raw/05_alaska_districts.R) replace its boroughs
+has_ak_map <- file.exists("data/ak_districts.rds")
+if (has_ak_map) {
+  ak <- readRDS("data/ak_districts.rds")
+  counties <- rbind(counties[counties$state != "AK", ], ak[, names(counties)])
+}
 # Centroids for the shift arrows (a point inside each county)
 s2_was <- suppressMessages(sf::sf_use_s2(FALSE))
 centroids <- suppressWarnings(st_coordinates(st_point_on_surface(st_geometry(counties))))
@@ -29,12 +35,13 @@ state_bbox <- lapply(split(counties, counties$state), function(s) as.numeric(st_
 has_demo <- !all(is.na(panel$hisp_cvap))
 
 state_choices <- c("All states" = "ALL", setNames(race_states, STATE_NAMES[race_states]))
-demo_choices <- c("Hispanic share of eligible voters" = "hisp_cvap",
+demo_choices <- c("Urban-rural class (USDA)" = "rucc",
+                  "Hispanic share of eligible voters" = "hisp_cvap",
                   "Black share of eligible voters" = "black_cvap",
                   "White share of eligible voters" = "white_cvap",
                   "College degree share" = "college",
                   "Median household income" = "income")
-DEMO_AXIS <- c(hisp_cvap = "Hispanic share of eligible voters", black_cvap = "Black share of eligible voters",
+DEMO_AXIS <- c(rucc = "urban-rural class, 1 = big metro to 9 = most rural", hisp_cvap = "Hispanic share of eligible voters", black_cvap = "Black share of eligible voters",
                white_cvap = "White share of eligible voters", college = "college degree share",
                income = "median household income")
 demo_choices <- demo_choices[vapply(demo_choices, function(v) any(!is.na(panel[[v]])), logical(1)) | !has_demo]
@@ -205,6 +212,11 @@ server <- function(input, output, session) {
       addPolylines(data = states_outline, color = RWB$soft, weight = 0.8, opacity = 0.8,
                    options = pathOptions(interactive = FALSE)) |>
       fitBounds(-124.8, 24.5, -66.9, 49.4) |>
+      addEasyButtonBar(
+        easyButton(icon = "<b>US</b>", title = "Show the lower 48",
+                   onClick = JS("function(btn, map) { map.fitBounds([[24.5, -124.8], [49.4, -66.9]]); }")),
+        easyButton(icon = "<b>AK</b>", title = "Show Alaska",
+                   onClick = JS("function(btn, map) { map.fitBounds([[52, -170], [71.5, -130]]); }"))) |>
       htmlwidgets::onRender("function(el, x) { window.rwbMapReady(this); }")
   })
 
