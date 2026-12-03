@@ -11,12 +11,14 @@ suppressPackageStartupMessages({
 })
 source("R/theme_rwb.R", local = TRUE)
 source("R/helpers.R", local = TRUE)
+source("R/alaska.R", local = TRUE)
 
 # --- Data: read once per process, shared by every viewer ---------------------
 panel <- readRDS("data/panel.rds")
 counties <- readRDS("data/counties.rds")
 states_outline <- readRDS("data/states.rds")
 build_info <- read.csv("data/build_info.csv", stringsAsFactors = FALSE)
+ak_cvr <- load_ak_cvr("data")   # Alaska cast vote record tables (NULL if not built)
 
 race_states <- sort(unique(panel$state))
 counties <- counties[counties$state %in% race_states, ]
@@ -150,6 +152,14 @@ ui <- page_sidebar(
           radioButtons("movers_dir", NULL, inline = TRUE,
                        c("Toward the challenger" = "pos", "Toward Republicans" = "neg"))),
       DTOutput("movers")
+    ),
+    if (!is.null(ak_cvr)) nav_panel(
+      "Alaska ballots",
+      div(class = "movers-dir",
+          radioButtons("ak_view", NULL, inline = TRUE,
+                       c("Ranked-choice count" = "rcv", "Senate vs. governor by district" = "split"))),
+      uiOutput("ak_head"),
+      plotlyOutput("ak_plot", height = "100%")
     ),
     nav_panel(
       "Sources",
@@ -286,6 +296,26 @@ server <- function(input, output, session) {
     if (!is.null(s)) sub <- paste(sub, sprintf("%d of %d states swung toward the challenger.", sum(s$swing > 0), nrow(s)))
     plot_head("How each state swung", sub, states_key())
   })
+  # --- Alaska ballots (cast vote records) ------------------------------------
+  output$ak_head <- renderUI({
+    req(ak_cvr)
+    if (input$ak_view == "rcv")
+      plot_head("How Alaska's ranked-choice count played out",
+                tagList(ak_rcv_text(ak_cvr), tags$br(),
+                        span(class = "tt-soft", paste("Where the other candidates' ballots ended up.", ak_transfer_text(ak_cvr)))),
+                div(class = "rwb-legend", span(class = "tt-soft",
+                    "Left: each ballot's first choice. Right: where it counted in the final round. Built from the state's cast vote records, one per ballot.")))
+    else
+      plot_head("Who split their ticket between Senate and governor",
+                tagList("Share of ballots that backed one party for Senate and the other for governor (first choices, up), by the Senate's final-round margin (across). Dot size is ballots cast.",
+                        tags$br(), span(class = "tt-soft", ak_split_text(ak_cvr))),
+                legend_strip(make_scale(ak_split_data(ak_cvr)$margin, "margin"), "Final-round margin"))
+  })
+  output$ak_plot <- renderPlotly({
+    req(ak_cvr)
+    if (input$ak_view == "rcv") ak_sankey(ak_cvr) else ak_split_plot(ak_cvr)
+  })
+
   output$states_plot <- renderPlotly({
     s <- state_summary(filtered())
     validate(need(!is.null(s), "No states match the filters."))

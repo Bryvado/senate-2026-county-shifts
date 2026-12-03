@@ -2635,8 +2635,20 @@
     }
   },
   "files": {
+    "R/alaska.R": {
+      "checksum": "f0e7adcab31a0fb1632491f2f3d5c698"
+    },
+    "data/ak_hd_cvr.csv": {
+      "checksum": "5ad11163fc10f042c06a4009ad94f76c"
+    },
+    "data/ak_rcv_flows.csv": {
+      "checksum": "bb2f5133b6218871c68f796fd006cea3"
+    },
+    "data/ak_rcv_rounds.csv": {
+      "checksum": "53024df74031d1c7b21ef37354209af7"
+    },
     "app.R": {
-      "checksum": "608e5f09d013a2f0e9d47dfa3f0c7ab8"
+      "checksum": "e97f1d8fae74479dac6a0575909da990"
     },
     "data/build_info.csv": {
       "checksum": "514130435fcb4a818aeff3600dec2563"
