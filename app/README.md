@@ -34,3 +34,22 @@ rsconnect::writeManifest("app")
 
 Then in Connect Cloud: Publish, Shiny, pick this repository, branch `main`,
 and `app/app.R` as the primary file.
+
+## Basemap and the CARTO key
+
+The map draws CARTO raster basemaps. The sidebar's Basemap menu (shown on the
+Map tab) offers Positron or Voyager, each with no labels or with place labels
+drawn on top of the counties, plus no basemap at all.
+
+The app reads the key from the `CARTO` environment variable. In Connect Cloud,
+set it under the content's Settings, Variables, and never commit it. Without the
+variable (for example a local run) the map still works, but CARTO stamps an
+"API key required" watermark on the tiles. To test locally with the key:
+
+```r
+Sys.setenv(CARTO = "your-key"); shiny::runApp("app")
+```
+
+Raster tiles are fetched by the browser, so the key is visible in each tile URL
+to anyone who opens the app. Use a key made only for this app, and restrict it
+to the app's domain in CARTO if your plan allows that.

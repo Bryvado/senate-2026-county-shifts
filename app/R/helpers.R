@@ -297,3 +297,41 @@ sources_table <- function(info, panel) {
                 options = list(pageLength = 40, dom = "ft", ordering = TRUE)) |>
     DT::formatRound("Votes counted", digits = 0, mark = ",")
 }
+
+# --- CARTO basemaps -----------------------------------------------------------------
+# CARTO raster tiles need a key (sent as ?key=) or they carry an "API key
+# required" watermark. The key comes from the CARTO environment variable, set
+# in Connect Cloud; it is never stored in the repo. Raster tile keys are sent
+# to the browser in every tile URL, so use a key made for this app only.
+CARTO_KEY <- Sys.getenv("CARTO")
+CARTO_ATTRIB <- '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors, &copy; <a href="https://carto.com/attributions">CARTO</a>'
+
+# Each style is a base layer and an optional label layer drawn above the counties
+BASEMAPS <- list(
+  light_nolabels = list(label = "Positron, no labels", base = "light_nolabels", labels = NULL),
+  light_labels_on_top = list(label = "Positron, labels on top", base = "light_nolabels", labels = "light_only_labels"),
+  voyager_nolabels = list(label = "Voyager, no labels", base = "rastertiles/voyager_nolabels", labels = NULL),
+  voyager_labels_on_top = list(label = "Voyager, labels on top", base = "rastertiles/voyager_nolabels",
+                               labels = "rastertiles/voyager_only_labels"),
+  none = list(label = "No basemap", base = NULL, labels = NULL))
+basemap_choices <- setNames(names(BASEMAPS), vapply(BASEMAPS, `[[`, "", "label"))
+
+carto_url <- function(style, key = CARTO_KEY) {
+  url <- sprintf("https://{s}.basemaps.cartocdn.com/%s/{z}/{x}/{y}{r}.png", style)
+  if (nzchar(key)) paste0(url, "?key=", utils::URLencode(key, reserved = TRUE)) else url
+}
+
+set_basemap <- function(map, style_id) {
+  if (is.null(style_id) || !style_id %in% names(BASEMAPS)) style_id <- "light_nolabels"
+  bm <- BASEMAPS[[style_id]]
+  map <- map |> leaflet::clearGroup("basemap")
+  opts <- function(pane) leaflet::tileOptions(subdomains = "abcd", maxZoom = 20, pane = pane,
+                                              detectRetina = FALSE)
+  if (!is.null(bm$base))
+    map <- map |> leaflet::addTiles(urlTemplate = carto_url(bm$base), attribution = CARTO_ATTRIB,
+                                    group = "basemap", options = opts("tilePane"))
+  if (!is.null(bm$labels))
+    map <- map |> leaflet::addTiles(urlTemplate = carto_url(bm$labels), group = "basemap",
+                                    options = opts("cartoLabels"))
+  map
+}

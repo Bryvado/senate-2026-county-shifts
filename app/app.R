@@ -63,6 +63,10 @@ ui <- page_sidebar(
                 value = 0, step = 1000, ticks = FALSE, sep = ","),
     checkboxInput("firm_only", "Certified and official results only", FALSE),
     conditionalPanel(
+      "input.tabs === 'Map'",
+      selectInput("basemap", "Basemap", basemap_choices, selected = "light_nolabels")
+    ),
+    conditionalPanel(
       "input.tabs === 'Demographics'",
       selectInput("demo", "Demographic", demo_choices),
       checkboxInput("homog", "Highlight counties where one group is 85% or more", FALSE)
@@ -145,7 +149,8 @@ server <- function(input, output, session) {
   output$map <- renderLeaflet({
     leaflet(counties, options = leafletOptions(zoomSnap = 0.25, zoomDelta = 0.5,
                                                minZoom = 3, attributionControl = TRUE)) |>
-      addProviderTiles(providers$CartoDB.PositronNoLabels) |>
+      addMapPane("cartoLabels", zIndex = 450) |>   # labels sit above the county fills
+      set_basemap(isolate(input$basemap)) |>
       addPolygons(layerId = ~fips, fillColor = RWB$nodata, fillOpacity = 0.8,
                   color = "#FFFFFF", weight = 0.3, opacity = 1, smoothFactor = 0.5,
                   highlightOptions = highlightOptions(weight = 1.5, color = RWB$ink,
@@ -161,6 +166,10 @@ server <- function(input, output, session) {
     msg <- map_style(counties, panel, d, v, sc, input$state, input$baseline, input$measure)
     session$sendCustomMessage("rwb-restyle", msg)
   })
+
+  observeEvent(input$basemap, {
+    leafletProxy("map") |> set_basemap(input$basemap)
+  }, ignoreInit = TRUE)
 
   observeEvent(input$state, {
     b <- if (input$state == "ALL") c(-124.8, 24.5, -66.9, 49.4) else state_bbox[[input$state]]
