@@ -74,7 +74,8 @@ ui <- page_sidebar(
     radioButtons("baseline", "Compare with",
                  c("Last race for this seat" = "sen", "2024 president" = "pres")),
     radioButtons("measure", "Measure",
-                 c("Margin shift" = "shift", "Turnout change" = "turnout", "2026 margin" = "m26")),
+                 c("Margin shift" = "shift", "Shift against the state" = "relshift",
+                   "Republican share change" = "rshare", "Turnout change" = "turnout", "2026 margin" = "m26")),
     selectInput("min_votes", "Counties with at least",
                 c("Any number of votes" = 0, "1,000 votes" = 1000, "5,000 votes" = 5000,
                   "25,000 votes" = 25000, "100,000 votes" = 1e5)),
@@ -150,27 +151,31 @@ server <- function(input, output, session) {
   filtered <- reactive({
     d <- with_baseline(panel, input$baseline)
     if (input$state != "ALL") d <- d[d$state == input$state, ]
-    else if (!isTRUE(input$include_ind)) d <- d[!d$state %in% IND_STATES, ]
+    else if (!isTRUE(input$include_ind) && input$measure != "rshare") d <- d[!d$state %in% IND_STATES, ]
     d <- d[d$tot26 >= as.numeric(input$min_votes), ]
     if (isTRUE(input$firm_only)) d <- d[d$tier != "backup", ]
     d
-  }) |> bindCache(input$state, input$baseline, input$min_votes, input$firm_only, input$include_ind)
+  }) |> bindCache(input$state, input$baseline, input$min_votes, input$firm_only, input$include_ind,
+                  input$measure == "rshare")
 
   ind_view <- reactive(is_ind(input$state))
 
   measure_values <- reactive({
     d <- filtered()
-    switch(input$measure, shift = d$shift, turnout = d$turnout, m26 = d$m26)
+    switch(input$measure, shift = d$shift, turnout = d$turnout, m26 = d$m26,
+           rshare = d$rshare, relshift = d$relshift)
   })
 
   scale <- reactive({
-    kind <- switch(input$measure, shift = "shift", turnout = "change", m26 = "margin")
+    kind <- switch(input$measure, shift = "shift", turnout = "change", m26 = "margin",
+                   rshare = "rshare", relshift = "shift")
     v <- measure_values()
     make_scale(v, kind)
   })
 
   # --- Headline card -------------------------------------------------------------
   output$headline <- renderUI({
+    if (input$measure == "rshare") return(rshare_headline(filtered(), input$state, input$baseline, build_info))
     headline_card(filtered(), input$state, input$baseline, as.numeric(input$min_votes), input$firm_only,
                   isTRUE(input$include_ind), build_info)
   })
@@ -200,6 +205,17 @@ server <- function(input, output, session) {
 
   observeEvent(input$basemap, {
     leafletProxy("map") |> set_basemap(input$basemap)
+  }, ignoreInit = TRUE)
+
+  # Nebraska gets a third baseline: Osborn's own 2024 race
+  BASE_CHOICES <- c("Last race for this seat" = "sen", "2024 president" = "pres")
+  observeEvent(input$state, {
+    if (input$state == "NE")
+      updateRadioButtons(session, "baseline", selected = input$baseline,
+                         choices = c(BASE_CHOICES, "Osborn's 2024 race (same independent)" = "osborn"))
+    else
+      updateRadioButtons(session, "baseline", choices = BASE_CHOICES,
+                         selected = if (input$baseline == "osborn") "sen" else input$baseline)
   }, ignoreInit = TRUE)
 
   # Alaska and Arkansas have no usable Senate baseline: switch them to 2024

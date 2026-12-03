@@ -46,9 +46,15 @@ pct_lab <- function(b, digits = 0)
 
 # A scale object: colour function, limits, ticks and labels in one place so the
 # map, legend strip, scatter and table all agree.
-make_scale <- function(x, kind = c("shift", "margin", "metric", "change")) {
+make_scale <- function(x, kind = c("shift", "margin", "metric", "change", "rshare")) {
   kind <- match.arg(kind)
-  if (kind == "change") {
+  if (kind == "rshare") {
+    # Republican share change: red when the R share rose, blue when it fell
+    lim <- rwb_lim(x); cols <- rev(RWB$shift)
+    ticks <- c(-lim[2], 0, lim[2])
+    lab <- function(b) ifelse(is.na(b), "n/a", ifelse(round(b) == 0, "0",
+                              paste0(ifelse(b > 0, "+", "\u2212"), formatC(abs(b), format = "f", digits = 0), " pts")))
+  } else if (kind == "change") {
     lim <- rwb_lim(x); cols <- RWB$change
     ticks <- c(-lim[2], 0, lim[2])
     lab <- function(b) pct_lab(b)
