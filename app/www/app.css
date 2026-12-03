@@ -77,3 +77,4 @@ table.dataTable.rwb-table tbody tr { background: var(--paper); }
 /* Shift-arrow key */
 .arrow-key svg { display: block; }
 .arrow-key .tt-soft { margin-left: 8px; }
+.key-diamond { border-radius: 0; transform: rotate(45deg) scale(0.85); }
