@@ -73,3 +73,7 @@ table.dataTable.rwb-table tbody tr { background: var(--paper); }
   #map, #scatter, #demo_plot, #states_plot { min-height: 420px; }
   .headline-title { font-size: 24px; line-height: 28px; }
 }
+
+/* Shift-arrow key */
+.arrow-key svg { display: block; }
+.arrow-key .tt-soft { margin-left: 8px; }
