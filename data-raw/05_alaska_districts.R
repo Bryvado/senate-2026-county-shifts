@@ -20,7 +20,8 @@ stopifnot(nrow(ak) == 40)
 ak <- ak |>
   transmute(fips = sprintf("AK-HD%02d", as.integer(SLDL)), state_fips = "02",
             name = paste("House District", as.integer(SLDL)), state = "AK", in_race = TRUE) |>
-  st_wrap_dateline(options = c("WRAPDATELINE=YES", "DATELINEOFFSET=180")) |>
+  st_shift_longitude() |>                     # the Aleutians cross 180: draw them west of the
+  (\(x) { st_geometry(x) <- st_geometry(x) - c(360, 0); st_crs(x) <- 4326; x })() |>   # mainland
   st_make_valid() |>
   arrange(fips)
 
