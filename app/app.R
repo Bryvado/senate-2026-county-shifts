@@ -59,7 +59,8 @@ theme <- bs_theme(
 
 APP_TITLE <- "County shifts in the 2026 Senate races"
 APP_DESC <- "How every county moved in the 2026 U.S. Senate races, compared with the last race for each seat and with the 2024 presidential vote."
-busy <- if (exists("useBusyIndicators", asNamespace("bslib"))) bslib::useBusyIndicators() else NULL
+# useBusyIndicators() is a shiny export (shiny >= 1.8.1); skip it on older shiny
+busy <- if ("useBusyIndicators" %in% getNamespaceExports("shiny")) shiny::useBusyIndicators() else NULL
 
 ui <- page_sidebar(
   title = tags$h1(class = "app-title", APP_TITLE),
