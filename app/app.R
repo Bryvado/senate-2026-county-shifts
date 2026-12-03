@@ -80,6 +80,8 @@ ui <- page_sidebar(
                 c("Any number of votes" = 0, "1,000 votes" = 1000, "5,000 votes" = 5000,
                   "25,000 votes" = 25000, "100,000 votes" = 1e5)),
     checkboxInput("firm_only", "Certified and official results only", FALSE),
+    selectInput("seats", "Seats", c("All seats" = "all", "Open seats" = "open",
+                                     "Incumbent ran (incl. appointed)" = "inc")),
     conditionalPanel(
       "input.state === 'ALL'",
       checkboxInput("include_ind", "Include the independent races (ID MT NE SD)", FALSE)
@@ -117,7 +119,15 @@ ui <- page_sidebar(
       uiOutput("map_caption")
     ),
     nav_panel(
+      "States",
+      uiOutput("states_head"),
+      plotlyOutput("states_plot", height = "100%")
+    ),
+    nav_panel(
       "Then vs. now",
+      div(class = "movers-dir",
+          radioButtons("scatter_kind", NULL, inline = TRUE,
+                       c("2026 against the baseline" = "then", "Shift against turnout change" = "turnout"))),
       uiOutput("scatter_head"),
       plotlyOutput("scatter", height = "100%")
     ),
@@ -154,9 +164,11 @@ server <- function(input, output, session) {
     else if (!isTRUE(input$include_ind) && input$measure != "rshare") d <- d[!d$state %in% IND_STATES, ]
     d <- d[d$tot26 >= as.numeric(input$min_votes), ]
     if (isTRUE(input$firm_only)) d <- d[d$tier != "backup", ]
+    if (input$seats == "open") d <- d[d$seat_status == "open", ]
+    if (input$seats == "inc") d <- d[d$seat_status != "open", ]
     d
   }) |> bindCache(input$state, input$baseline, input$min_votes, input$firm_only, input$include_ind,
-                  input$measure == "rshare")
+                  input$measure == "rshare", input$seats)
 
   ind_view <- reactive(is_ind(input$state))
 
@@ -256,8 +268,27 @@ server <- function(input, output, session) {
   })
 
   # --- Then vs. now scatter --------------------------------------------------
+  output$states_head <- renderUI({
+    d <- filtered(); s <- state_summary(d)
+    sub <- paste("Statewide margin,", baseline_label(input$baseline, d), "(hollow) to 2026 (solid), sorted by swing.")
+    if (!is.null(s)) sub <- paste(sub, sprintf("%d of %d states swung toward the challenger.", sum(s$swing > 0), nrow(s)))
+    plot_head("How each state swung", sub, states_key())
+  })
+  output$states_plot <- renderPlotly({
+    s <- state_summary(filtered())
+    validate(need(!is.null(s), "No states match the filters."))
+    states_plot(s)
+  })
+
   output$scatter_head <- renderUI({
     d <- filtered()
+    if (input$scatter_kind == "turnout") {
+      fit <- demo_fit_text(d[is.finite(d$turnout), ], "turnout")
+      return(plot_head("Did turnout drop-off track the swing?",
+                       tagList(paste("Margin shift (up) by change in votes cast against", baseline_label(input$baseline, d), "(across)."),
+                               if (!is.null(fit)) tags$br(), fit),
+                       legend_strip(make_scale(d$shift, "shift"), "Shift", ind = ind_view())))
+    }
     plot_head("2026 against the baseline",
               paste("2026 margin (up) by", baseline_label(input$baseline, d), "margin (across).",
                     "Dots above the dotted line moved toward the challenger."),
@@ -267,6 +298,10 @@ server <- function(input, output, session) {
     d <- filtered()
     d <- d[is.finite(d$shift), ]   # drops Arkansas (no 2020 Democrat) and Alaska on the Senate baseline
     validate(need(nrow(d) > 0, "No counties match. Pick a smaller minimum size or the 2024 baseline."))
+    if (input$scatter_kind == "turnout") {
+      d <- d[is.finite(d$turnout), ]
+      return(demo_plot(d, "turnout", "Votes cast against baseline", FALSE, ind = ind_view()))
+    }
     then_now_plot(d, make_scale(d$shift, "shift"), ind = ind_view())
   })
 

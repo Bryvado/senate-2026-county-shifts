@@ -326,6 +326,61 @@ then_now_plot <- function(d, sc, ind = FALSE) {
     plotly::config(displaylogo = FALSE, modeBarButtonsToRemove = list("lasso2d", "select2d"))
 }
 
+# --- States: one dumbbell per state -----------------------------------------------
+SEAT_LABEL <- c(open = "Open seat", incumbent = "Incumbent ran", appointed = "Appointed incumbent ran")
+
+state_summary <- function(d) {
+  d <- d[is.finite(d$shift), ]
+  if (!nrow(d)) return(NULL)
+  out <- do.call(rbind, lapply(split(d, d$state), function(x) data.frame(
+    state = x$state[1], base = sum(x$m_base * x$tot_base) / sum(x$tot_base),
+    now = 100 * (sum(x$d26) - sum(x$r26)) / sum(x$tot26),
+    votes = sum(x$tot26), ind = x$challenger_type[1] == "IND",
+    seat = x$seat_status[1], label = x$base_label[1])))
+  out$swing <- out$now - out$base
+  out[order(out$swing), ]
+}
+
+states_plot <- function(s) {
+  s$name <- paste0(STATE_NAMES[s$state], ifelse(s$ind, " (I)", ""))
+  s$name <- factor(s$name, levels = s$name)
+  sc <- make_scale(s$swing, "shift")
+  col <- sc$col(s$swing)
+  lab <- function(x, ind) lab_margin(x, ind)
+  txt <- paste0("<b>", s$name, "</b><br>", s$label, " ", lab(s$base, FALSE), " \u2192 2026 ", lab(s$now, s$ind),
+                "<br>Swing ", lab(s$swing, s$ind), " \u00b7 ", SEAT_LABEL[s$seat])
+  segs <- lapply(seq_len(nrow(s)), function(i) list(
+    type = "line", x0 = s$base[i], x1 = s$now[i], y0 = as.character(s$name[i]), y1 = as.character(s$name[i]),
+    layer = "below", line = list(color = col[i], width = 3)))
+  rx <- range(c(s$base, s$now)); rx <- rx + c(-0.05, 0.22) * diff(rx)
+  plot_ly(s) |>
+    add_trace(x = ~base, y = ~name, type = "scatter", mode = "markers", hoverinfo = "text", text = txt,
+              marker = list(color = RWB$paper, size = 8, line = list(color = RWB$soft, width = 1.5))) |>
+    add_trace(x = ~now, y = ~name, type = "scatter", mode = "markers", hoverinfo = "text", text = txt,
+              marker = list(color = col, size = 10,
+                            symbol = ifelse(s$seat == "open", "diamond", "circle"),
+                            line = list(color = RWB$ink, width = 0.6))) |>
+    add_trace(x = rx[2], y = ~name, type = "scatter", mode = "text", hoverinfo = "skip",
+              text = lab(s$swing, s$ind), textposition = "middle left",
+              textfont = list(family = SANS, size = 12, color = RWB$ink)) |>
+    rwb_plotly_layout(xaxis = c(list(range = rx), axis_ticks(rx, rwb_lab)),
+                      yaxis = list(title = list(text = ""), tickfont = list(family = SANS, size = 12, color = RWB$ink),
+                                  tickmode = "array", tickvals = levels(s$name), ticktext = levels(s$name),
+                                  gridcolor = RWB$mid)) |>
+    plotly::layout(shapes = c(segs, list(list(type = "line", x0 = 0, x1 = 0, y0 = 0, y1 = 1, yref = "paper",
+                                              layer = "below", line = list(color = RWB$rule, width = 1)))),
+                   margin = list(l = 110, r = 8, t = 8, b = 36)) |>
+    plotly::config(displaylogo = FALSE, modeBarButtonsToRemove = list("lasso2d", "select2d"))
+}
+
+states_key <- function() {
+  div(class = "rwb-legend",
+      span(class = "key-dot", style = sprintf("background:%s;border:1.5px solid %s", RWB$paper, RWB$soft)), span("Baseline"),
+      span(class = "key-dot", style = sprintf("background:%s", RWB$dem)), span("2026, incumbent ran"),
+      span(class = "key-dot key-diamond", style = sprintf("background:%s", RWB$dem)), span("2026, open seat"),
+      span(class = "tt-soft", "Line color shows the swing; number at right is the swing"))
+}
+
 # --- Demographic scatter ---------------------------------------------------------------
 highlight_key <- function() {
   div(class = "rwb-legend",
@@ -339,9 +394,9 @@ demo_fit_text <- function(d, var) {
   if (nrow(d) < 3) return(NULL)
   fit <- stats::lm(shift ~ x, data = data.frame(shift = d$shift, x = d[[var]]), weights = d$tot26)
   b <- unname(stats::coef(fit)[2]); r2 <- summary(fit)$r.squared
-  per <- if (var == "income") "$10k" else "10 points"
+  per <- if (var == "income") "$10k more" else if (var == "turnout") "10 points more turnout change" else "10 points more"
   b <- if (var == "income") b * 10000 else b * 10   # per $10k, or per 10 points
-  sprintf("Each %s more goes with a %s point %s shift (vote-weighted, R\u00b2 = %.2f)",
+  sprintf("Each %s goes with a %s point %s shift (vote-weighted, R\u00b2 = %.2f)",
           per, formatC(abs(b), format = "f", digits = 1), if (b >= 0) "bluer" else "redder", r2)
 }
 
@@ -349,6 +404,7 @@ demo_plot <- function(d, var, label, homog, ind = FALSE) {
   d <- d[order(-d$tot26), ]
   x <- d[[var]]
   fmt_x <- if (var == "income") function(t) paste0("$", trimws(format(t / 1000, big.mark = ",")), "k")
+           else if (var == "turnout") function(t) pct_lab(t)
            else function(t) paste0(t, "%")
   cols <- if (homog) ifelse(is.na(d$homog_group), RWB$nodata, RWB$accent[1])
           else make_scale(d$shift, "shift")$col(d$shift)
@@ -358,7 +414,7 @@ demo_plot <- function(d, var, label, homog, ind = FALSE) {
   ry <- range(d$shift) + c(-1, 1) * 0.04 * diff(range(d$shift))
   rx <- range(x) + c(-1, 1) * 0.03 * diff(range(x))
   txt <- paste0(hover_text(d), "<br>", label, ": ", fmt_x(round(x, 1)),
-                ifelse(is.na(d$homog_group), "", paste0("<br>", d$homog_group, " 85%+")))
+                ifelse(is.na(d$homog_group) | var == "turnout", "", paste0("<br>", d$homog_group, " 85%+")))
   plot_ly() |>
     add_trace(x = x, y = d$shift, type = "scatter", mode = "markers", text = txt, hoverinfo = "text",
               marker = list(color = cols, size = point_size(d$tot26), sizemode = "diameter", opacity = 0.9,
@@ -400,7 +456,7 @@ movers_table <- function(d, dir = "pos") {
     County = d$county, State = d$state, Baseline = d$base_label,
     `Then` = round(d$m_base, 2), `2026` = round(d$m26, 2), Shift = round(d$shift, 2),
     `Votes cast` = d$tot26, Turnout = round(d$turnout, 1),
-    Source = unname(TIER_LABEL[d$tier]), fill = sc$col(d$shift),
+    Source = unname(TIER_LABEL[d$tier]), Seat = unname(SEAT_LABEL[d$seat_status]), fill = sc$col(d$shift),
     ink = ifelse(abs(d$shift) > 0.6 * sc$lim[2], "#FFFFFF", RWB$ink),
     ch = ifelse(ind, "I", "D"), ch_then = ifelse(ind & grepl("Osborn", d$base_label), "I", "D"),
     check.names = FALSE)
@@ -410,12 +466,12 @@ movers_table <- function(d, dir = "pos") {
       pageLength = 15, lengthChange = FALSE, order = list(),
       dom = "ftip",
       columnDefs = list(
-        list(targets = 3, render = js_margin(12), className = "dt-right num"),
-        list(targets = c(4, 5), render = js_margin(11), className = "dt-right num"),
+        list(targets = 3, render = js_margin(13), className = "dt-right num"),
+        list(targets = c(4, 5), render = js_margin(12), className = "dt-right num"),
         list(targets = 7, render = js_pct, className = "dt-right num"),
         list(targets = 6, className = "dt-right num"),
-        list(targets = 9:12, visible = FALSE)),
-      rowCallback = DT::JS("function(row, data) { $('td:eq(5)', row).css({'background-color': data[9], 'color': data[10]}); }")
+        list(targets = 10:13, visible = FALSE)),
+      rowCallback = DT::JS("function(row, data) { $('td:eq(5)', row).css({'background-color': data[10], 'color': data[11]}); }")
     )) |>
     DT::formatRound("Votes cast", digits = 0, mark = ",")
 }

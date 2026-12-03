@@ -2,6 +2,10 @@
 # district) in a 2026 Senate race, with both baselines side by side.
 #
 # Run from the repo root:  Rscript data-raw/02_build_panel.R
+# seat_map.csv also records each seat's status in the November general
+# (open, incumbent ran, appointed incumbent ran) and the incumbent's party,
+# from Ballotpedia's 2026 Senate overview. Open includes TX and LA, where the
+# incumbent lost the primary.
 # Inputs:  data/2026_senate/combined/senate_2026_county_summary.csv (from 01)
 #          data/national/pmheideman_v1.0.0/{senate,president}_county_summary_*.csv
 #          data-raw/seat_map.csv, data-raw/crosswalks/*.csv
@@ -119,7 +123,7 @@ p <- p |>
                                  TRUE ~ NA_character_))
 
 panel <- p |>
-  transmute(fips, state, county, unit, contest, base_sen_year, challenger_type,
+  transmute(fips, state, county, unit, contest, base_sen_year, challenger_type, seat_status, incumbent_party,
             d26, r26, oth26, tot26, m26,
             m_sen, tot_sen, sen_one_party = sen_one_party %in% TRUE, m_pres24, tot_pres24,
             shift_sen, shift_pres, turnout_sen, turnout_pres,
