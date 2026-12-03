@@ -43,15 +43,26 @@ theme <- bs_theme(
   font_scale = 0.95, "border-radius" = "2px", "card-border-radius" = "2px"
 )
 
+APP_TITLE <- "County shifts in the 2026 Senate races"
+APP_DESC <- "How every county moved in the 2026 U.S. Senate races, compared with the last race for each seat and with the 2024 presidential vote."
+busy <- if (exists("useBusyIndicators", asNamespace("bslib"))) bslib::useBusyIndicators() else NULL
+
 ui <- page_sidebar(
-  title = div(class = "app-title", "County shifts in the 2026 Senate races"),
+  title = tags$h1(class = "app-title", APP_TITLE),
+  window_title = APP_TITLE,
+  lang = "en",
   theme = theme,
   fillable = TRUE,
   tags$head(
+    tags$meta(name = "description", content = APP_DESC),
+    tags$meta(property = "og:title", content = APP_TITLE),
+    tags$meta(property = "og:description", content = APP_DESC),
+    tags$meta(property = "og:type", content = "website"),
     tags$link(rel = "stylesheet", href = FONT_LINK),
     tags$link(rel = "stylesheet", href = "app.css"),
     tags$script(src = "restyle.js")
   ),
+  busy,
   sidebar = sidebar(
     width = 290, bg = RWB$paper,
     selectInput("state", "State", state_choices, selected = "ALL"),
@@ -59,9 +70,14 @@ ui <- page_sidebar(
                  c("Last race for this seat" = "sen", "2024 president" = "pres")),
     radioButtons("measure", "Measure",
                  c("Margin shift" = "shift", "Turnout change" = "turnout", "2026 margin" = "m26")),
-    sliderInput("min_votes", "Minimum votes cast in 2026", min = 0, max = 50000,
-                value = 0, step = 1000, ticks = FALSE, sep = ","),
+    selectInput("min_votes", "Counties with at least",
+                c("Any number of votes" = 0, "1,000 votes" = 1000, "5,000 votes" = 5000,
+                  "25,000 votes" = 25000, "100,000 votes" = 1e5)),
     checkboxInput("firm_only", "Certified and official results only", FALSE),
+    conditionalPanel(
+      "input.state === 'ALL'",
+      checkboxInput("include_ind", "Include the independent races (ID MT NE SD)", FALSE)
+    ),
     conditionalPanel(
       "input.tabs === 'Map'",
       selectInput("basemap", "Basemap", basemap_choices, selected = "light_nolabels")
@@ -105,6 +121,9 @@ ui <- page_sidebar(
     nav_panel(
       "Biggest movers",
       uiOutput("movers_head"),
+      div(class = "movers-dir",
+          radioButtons("movers_dir", NULL, inline = TRUE,
+                       c("Toward the challenger" = "pos", "Toward Republicans" = "neg"))),
       DTOutput("movers")
     ),
     nav_panel(
@@ -124,10 +143,13 @@ server <- function(input, output, session) {
   filtered <- reactive({
     d <- with_baseline(panel, input$baseline)
     if (input$state != "ALL") d <- d[d$state == input$state, ]
-    d <- d[d$tot26 >= input$min_votes, ]
+    else if (!isTRUE(input$include_ind)) d <- d[!d$state %in% IND_STATES, ]
+    d <- d[d$tot26 >= as.numeric(input$min_votes), ]
     if (isTRUE(input$firm_only)) d <- d[d$tier != "backup", ]
     d
-  }) |> bindCache(input$state, input$baseline, input$min_votes, input$firm_only)
+  }) |> bindCache(input$state, input$baseline, input$min_votes, input$firm_only, input$include_ind)
+
+  ind_view <- reactive(is_ind(input$state))
 
   measure_values <- reactive({
     d <- filtered()
@@ -135,14 +157,15 @@ server <- function(input, output, session) {
   })
 
   scale <- reactive({
-    kind <- switch(input$measure, shift = "shift", turnout = "metric", m26 = "margin")
+    kind <- switch(input$measure, shift = "shift", turnout = "change", m26 = "margin")
     v <- measure_values()
     make_scale(v, kind)
   })
 
   # --- Headline card -------------------------------------------------------------
   output$headline <- renderUI({
-    headline_card(filtered(), input$state, input$baseline, input$min_votes, input$firm_only)
+    headline_card(filtered(), input$state, input$baseline, as.numeric(input$min_votes), input$firm_only,
+                  isTRUE(input$include_ind), build_info)
   })
 
   # --- Map ---------------------------------------------------------------------
@@ -171,16 +194,32 @@ server <- function(input, output, session) {
     leafletProxy("map") |> set_basemap(input$basemap)
   }, ignoreInit = TRUE)
 
+  # Alaska and Arkansas have no usable Senate baseline: switch them to 2024
+  observeEvent(input$state, {
+    if (input$state %in% c("AK", "AR") && input$baseline == "sen") {
+      updateRadioButtons(session, "baseline", selected = "pres")
+      showNotification(paste(STATE_NAMES[[input$state]], "has no usable Senate baseline, so it compares with the 2024 president."),
+                       duration = 6, type = "message")
+    }
+  }, ignoreInit = TRUE)
+
   observeEvent(input$state, {
     b <- if (input$state == "ALL") c(-124.8, 24.5, -66.9, 49.4) else state_bbox[[input$state]]
     if (input$state == "AK") b <- c(-170, 52, -130, 71.5)
     leafletProxy("map") |> fitBounds(b[1], b[2], b[3], b[4])
   }, ignoreInit = TRUE)
 
+  pending_any <- reactive({
+    st <- if (input$state == "ALL") unique(filtered()$state) else input$state
+    any(build_info$units[build_info$state %in% st] < build_info$expected_units[build_info$state %in% st])
+  })
   output$map_head <- renderUI({
     plot_head(measure_title(input$measure, input$state),
               measure_subtitle(input$measure, input$baseline, filtered()),
-              legend_strip(scale(), legend_title(input$measure)))
+              legend_strip(scale(), legend_title(input$measure),
+                           ind = ind_view() && input$measure != "turnout",
+                           pending = pending_any(),
+                           has_data = any(is.finite(measure_values()))))
   })
   output$map_caption <- renderUI({
     div(class = "plot-caption", map_caption(input$state, input$baseline))
@@ -190,22 +229,25 @@ server <- function(input, output, session) {
   output$scatter_head <- renderUI({
     d <- filtered()
     plot_head("2026 against the baseline",
-              paste("2026 margin (up) by", baseline_label(input$baseline, d), "margin (across)"),
-              legend_strip(make_scale(d$shift, "shift"), "Shift"))
+              paste("2026 margin (up) by", baseline_label(input$baseline, d), "margin (across).",
+                    "Dots above the dotted line moved toward the challenger."),
+              legend_strip(make_scale(d$shift, "shift"), "Shift", ind = ind_view()))
   })
   output$scatter <- renderPlotly({
     d <- filtered()
-    d <- d[is.finite(d$m_base) & is.finite(d$m26), ]
-    validate(need(nrow(d) > 0, "No counties match. Lower the minimum size or pick the 2024 baseline."))
-    then_now_plot(d, make_scale(d$shift, "shift"))
+    d <- d[is.finite(d$shift), ]   # drops Arkansas (no 2020 Democrat) and Alaska on the Senate baseline
+    validate(need(nrow(d) > 0, "No counties match. Pick a smaller minimum size or the 2024 baseline."))
+    then_now_plot(d, make_scale(d$shift, "shift"), ind = ind_view())
   })
 
   # --- Demographics ------------------------------------------------------------
   output$demo_head <- renderUI({
+    fit <- demo_fit_text(filtered(), input$demo)
     plot_head("Shift by county makeup",
-              paste("Margin shift (up) by", DEMO_AXIS[[input$demo]], "(across)"),
+              tagList(paste("Margin shift (up) by", DEMO_AXIS[[input$demo]], "(across)."),
+                      if (!is.null(fit)) tags$br(), fit),
               if (isTRUE(input$homog)) highlight_key() else
-                legend_strip(make_scale(filtered()$shift, "shift"), "Shift"))
+                legend_strip(make_scale(filtered()$shift, "shift"), "Shift", ind = ind_view()))
   })
   output$demo_plot <- renderPlotly({
     validate(need(has_demo, paste(
@@ -213,8 +255,8 @@ server <- function(input, output, session) {
       "then data-raw/02_build_panel.R.")))
     d <- filtered()
     d <- d[is.finite(d[[input$demo]]) & is.finite(d$shift), ]
-    validate(need(nrow(d) > 2, "Too few counties match. Lower the minimum size."))
-    demo_plot(d, input$demo, names(demo_choices)[demo_choices == input$demo], isTRUE(input$homog))
+    validate(need(nrow(d) > 2, "Too few counties match. Pick a smaller minimum size."))
+    demo_plot(d, input$demo, names(demo_choices)[demo_choices == input$demo], isTRUE(input$homog), ind = ind_view())
   })
 
   # --- Movers table -------------------------------------------------------------
@@ -222,7 +264,7 @@ server <- function(input, output, session) {
     plot_head("Biggest movers",
               paste("Sorted by margin shift since", baseline_label(input$baseline, filtered())), NULL)
   })
-  output$movers <- renderDT(movers_table(filtered()), server = FALSE)
+  output$movers <- renderDT(movers_table(filtered(), input$movers_dir), server = FALSE)
 
   output$sources <- renderDT(sources_table(build_info, panel), server = FALSE)
 }

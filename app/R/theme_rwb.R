@@ -14,6 +14,8 @@ RWB <- list(
   accent = c("#0F5257", "#1F1D1A", "#5FA9A0"),
   serif = "Source Serif 4", sans = "IBM Plex Sans Condensed")
 RWB$shift <- RWB$margin[2:8]   # stops at rep-3 / dem-3 so a shift map never passes for a results map
+# Turnout change: gold for fewer votes, teal for more, paper at zero
+RWB$change <- c("#8F6620", "#B8862B", "#DCC08A", "#F4F1EA", "#A5CFC6", "#5FA9A0", "#0F5257")
 
 FONT_LINK <- "https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Condensed:wght@400;500&family=Source+Serif+4:wght@600&display=swap"
 SANS <- "'IBM Plex Sans Condensed', 'Arial Narrow', sans-serif"
@@ -44,9 +46,13 @@ pct_lab <- function(b, digits = 0)
 
 # A scale object: colour function, limits, ticks and labels in one place so the
 # map, legend strip, scatter and table all agree.
-make_scale <- function(x, kind = c("shift", "margin", "metric")) {
+make_scale <- function(x, kind = c("shift", "margin", "metric", "change")) {
   kind <- match.arg(kind)
-  if (kind == "metric") {
+  if (kind == "change") {
+    lim <- rwb_lim(x); cols <- RWB$change
+    ticks <- c(-lim[2], 0, lim[2])
+    lab <- function(b) pct_lab(b)
+  } else if (kind == "metric") {
     lim <- metric_lim(x); cols <- RWB$metric
     ticks <- pretty(lim, 4); ticks <- ticks[ticks >= lim[1] & ticks <= lim[2]]
     lab <- function(b) pct_lab(b)
@@ -71,22 +77,28 @@ make_scale <- function(x, kind = c("shift", "margin", "metric")) {
 }
 
 # The legend strip: one thin line under the subtitle, left aligned.
-legend_strip <- function(sc, title = NULL, width = 160) {
+# ind = TRUE labels the challenger end I+ (independent races); pending = TRUE adds
+# the hatched "results not in" key; has_data = FALSE draws no ramp at all.
+legend_strip <- function(sc, title = NULL, width = 160, ind = FALSE, pending = FALSE, has_data = TRUE) {
   grad <- paste0("linear-gradient(90deg,", paste(sc$cols, collapse = ","), ")")
   ends <- sc$lab(sc$lim)
+  if (ind) ends[2] <- sub("^D\\+", "I+", ends[2])
+  if (sc$kind == "change") ends <- c(sprintf("%s fewer votes", sub("^-", "", ends[1])), paste(ends[2], "more"))
   htmltools::div(
     class = "rwb-legend",
-    if (!is.null(title)) htmltools::span(class = "rwb-legend-title", title),
-    htmltools::span(ends[1]),
-    htmltools::tags$i(style = sprintf("background:%s;width:%dpx", grad, width)),
-    htmltools::span(ends[2]),
-    htmltools::span(class = "rwb-legend-nd", htmltools::tags$b(), "No data"))
+    if (has_data) htmltools::tagList(
+      if (!is.null(title)) htmltools::span(class = "rwb-legend-title", title),
+      htmltools::span(ends[1]),
+      htmltools::tags$i(style = sprintf("background:%s;width:%dpx", grad, width)),
+      htmltools::span(ends[2])),
+    htmltools::span(class = "rwb-legend-nd", htmltools::tags$b(), "No data"),
+    if (pending) htmltools::span(class = "rwb-legend-nd", htmltools::tags$b(class = "hatch"), "Results not in yet"))
 }
 
 # --- plotly layout in the theme -------------------------------------------------
 rwb_plotly_layout <- function(p, xaxis = list(), yaxis = list()) {
   ax <- list(title = list(text = ""), gridcolor = RWB$rule, gridwidth = 0.5, zeroline = FALSE,
-             tickfont = list(family = SANS, size = 11, color = RWB$soft), linecolor = RWB$rule,
+             tickfont = list(family = SANS, size = 12, color = RWB$soft), linecolor = RWB$rule,
              showline = FALSE)
   plotly::layout(
     p,
