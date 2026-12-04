@@ -2651,7 +2651,7 @@
       "checksum": "53024df74031d1c7b21ef37354209af7"
     },
     "app.R": {
-      "checksum": "c15c5018309515af283f665d91313802"
+      "checksum": "b76b515dbede89cc0e9a653bebd191c8"
     },
     "data/build_info.csv": {
       "checksum": "514130435fcb4a818aeff3600dec2563"
@@ -2666,7 +2666,7 @@
       "checksum": "491fca5724583c460e1ee331050f0991"
     },
     "R/helpers.R": {
-      "checksum": "236970f116ef3848915b1cf47578a970"
+      "checksum": "27604aecaf6252efee26389088322788"
     },
     "R/theme_rwb.R": {
       "checksum": "b1a7ae6c512d5fe927eb442aff15c109"

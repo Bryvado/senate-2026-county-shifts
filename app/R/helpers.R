@@ -619,8 +619,9 @@ about_text <- function() {
         "Blue moved toward the challenger, red toward the Republican."),
       p(tags$b("Shift vs. state"), "is a county's shift minus its whole state's swing, so it shows which places beat their state.",
         tags$b("R share change"), "is the Republican's share of all votes, 2026 minus the baseline. It doesn't depend on who the challenger was,",
-        "so it also covers the four independent races (Idaho, Montana, Nebraska, South Dakota) and Arkansas, where the 2020 race had no Democrat."),
-      p("Alaska reports by state house district. Its ranked-choice charts come from the state's cast vote records, one per ballot."),
+        "so it also covers the four independent races (Idaho, Montana, Nebraska, South Dakota) and Arkansas, where the 2020 race had no Democrat.",
+        "Shift vs. state covers the independent races too, since each county is measured against its own state's race."),
+      p("Alaska reports by state house district. Pick Alaska on The swing for its ranked-choice count, built from the state's cast vote records, one per ballot."),
       p("2026 results are a mix of certified, official uncertified and backup sources while states finish certifying.",
         "County data show how places moved, not how groups of voters moved."),
       p(class = "plot-sub", SOURCE_LINE))

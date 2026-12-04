@@ -5,8 +5,9 @@
 # time in data-raw/ (see the repo README), which writes data/panel.rds,
 # data/counties.rds, data/states.rds and data/build_info.csv.
 #
-# Layout: four chapters in reading order (The swing, Map, then the county
-# charts, Alaska) plus About. Only State and Compare with are global; every
+# Layout: three chapters in reading order (The swing, Map, then the county
+# charts) plus About. Alaska's ballot charts take the states chart's place on
+# The swing when Alaska is picked. Only State and Compare with are global; every
 # other control sits on the chart it changes.
 
 suppressPackageStartupMessages({
@@ -123,14 +124,20 @@ ui <- function(request) page_navbar(
       tags$link(rel = "stylesheet", href = "app.css"),
       tags$script(src = "restyle.js")),
     busy,
-    conditionalPanel("input.tabs !== 'about' && input.tabs !== 'alaska'", topbar),
+    conditionalPanel("input.tabs !== 'about'", topbar),
     uiOutput("tour_card")
   ),
 
   nav_panel(
     "The swing", value = "swing",
     uiOutput("headline"),
-    chart_card(uiOutput("states_head"), plotlyOutput("states_plot", height = "100%"))
+    fill_panel(if (is.null(ak_cvr)) "true" else "input.state !== 'AK'",
+               chart_card(uiOutput("states_head"), plotlyOutput("states_plot", height = "100%"))),
+    if (!is.null(ak_cvr)) fill_panel("input.state === 'AK'", chart_card(
+      controls = radioButtons("ak_view", NULL, inline = TRUE,
+                              c("Ranked-choice count" = "rcv", "Senate vs. governor" = "split")),
+      uiOutput("ak_head"),
+      plotlyOutput("ak_plot", height = "100%")))
   ),
 
   nav_panel(
@@ -163,17 +170,6 @@ ui <- function(request) page_navbar(
                        uiOutput("who_head"), plotlyOutput("who_plot", height = "100%")),
       fill_panel("input.who_view === 'table'",
                        uiOutput("movers_head"), DTOutput("movers")))
-  ),
-
-  if (!is.null(ak_cvr)) nav_panel(
-    "Alaska", value = "alaska",
-    chart_card(
-      controls = radioButtons("ak_view", NULL, inline = TRUE,
-                              c(if (has_ak_map) c("District map" = "map"),
-                                "Ranked-choice count" = "rcv", "Senate vs. governor" = "split")),
-      uiOutput("ak_head"),
-      fill_panel("input.ak_view === 'map'", leafletOutput("ak_map", height = "100%")),
-      fill_panel("input.ak_view !== 'map'", plotlyOutput("ak_plot", height = "100%")))
   ),
 
   nav_spacer(),
@@ -395,11 +391,6 @@ server <- function(input, output, session) {
   # --- Alaska ballots (cast vote records) ------------------------------------
   output$ak_head <- renderUI({
     req(ak_cvr)
-    if (input$ak_view == "map") {
-      d <- ak_map_data()
-      return(plot_head(ak_map_title(d), "Shift by state house district against the 2024 president",
-                       legend_strip(make_scale(d$shift, "shift"), "Shift")))
-    }
     if (input$ak_view == "rcv")
       plot_head(ak_rcv_title(ak_cvr), ak_rcv_text(ak_cvr), NULL)
     else
@@ -408,28 +399,8 @@ server <- function(input, output, session) {
                         tags$br(), ak_split_text(ak_cvr)),
                 legend_strip(make_scale(ak_split_data(ak_cvr)$margin, "margin"), "Final round"))
   })
-  ak_map_data <- reactive({
-    d <- with_baseline(panel[panel$state == "AK", ], "pres")
-    d[is.finite(d$shift), ]
-  })
-  output$ak_map <- renderLeaflet({
-    req(has_ak_map)
-    d <- ak_map_data(); shp <- counties[counties$state == "AK", ]
-    shp <- shp[shp$fips %in% d$fips, ]
-    d <- d[match(shp$fips, d$fips), ]
-    sc <- make_scale(d$shift, "shift")
-    lab <- lapply(paste0("<b>", htmltools::htmlEscape(shp$name), "</b><br>2026 <b>", lab_margin(d$m26),
-                         "</b> &middot; 2024 president <b>", lab_margin(d$m_base), "</b><br>Shift <b>",
-                         lab_margin(d$shift), "</b>"), HTML)
-    leaflet(shp, options = leafletOptions(zoomSnap = 0.25, minZoom = 2)) |>
-      set_basemap(BASEMAP) |>
-      addPolygons(fillColor = sc$col(d$shift), fillOpacity = 0.85, color = "#FFFFFF", weight = 0.5,
-                  label = lab, labelOptions = labelOptions(className = "rwb-tip", sticky = TRUE),
-                  highlightOptions = highlightOptions(weight = 1.5, color = RWB$ink, bringToFront = TRUE)) |>
-      fitBounds(-170, 52, -130, 71.5)
-  })
   output$ak_plot <- renderPlotly({
-    req(ak_cvr, input$ak_view != "map")
+    req(ak_cvr, input$state == "AK")
     if (input$ak_view == "rcv") ak_sankey(ak_cvr) else ak_split_plot(ak_cvr)
   })
 
@@ -441,8 +412,7 @@ server <- function(input, output, session) {
     list(tab = "swing", state = "ALL", baseline = "sen"),
     list(tab = "map", state = "ALL", baseline = "sen", map_style = "arrows"),
     list(tab = "map", state = "TX", baseline = "sen", map_style = "fill", measure = "relshift"),
-    list(tab = "who", state = "ALL", baseline = "sen", who_view = "chart", across = "rucc"),
-    list(tab = "alaska", ak_view = "rcv"))
+    list(tab = "who", state = "ALL", baseline = "sen", who_view = "chart", across = "rucc"))
   go_step <- function(i) {
     st <- TOUR[[i]]; tour(i)
     if (!is.null(st$state)) updateSelectizeInput(session, "state", selected = st$state)
@@ -465,8 +435,7 @@ server <- function(input, output, session) {
       "Start with the states: each row is one race, sorted by how far it swung. Click a state to open it.",
       "Each arrow is a county. Arrows lean left and blue toward the challenger, right and red toward the Republican.",
       "Texas moved toward the challenger everywhere, so this view takes out the state's own swing to show which counties beat it.",
-      "Up is the shift, across is how rural a county is. The three biggest counties are labeled.",
-      "Alaska ranks its ballots. The flow shows where each first choice ended up in the final round.")
+      "Up is the shift, across is how rural a county is. The three biggest counties are labeled.")
     div(class = "tour-card", role = "dialog", `aria-label` = "Guided tour",
         div(class = "tour-step", sprintf("%d of %d", i, length(TOUR))),
         p(txt),
