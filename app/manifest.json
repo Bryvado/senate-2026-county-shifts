@@ -2642,7 +2642,7 @@
       "checksum": "8bfe0f47fba74d6ac4bbea79d75f9b17"
     },
     "R/datacenters.R": {
-      "checksum": "86a8b193c74d7651eb5111edbb53df5b"
+      "checksum": "0a403fda1ae0d09d2730d9f0b043d8c6"
     },
     "data/ak_hd_cvr.csv": {
       "checksum": "5ad11163fc10f042c06a4009ad94f76c"
@@ -2654,16 +2654,13 @@
       "checksum": "53024df74031d1c7b21ef37354209af7"
     },
     "app.R": {
-      "checksum": "b29201c5376afafc373902c48f3077d8"
+      "checksum": "71f28b36cf268f7b09f55d538a71efbc"
     },
     "data/build_info.csv": {
       "checksum": "514130435fcb4a818aeff3600dec2563"
     },
     "data/counties.rds": {
       "checksum": "72cc0c6df1e9fe04811f027bec1f6926"
-    },
-    "data/dc_fights.csv": {
-      "checksum": "5d08e28e5f0f9f38e3a17fb702f3481d"
     },
     "data/panel.rds": {
       "checksum": "e49b2a7bc744ea81858cd88bd41813d4"
@@ -2675,7 +2672,7 @@
       "checksum": "491fca5724583c460e1ee331050f0991"
     },
     "R/helpers.R": {
-      "checksum": "a4766ae2fe3fc7e483213845c05b3b8a"
+      "checksum": "4cf602194e6323286c518658adb3f5e6"
     },
     "R/theme_rwb.R": {
       "checksum": "b1a7ae6c512d5fe927eb442aff15c109"
