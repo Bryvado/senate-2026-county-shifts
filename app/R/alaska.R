@@ -126,3 +126,10 @@ ak_split_plot <- function(ak) {
                                       layer = "below", line = list(color = RWB$soft, width = 1, dash = "dot")))) |>
     plotly::config(displaylogo = FALSE, modeBarButtonsToRemove = list("lasso2d", "select2d"))
 }
+
+# Alaska district map title: how many house districts moved toward the challenger
+ak_map_title <- function(d) {
+  n <- sum(d$shift > 0)
+  if (n == nrow(d)) "Every Alaska district moved toward Peltola"
+  else sprintf("%d of %d Alaska districts moved toward Peltola", n, nrow(d))
+}

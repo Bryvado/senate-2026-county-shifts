@@ -47,10 +47,11 @@ demo_choices <- c("Urban-rural class" = "rucc",
                   "White share of eligible voters" = "white_cvap",
                   "College degree share" = "college",
                   "Median household income" = "income")
-DEMO_AXIS <- c(rucc = "urban-rural class", hisp_cvap = "Hispanic share of eligible voters",
+DEMO_AXIS <- c(m_base = "baseline margin", turnout = "change in votes cast", rucc = "urban-rural class", hisp_cvap = "Hispanic share of eligible voters",
                black_cvap = "Black share of eligible voters", white_cvap = "White share of eligible voters",
                college = "college degree share", income = "median household income")
 demo_choices <- demo_choices[vapply(demo_choices, function(v) any(!is.na(panel[[v]])), logical(1)) | !has_demo]
+ACROSS_CHOICES <- c("Last result (baseline margin)" = "m_base", "Turnout change" = "turnout", demo_choices)
 
 MEASURES <- c("Shift" = "shift", "Shift vs. state" = "relshift",
               "R share change" = "rshare", "Turnout change" = "turnout")
@@ -93,6 +94,11 @@ topbar <- div(
   uiOutput("strip", class = "strip")
 )
 
+# A conditionalPanel that holds a chart has to pass the card's height down to it
+fill_panel <- function(condition, ...) {
+  htmltools::bindFillRole(conditionalPanel(condition, class = "fill-panel", ...), container = TRUE, item = TRUE)
+}
+
 chart_card <- function(..., controls = NULL, footer = NULL) {
   card(full_screen = TRUE, class = "chart-card",
        if (!is.null(controls)) card_header(class = "chart-controls", controls),
@@ -100,7 +106,7 @@ chart_card <- function(..., controls = NULL, footer = NULL) {
        if (!is.null(footer)) card_footer(class = "plot-caption", footer))
 }
 
-ui <- page_navbar(
+ui <- function(request) page_navbar(
   id = "tabs",
   title = tags$span(class = "app-title", APP_TITLE),
   window_title = APP_TITLE,
@@ -139,36 +145,34 @@ ui <- page_navbar(
   ),
 
   nav_panel(
-    "Then vs. now", value = "then",
-    chart_card(
-      controls = radioButtons("scatter_kind", NULL, inline = TRUE,
-                              c("2026 against the baseline" = "then", "Shift against turnout change" = "turnout")),
-      uiOutput("scatter_head"), plotlyOutput("scatter", height = "100%"))
-  ),
-
-  nav_panel(
-    "Demographics", value = "demo",
+    "Who moved", value = "who",
     chart_card(
       controls = tagList(
-        selectInput("demo", NULL, demo_choices, width = "260px"),
-        checkboxInput("homog", "Highlight counties where one group is 85% or more", FALSE)),
-      uiOutput("demo_head"), plotlyOutput("demo_plot", height = "100%"))
-  ),
-
-  nav_panel(
-    "Biggest movers", value = "movers",
-    chart_card(
-      controls = radioButtons("movers_dir", NULL, inline = TRUE,
-                              c("Toward the challenger" = "pos", "Toward Republicans" = "neg")),
-      DTOutput("movers"))
+        radioButtons("who_view", NULL, c("Chart" = "chart", "Table" = "table"), inline = TRUE),
+        conditionalPanel("input.who_view === 'chart'", class = "inline-panel",
+          div(class = "seg-input", span(class = "seg-label", "Across"),
+              selectInput("across", NULL, ACROSS_CHOICES, width = "270px"))),
+        conditionalPanel("input.who_view === 'chart' && !['m_base', 'turnout', 'rucc'].includes(input.across)",
+                         class = "inline-panel",
+                         checkboxInput("homog", "Highlight counties where one group is 85% or more", FALSE)),
+        conditionalPanel("input.who_view === 'table'", class = "inline-panel",
+                         radioButtons("movers_dir", NULL, inline = TRUE,
+                                      c("Toward the challenger" = "pos", "Toward Republicans" = "neg")))),
+      fill_panel("input.who_view === 'chart'",
+                       uiOutput("who_head"), plotlyOutput("who_plot", height = "100%")),
+      fill_panel("input.who_view === 'table'",
+                       uiOutput("movers_head"), DTOutput("movers")))
   ),
 
   if (!is.null(ak_cvr)) nav_panel(
     "Alaska", value = "alaska",
     chart_card(
       controls = radioButtons("ak_view", NULL, inline = TRUE,
-                              c("Ranked-choice count" = "rcv", "Senate vs. governor" = "split")),
-      uiOutput("ak_head"), plotlyOutput("ak_plot", height = "100%"))
+                              c(if (has_ak_map) c("District map" = "map"),
+                                "Ranked-choice count" = "rcv", "Senate vs. governor" = "split")),
+      uiOutput("ak_head"),
+      fill_panel("input.ak_view === 'map'", leafletOutput("ak_map", height = "100%")),
+      fill_panel("input.ak_view !== 'map'", plotlyOutput("ak_plot", height = "100%")))
   ),
 
   nav_spacer(),
@@ -324,59 +328,51 @@ server <- function(input, output, session) {
   output$states_plot <- renderPlotly({
     s <- state_summary(all_states())
     validate(need(!is.null(s), "No states match the filters."))
-    states_plot(s, focus = input$state)
+    states_plot(s, focus = input$state) |> event_register("plotly_click")
+  })
+  observeEvent(event_data("plotly_click", source = "states"), {
+    st <- event_data("plotly_click", source = "states")$customdata
+    if (length(st) && st %in% race_states)
+      updateSelectizeInput(session, "state", selected = if (identical(st, input$state)) "ALL" else st)
   })
 
-  # --- Then vs. now scatter --------------------------------------------------
-  output$scatter_head <- renderUI({
-    d <- filtered()
-    if (input$scatter_kind == "turnout") {
-      fit <- demo_fit_text(d[is.finite(d$turnout), ], "turnout")
-      return(plot_head("Did turnout drop-off track the swing?",
-                       tagList(paste("Margin shift (up) by change in votes cast against", baseline_label(input$baseline, d), "(across)."),
-                               if (!is.null(fit)) tags$br(), fit),
-                       legend_strip(make_scale(d$shift, "shift"), "Shift", ind = ind_view())))
-    }
-    plot_head("2026 against the baseline",
-              paste("2026 margin (up) by", baseline_label(input$baseline, d), "margin (across)."),
-              legend_strip(make_scale(d$shift, "shift"), "Shift", ind = ind_view()))
+  # --- Who moved: one scatter, the shift always up, the x variable picked ----
+  who_data <- reactive({
+    d <- filtered(); v <- input$across
+    d[is.finite(d$shift) & is.finite(d[[v]]), ]
   })
-  output$scatter <- renderPlotly({
-    d <- filtered()
-    d <- d[is.finite(d$shift), ]   # drops Arkansas (no 2020 Democrat) and Alaska on the Senate baseline
-    validate(need(nrow(d) > 0, "No counties match. Pick a smaller minimum size or the 2024 baseline."))
-    if (input$scatter_kind == "turnout") {
-      d <- d[is.finite(d$turnout), ]
-      return(demo_plot(d, "turnout", "Votes cast against baseline", FALSE, ind = ind_view()))
-    }
-    then_now_plot(d, make_scale(d$shift, "shift"), ind = ind_view())
-  })
-
-  # --- Demographics ------------------------------------------------------------
-  output$demo_head <- renderUI({
-    d <- filtered()
-    plot_head(demo_title(d, input$demo),
-              tagList(paste("Margin shift (up) by", DEMO_AXIS[[input$demo]], "(across)."),
-                      tags$br(), demo_fit_text(d, input$demo)),
-              if (isTRUE(input$homog)) highlight_key() else
+  output$who_head <- renderUI({
+    d <- who_data(); v <- input$across
+    homog <- isTRUE(input$homog) && !v %in% c("m_base", "turnout", "rucc")
+    plot_head(demo_title(d, v),
+              tagList(paste0("Margin shift (up) by ", if (v == "m_base") baseline_label(input$baseline, d) else DEMO_AXIS[[v]],
+                             if (v == "m_base") " margin" else "", " (across)."),
+                      tags$br(), demo_fit_text(d, v)),
+              if (homog) highlight_key() else
                 legend_strip(make_scale(d$shift, "shift"), "Shift", ind = ind_view()))
   })
-  output$demo_plot <- renderPlotly({
-    validate(need(has_demo, paste(
+  output$who_plot <- renderPlotly({
+    v <- input$across
+    validate(need(has_demo || v %in% c("m_base", "turnout"), paste(
       "Demographics are not built yet. Run data-raw/04_demographics.R on a computer that can reach census.gov,",
       "then data-raw/02_build_panel.R.")))
-    d <- filtered()
-    d <- d[is.finite(d[[input$demo]]) & is.finite(d$shift), ]
-    validate(need(nrow(d) > 2, "Too few counties match. Pick a smaller minimum size."))
-    demo_plot(d, input$demo, names(demo_choices)[demo_choices == input$demo], isTRUE(input$homog), ind = ind_view())
+    d <- who_data()
+    validate(need(nrow(d) > 2, "Too few counties match. Loosen the filters or pick the 2024 baseline."))
+    demo_plot(d, v, names(ACROSS_CHOICES)[ACROSS_CHOICES == v],
+              isTRUE(input$homog) && !v %in% c("m_base", "turnout", "rucc"), ind = ind_view())
   })
-
-  # --- Movers table -------------------------------------------------------------
+  output$movers_head <- renderUI(plot_head(
+    if (input$movers_dir == "pos") "Biggest moves toward the challenger" else "Biggest moves toward Republicans", NULL, NULL))
   output$movers <- renderDT(movers_table(filtered(), input$movers_dir), server = FALSE)
 
   # --- Alaska ballots (cast vote records) ------------------------------------
   output$ak_head <- renderUI({
     req(ak_cvr)
+    if (input$ak_view == "map") {
+      d <- ak_map_data()
+      return(plot_head(ak_map_title(d), "Shift by state house district against the 2024 president",
+                       legend_strip(make_scale(d$shift, "shift"), "Shift")))
+    }
     if (input$ak_view == "rcv")
       plot_head(ak_rcv_title(ak_cvr), ak_rcv_text(ak_cvr), NULL)
     else
@@ -385,12 +381,42 @@ server <- function(input, output, session) {
                         tags$br(), ak_split_text(ak_cvr)),
                 legend_strip(make_scale(ak_split_data(ak_cvr)$margin, "margin"), "Final round"))
   })
+  ak_map_data <- reactive({
+    d <- with_baseline(panel[panel$state == "AK", ], "pres")
+    d[is.finite(d$shift), ]
+  })
+  output$ak_map <- renderLeaflet({
+    req(has_ak_map)
+    d <- ak_map_data(); shp <- counties[counties$state == "AK", ]
+    shp <- shp[shp$fips %in% d$fips, ]
+    d <- d[match(shp$fips, d$fips), ]
+    sc <- make_scale(d$shift, "shift")
+    lab <- lapply(paste0("<b>", htmltools::htmlEscape(shp$name), "</b><br>2026 <b>", lab_margin(d$m26),
+                         "</b> &middot; 2024 president <b>", lab_margin(d$m_base), "</b><br>Shift <b>",
+                         lab_margin(d$shift), "</b>"), HTML)
+    leaflet(shp, options = leafletOptions(zoomSnap = 0.25, minZoom = 2)) |>
+      set_basemap(BASEMAP) |>
+      addPolygons(fillColor = sc$col(d$shift), fillOpacity = 0.85, color = "#FFFFFF", weight = 0.5,
+                  label = lab, labelOptions = labelOptions(className = "rwb-tip", sticky = TRUE),
+                  highlightOptions = highlightOptions(weight = 1.5, color = RWB$ink, bringToFront = TRUE)) |>
+      fitBounds(-170, 52, -130, 71.5)
+  })
   output$ak_plot <- renderPlotly({
-    req(ak_cvr)
+    req(ak_cvr, input$ak_view != "map")
     if (input$ak_view == "rcv") ak_sankey(ak_cvr) else ak_split_plot(ak_cvr)
   })
 
   output$sources <- renderDT(sources_table(build_info, panel), server = FALSE)
+
+  # Every view has its own link: the address bar keeps the current settings
+  BOOKMARKED <- c("tabs", "state", "baseline", "map_style", "measure", "across", "who_view",
+                  "movers_dir", "homog", "ak_view", "min_votes", "firm_only", "seats", "include_ind")
+  observe({
+    for (k in BOOKMARKED) input[[k]]
+    setBookmarkExclude(setdiff(names(input), BOOKMARKED))
+    session$doBookmark()
+  })
+  onBookmarked(function(url) updateQueryString(url))
 }
 
-shinyApp(ui, server)
+shinyApp(ui, server, enableBookmarking = "url")

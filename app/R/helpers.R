@@ -294,33 +294,6 @@ hover_text <- function(d) {
          "Shift ", lab_margin(d$shift, ind), dot, format(d$tot26, big.mark = ","), " votes")
 }
 
-then_now_plot <- function(d, sc, ind = FALSE) {
-  d <- d[order(-d$tot26), ]
-  r <- range(c(d$m_base, d$m26)); r <- r + c(-1, 1) * 0.04 * diff(r)
-  rx <- range(d$m_base) + c(-1, 1) * 0.04 * diff(range(d$m_base))
-  ry <- range(d$m26) + c(-1, 1) * 0.04 * diff(range(d$m26))
-  lo <- max(rx[1], ry[1]); hi <- min(rx[2], ry[2])
-  plot_ly(d, x = ~m_base, y = ~m26, type = "scatter", mode = "markers",
-          text = hover_text(d), hoverinfo = "text",
-          marker = list(color = sc$col(d$shift), size = point_size(d$tot26), sizemode = "diameter",
-                        opacity = 0.9, line = list(color = "rgba(31,29,26,0.35)", width = 0.5))) |>
-    rwb_plotly_layout(
-      xaxis = c(list(range = rx), axis_ticks(rx, rwb_lab)),
-      yaxis = c(list(range = ry), axis_ticks(ry, function(t) to_ind(rwb_lab(t), ind)))) |>
-    plotly::layout(
-      shapes = list(
-        list(type = "line", x0 = lo, y0 = lo, x1 = hi, y1 = hi, layer = "below",
-             line = list(color = RWB$soft, width = 1, dash = "dot")),
-        list(type = "line", x0 = 0, x1 = 0, y0 = ry[1], y1 = ry[2], layer = "below",
-             line = list(color = RWB$rule, width = 1)),
-        list(type = "line", y0 = 0, y1 = 0, x0 = rx[1], x1 = rx[2], layer = "below",
-             line = list(color = RWB$rule, width = 1))),
-      annotations = list(list(x = lo + 0.92 * (hi - lo), y = lo + 0.92 * (hi - lo), text = "No change",
-                              showarrow = FALSE, xanchor = "left", yanchor = "top",
-                              font = list(family = SANS, size = 11, color = RWB$soft)))) |>
-    plotly::config(displaylogo = FALSE, modeBarButtonsToRemove = list("lasso2d", "select2d"))
-}
-
 # --- States: one dumbbell per state -----------------------------------------------
 SEAT_LABEL <- c(open = "Open seat", incumbent = "Incumbent ran", appointed = "Appointed incumbent ran")
 
@@ -350,7 +323,7 @@ states_plot <- function(s, focus = "ALL") {
     layer = "below", line = list(color = col[i], width = 3),
     opacity = if (focus == "ALL" || s$state[i] == focus) 1 else 0.3))
   rx <- range(c(s$base, s$now)); rx <- rx + c(-0.05, 0.22) * diff(rx)
-  plot_ly(s) |>
+  plot_ly(s, source = "states", customdata = ~state) |>
     add_trace(x = ~base, y = ~name, type = "scatter", mode = "markers", hoverinfo = "text", text = txt,
               marker = list(color = RWB$paper, size = 8, line = list(color = RWB$soft, width = 1.5))) |>
     add_trace(x = ~now, y = ~name, type = "scatter", mode = "markers", hoverinfo = "text", text = txt,
@@ -367,7 +340,7 @@ states_plot <- function(s, focus = "ALL") {
                                   gridcolor = RWB$mid)) |>
     plotly::layout(shapes = c(segs, list(list(type = "line", x0 = 0, x1 = 0, y0 = 0, y1 = 1, yref = "paper",
                                               layer = "below", line = list(color = RWB$rule, width = 1)))),
-                   margin = list(l = 110, r = 8, t = 8, b = 36)) |>
+                   margin = list(l = 110, r = 8, t = 8, b = 36), clickmode = "event") |>
     plotly::config(displaylogo = FALSE, modeBarButtonsToRemove = list("lasso2d", "select2d"))
 }
 
@@ -399,7 +372,9 @@ demo_fit_text <- function(d, var) {
   if (nrow(d) < 3) return(NULL)
   fit <- stats::lm(shift ~ x, data = data.frame(shift = d$shift, x = d[[var]]), weights = d$tot26)
   b <- unname(stats::coef(fit)[2]); r2 <- summary(fit)$r.squared
-  per <- if (var == "rucc") "step more rural" else if (var == "income") "$10k more" else if (var == "turnout") "10 points more turnout change" else "10 points more"
+  per <- if (var == "rucc") "step more rural" else if (var == "income") "$10k more"
+         else if (var == "turnout") "10 points more turnout change"
+         else if (var == "m_base") "10 points bluer baseline" else "10 points more"
   b <- if (var == "income") b * 10000 else if (var == "rucc") b else b * 10   # per $10k, class step, or 10 points
   sprintf("Each %s goes with a %s point %s shift (vote-weighted, R\u00b2 = %.2f).",
           per, formatC(abs(b), format = "f", digits = 1), if (b >= 0) "bluer" else "redder", r2)
@@ -409,13 +384,15 @@ demo_fit_text <- function(d, var) {
 DEMO_SUBJECT <- c(rucc = "More rural counties", hisp_cvap = "Counties with more Hispanic voters",
                   black_cvap = "Counties with more Black voters", white_cvap = "Counties with more white voters",
                   college = "More college-educated counties", income = "Higher-income counties",
-                  turnout = "Counties where turnout held up")
+                  turnout = "Counties where turnout held up", m_base = "Counties that were bluer before")
 demo_title <- function(d, var) {
   d <- d[is.finite(d[[var]]) & is.finite(d$shift), ]
   if (nrow(d) < 3) return("Shift by county makeup")
   fit <- stats::lm(shift ~ x, data = data.frame(shift = d$shift, x = d[[var]]), weights = d$tot26)
   b <- unname(stats::coef(fit)[2]); r2 <- summary(fit)$r.squared
-  if (r2 < 0.02) return(paste("Little link between", tolower(sub("^More |^Counties with more |^Higher-", "", DEMO_SUBJECT[[var]])), "and the shift"))
+  if (r2 < 0.02) return(paste("Little link between", switch(var, rucc = "urban-rural class", income = "income",
+    turnout = "turnout change", m_base = "the baseline margin", college = "college share",
+    tolower(sub("^Counties with more ", "", DEMO_SUBJECT[[var]]))), "and the shift"))
   paste(DEMO_SUBJECT[[var]], "swung", if (r2 < 0.15) "a little" else "", if (b > 0) "more" else "less", "toward the challenger") |>
     gsub(pattern = "  ", replacement = " ")
 }
@@ -429,6 +406,7 @@ demo_plot <- function(d, var, label, homog, ind = FALSE) {
   fmt_x <- if (var == "rucc") function(t) RUCC_SHORT[as.character(round(t))]
            else if (var == "income") function(t) paste0("$", trimws(format(t / 1000, big.mark = ",")), "k")
            else if (var == "turnout") function(t) pct_lab(t)
+           else if (var == "m_base") function(t) rwb_lab(t)
            else function(t) paste0(t, "%")
   cols <- if (homog) ifelse(is.na(d$homog_group), RWB$nodata, RWB$accent[1])
           else make_scale(d$shift, "shift")$col(d$shift)

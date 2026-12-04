@@ -105,3 +105,6 @@ table.dataTable.rwb-table tbody tr { background: var(--paper); }
 .arrow-key svg { display: block; }
 .arrow-key .tt-soft { margin-left: 8px; }
 .key-diamond { border-radius: 0; transform: rotate(45deg) scale(0.85); }
+
+/* A conditionalPanel that holds a chart fills the card body */
+.fill-panel .datatables { overflow: auto; }
