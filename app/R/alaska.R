@@ -23,17 +23,24 @@ load_ak_cvr <- function(dir = "data") {
 
 pct1 <- function(x) sprintf("%.1f%%", 100 * x)
 
-# One-line summary of the count, for the subtitle
-ak_rcv_text <- function(ak) {
+# Title and one-line summary of the count
+ak_rcv_final <- function(ak) {
   r <- ak$rounds; n <- max(r$round)
-  r1 <- r[r$round == 1 & r$candidate != "Inactive ballots", ]
   rn <- r[r$round == n & r$candidate != "Inactive ballots", ]
   rn <- rn[order(-rn$votes), ]
+  list(n = n, rn = rn, share = rn$votes / sum(rn$votes))
+}
+ak_rcv_title <- function(ak) {
+  f <- ak_rcv_final(ak)
+  sprintf("%s won the final round %.1f to %.1f", sub(".* ", "", f$rn$candidate[1]),
+          100 * f$share[1], 100 * f$share[2])
+}
+ak_rcv_text <- function(ak) {
+  r <- ak$rounds; f <- ak_rcv_final(ak)
+  r1 <- r[r$round == 1 & r$candidate != "Inactive ballots", ]
   s1 <- r1$votes / sum(r1$votes); names(s1) <- r1$candidate
-  sn <- rn$votes / sum(rn$votes)
-  sprintf("%s led the first choices %s to %s for %s. After %d rounds, %s won %s to %s of the ballots still in play.",
-          rn$candidate[1], pct1(s1[rn$candidate[1]]), pct1(s1[rn$candidate[2]]), rn$candidate[2], n,
-          rn$candidate[1], pct1(sn[1]), pct1(sn[2]))
+  sprintf("First choices: %s %s, %s %s.",
+          f$rn$candidate[1], pct1(s1[f$rn$candidate[1]]), f$rn$candidate[2], pct1(s1[f$rn$candidate[2]]))
 }
 
 # First choice (left) to final round (right)
@@ -65,21 +72,15 @@ ak_sankey <- function(ak) {
                       customdata = hover, hovertemplate = "%{customdata}<extra></extra>"),
           textfont = list(family = SANS, size = 12, color = RWB$ink)) |>
     plotly::layout(paper_bgcolor = RWB$paper, font = list(family = SANS, color = RWB$ink, size = 12),
-                   margin = list(l = 8, r = 8, t = 8, b = 8),
+                   margin = list(l = 8, r = 8, t = 24, b = 8),
+                   annotations = list(
+                     list(x = 0, y = 1.04, xref = "paper", yref = "paper", text = "First choice", showarrow = FALSE,
+                          xanchor = "left", font = list(family = SANS, size = 12, color = RWB$soft)),
+                     list(x = 1, y = 1.04, xref = "paper", yref = "paper", text = "Final round", showarrow = FALSE,
+                          xanchor = "right", font = list(family = SANS, size = 12, color = RWB$soft))),
                    hoverlabel = list(bgcolor = "#FFFFFF", bordercolor = RWB$rule,
                                      font = list(family = SANS, color = RWB$ink, size = 12))) |>
     plotly::config(displaylogo = FALSE)
-}
-
-ak_transfer_text <- function(ak) {
-  f <- ak$flows; f <- f[!f$first_choice %in% c("Mary Peltola", "Dan Sullivan"), ]
-  out <- vapply(unique(f$first_choice), function(cand) {
-    x <- f[f$first_choice == cand, ]; tot <- sum(x$ballots)
-    g <- function(k) sum(x$ballots[x$final_round == k]) / tot
-    sprintf("%s: %s to Peltola, %s to Sullivan, %s ranked neither",
-            cand, pct1(g("Mary Peltola")), pct1(g("Dan Sullivan")), pct1(g("Inactive ballots")))
-  }, character(1))
-  paste0(paste(out, collapse = ". "), ".")
 }
 
 # Ticket splitting by house district
@@ -124,4 +125,11 @@ ak_split_plot <- function(ak) {
     plotly::layout(shapes = list(list(type = "line", x0 = 0, x1 = 0, y0 = 0, y1 = 1, yref = "paper",
                                       layer = "below", line = list(color = RWB$soft, width = 1, dash = "dot")))) |>
     plotly::config(displaylogo = FALSE, modeBarButtonsToRemove = list("lasso2d", "select2d"))
+}
+
+# Alaska district map title: how many house districts moved toward the challenger
+ak_map_title <- function(d) {
+  n <- sum(d$shift > 0)
+  if (n == nrow(d)) "Every Alaska district moved toward Peltola"
+  else sprintf("%d of %d Alaska districts moved toward Peltola", n, nrow(d))
 }

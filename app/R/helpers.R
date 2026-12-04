@@ -85,23 +85,21 @@ is_ind <- function(state) state %in% IND_STATES
 to_ind <- function(lab, ind = TRUE) if (isTRUE(ind)) sub("^D\\+", "I+", lab) else lab
 
 # --- Text -------------------------------------------------------------------------
+# Theme rule: a subtitle names the measure only, and only when the title and the
+# controls on screen don't already say it.
 measure_title <- function(measure, state) {
-  what <- switch(measure, shift = "Margin shift", turnout = "Turnout change", m26 = "2026 margin",
+  what <- switch(measure, shift = "Margin shift", turnout = "Turnout change",
                  rshare = "Republican share change", relshift = "Shift against the state")
   if (state == "ALL") paste(what, "by county") else paste(STATE_NAMES[[state]], tolower(what))
 }
 measure_subtitle <- function(measure, b, d) {
-  base <- baseline_label(b, d)
   switch(measure,
-         shift = if (b == "pres") "Margin change 2024 president to 2026"
-                 else if (base == "the last Senate race") "Margin change last race to 2026"
-                 else paste("Margin change", sub(" Senate", "", base), "to 2026"),
-         turnout = paste("Votes cast against", base),
-         m26 = "Senate margin in points",
-         rshare = paste("Republican share of all votes, 2026 minus", base, "\u00b7 works for every challenger"),
-         relshift = paste("Margin shift since", base, "minus the state's own swing"))
+         relshift = "Each county's shift minus its state's swing",
+         rshare = "Republican share of all votes, 2026 minus the baseline",
+         turnout = "Votes cast in 2026 against the baseline",
+         NULL)
 }
-legend_title <- function(measure) switch(measure, shift = "Shift", turnout = "Turnout", m26 = "Margin",
+legend_title <- function(measure) switch(measure, shift = "Shift", turnout = "Turnout",
                                          rshare = "R share", relshift = "Vs. state")
 
 plot_head <- function(title, subtitle, legend) {
@@ -113,22 +111,31 @@ plot_head <- function(title, subtitle, legend) {
 
 map_caption <- function(state, b) SOURCE_LINE
 
+# Arrow map title: the share of counties that moved toward the challenger
+arrow_title <- function(d, state) {
+  d <- d[is.finite(d$shift), ]
+  where <- if (state == "ALL") "" else paste0(STATE_NAMES[[state]], " ")
+  unit <- if (state == "AK") "districts" else "counties"
+  if (!nrow(d)) return(paste0(where, "shift arrows"))
+  n <- sum(d$shift > 0)
+  if (n == nrow(d)) paste0("Every ", where, if (state == "AK") "district" else "county", " moved toward the challenger")
+  else sprintf("%s of %s %s%s moved toward the challenger", format(n, big.mark = ","),
+               format(nrow(d), big.mark = ","), where, unit)
+}
+
 # --- Headline card ----------------------------------------------------------------
 stat_tile <- function(value, label) div(class = "stat", div(class = "stat-value", value), div(class = "stat-label", label))
 
 headline_card <- function(d, state, b, min_votes, firm_only, include_ind = FALSE, info = NULL) {
-  scope <- if (state == "ALL") "All states" else STATE_NAMES[[state]]
   ind <- is_ind(state)
   note <- if (state == "ALL") {
-    left_out <- c(if (b == "sen") "Alaska and Arkansas, which have no Senate baseline",
-                  if (!include_ind) "the four states with an independent challenger (ID MT NE SD)")
-    if (length(left_out)) paste0("Leaves out ", paste(left_out, collapse = ", and "), ". Pick a state to see its notes.")
-    else "Includes the independent races, where part of the shift is a change of candidate."
+    left_out <- c(if (b == "sen") c("AK", "AR"), if (!include_ind) "the independent races")
+    if (length(left_out)) paste0("Excludes ", if (length(left_out) > 1)
+      paste(paste(head(left_out, -1), collapse = ", "), "and", tail(left_out, 1)) else left_out, ".")
   } else if (b == "osborn") {
-    "Compared with Dan Osborn's own 2024 race against Deb Fischer, so this is the same independent two years apart."
+    "Compared with Dan Osborn's own 2024 race, so this is the same independent two years apart."
   } else STATE_NOTES[[state]]
-  if (min_votes > 0 || firm_only)
-    note <- paste(c(note, "Filters are on, so these numbers cover only the counties shown."), collapse = " ")
+  if (min_votes > 0 || firm_only) note <- paste(c(note, "Filters are on."), collapse = " ")
 
   # Partial states (Illinois): say how much of the state the numbers cover
   partial <- NULL
@@ -139,7 +146,6 @@ headline_card <- function(d, state, b, min_votes, firm_only, include_ind = FALSE
   }
 
   h <- d[is.finite(d$shift), ]
-
   if (nrow(h) == 0) {
     title <- if (state == "AR" && b == "sen") "Arkansas had no 2020 Democrat"
              else if (state == "AK" && b == "sen") "Alaska has no Senate baseline"
@@ -147,69 +153,57 @@ headline_card <- function(d, state, b, min_votes, firm_only, include_ind = FALSE
     return(card(class = "headline", card_body(
       h2(class = "headline-title", title),
       p(class = "headline-note",
-        if (state %in% c("AR", "AK")) paste(note, "Pick \"2024 president\" under Compare with.")
-        else "Pick a smaller minimum size or turn off the source filter."))))
+        if (state %in% c("AR", "AK")) "Pick \"2024 president\" under Compare with."
+        else "Loosen the filters."))))
   }
 
-  base_m <- sum(h$m_base * h$tot_base) / sum(h$tot_base)
-  m26 <- 100 * (sum(h$d26) - sum(h$r26)) / sum(h$tot26)
-  swing <- m26 - base_m
-  turnout <- 100 * (sum(h$tot26) / sum(h$tot_base) - 1)
-  n_d <- sum(h$shift > 0); n <- nrow(h)
+  s <- headline_numbers(h)
+  unit <- if (state == "AK") "Districts" else "Counties"
   who <- if (ind) "the independent" else if (state == "ALL" && include_ind) "the challenger" else "Democrats"
-  unit <- if (state == "AK") "district" else "county"
-
   title <- paste(if (state == "ALL") "Combined vote swung" else paste(STATE_NAMES[[state]], "swung"),
-                 lab_shift(swing, ind = ind))
+                 lab_shift(s$swing, ind = ind))
   if (!is.null(partial)) title <- paste(title, partial)
   card(class = "headline", card_body(
     div(class = "headline-row",
         div(class = "headline-main",
-            div(class = "headline-kicker", paste(scope, "against", baseline_label(b, d))),
             h2(class = "headline-title", title),
             if (!is.null(note)) p(class = "headline-note", note)),
         div(class = "stats",
-            stat_tile(lab_shift(median(h$shift), ind = ind), paste("Median", unit, "shift")),
-            stat_tile(sprintf("%s of %s", format(n_d, big.mark = ","), format(n, big.mark = ",")),
-                      paste(if (state == "AK") "Districts" else "Counties", "moved toward", who)),
-            stat_tile(pct_lab(turnout), "Votes cast against baseline"),
-            stat_tile(paste0(round(100 * sum(h$tot26[h$tier != "backup"]) / sum(h$tot26)), "%"),
-                      "Of votes from official sources"))),
-    p(class = "how-to",
-      if (ind) "How to read: margins are the independent minus the Republican, in points of all votes. Blue moved toward the independent, red toward the Republican."
-      else "How to read: margins are the main challenger minus the Republican, in points of all votes. Blue moved toward the challenger, red toward the Republican.")
-  ))
+            stat_tile(sprintf("%s of %s", format(s$n_d, big.mark = ","), format(s$n, big.mark = ",")),
+                      paste(unit, "moved toward", who)),
+            stat_tile(pct_lab(s$turnout), "Votes cast against baseline"))))
+  )
 }
 
-# Headline for the Republican share measure, which covers every state with a
-# baseline, the independent races and Arkansas included
-rshare_headline <- function(d, state, b, info = NULL) {
-  scope <- if (state == "ALL") "All states" else STATE_NAMES[[state]]
+headline_numbers <- function(h) {
+  base_m <- sum(h$m_base * h$tot_base) / sum(h$tot_base)
+  m26 <- 100 * (sum(h$d26) - sum(h$r26)) / sum(h$tot26)
+  list(swing = m26 - base_m, turnout = 100 * (sum(h$tot26) / sum(h$tot_base) - 1),
+       n_d = sum(h$shift > 0), n = nrow(h))
+}
+
+# One line for the top bar on every chapter except The swing
+headline_strip <- function(d, state, include_ind = FALSE) {
+  h <- d[is.finite(d$shift), ]
+  if (!nrow(h)) return(span(class = "strip-text", "No counties match"))
+  s <- headline_numbers(h); ind <- is_ind(state)
+  span(class = "strip-text",
+       tags$b(paste(if (state == "ALL") "Combined vote swung" else paste(STATE_NAMES[[state]], "swung"),
+                    lab_shift(s$swing, ind = ind))),
+       HTML(" &middot; "), sprintf("%s of %s %s toward the challenger", format(s$n_d, big.mark = ","),
+               format(s$n, big.mark = ","), if (state == "AK") "districts" else "counties"))
+}
+
+# Top-bar line for the Republican share measure, which covers every race
+rshare_strip <- function(d, state) {
   h <- d[is.finite(d$rshare), ]
-  if (nrow(h) == 0) return(card(class = "headline", card_body(h2(class = "headline-title", "No counties match"))))
-  rs_base <- 100 * sum(h$rs_base / 100 * h$tot_base) / sum(h$tot_base)
-  rs26 <- 100 * sum(h$r26) / sum(h$tot26)
-  ch <- rs26 - rs_base
-  n_fell <- sum(h$rshare < 0)
-  word <- if (ch < 0) "fell" else "rose"
-  lab <- function(x) paste0(formatC(abs(x), format = "f", digits = 1), " points")
-  card(class = "headline", card_body(
-    div(class = "headline-row",
-        div(class = "headline-main",
-            div(class = "headline-kicker", paste(scope, "against", baseline_label(b, d))),
-            h2(class = "headline-title", paste(if (state == "ALL") "Republican share" else paste(STATE_NAMES[[state]], "Republican share"),
-                                               word, lab(ch))),
-            p(class = "headline-note", sprintf(
-              "The Republican got %.1f%% of all votes in 2026, against %.1f%% in the baseline. This measure doesn't depend on who the challenger was, so it covers %s.",
-              rs26, rs_base, if (state == "ALL") "the independent races and Arkansas too" else "this race as is"))),
-        div(class = "stats",
-            stat_tile(make_scale(h$rshare, "rshare")$lab(stats::median(h$rshare)), "Median county change"),
-            stat_tile(sprintf("%s of %s", format(n_fell, big.mark = ","), format(nrow(h), big.mark = ",")),
-                      paste(if (state == "AK") "Districts" else "Counties", "where the R share fell")),
-            stat_tile(pct_lab(100 * (sum(h$tot26) / sum(h$tot_base) - 1)), "Votes cast against baseline"),
-            stat_tile(paste0(round(100 * sum(h$tot26[h$tier != "backup"]) / sum(h$tot26)), "%"),
-                      "Of votes from official sources"))),
-    p(class = "how-to", "How to read: the Republican's share of all votes, 2026 minus the baseline. Blue means the Republican lost share, red means gained.")))
+  if (!nrow(h)) return(span(class = "strip-text", "No counties match"))
+  ch <- 100 * sum(h$r26) / sum(h$tot26) - 100 * sum(h$rs_base / 100 * h$tot_base) / sum(h$tot_base)
+  span(class = "strip-text",
+       tags$b(sprintf("%s Republican share %s %.1f points", if (state == "ALL") "Combined" else STATE_NAMES[[state]],
+                      if (ch < 0) "fell" else "rose", abs(ch))),
+       HTML(" &middot; "), sprintf("fell in %s of %s counties", format(sum(h$rshare < 0), big.mark = ","),
+               format(nrow(h), big.mark = ",")))
 }
 
 # --- Map styling --------------------------------------------------------------------
@@ -235,7 +229,7 @@ map_style <- function(counties, panel, d, v, sc, state, b, measure, arrows = NUL
          ifelse(pending, "No 2026 results yet",
          ifelse(!counties$fips %in% panel$fips, "No Senate race in 2026",
          ifelse(counties$state %in% IND_STATES & state == "ALL" & !counties$state %in% d$state,
-                "Independent race: tick \"Include the independent races\" to show it",
+                "Independent race: turn it on under Filters",
                 "Hidden by a filter"))))
   lab <- paste0(nm, "<br><span class='tt-soft'>", why, "</span>")
 
@@ -278,7 +272,6 @@ arrow_key <- function(max_shift, ind = FALSE) {
   }
   htmltools::div(
     class = "rwb-legend arrow-key",
-    htmltools::span(class = "rwb-legend-title", "Shift"),
     arrow_svg(1, RWB$dem), htmltools::span(if (ind) "Toward the independent" else "Toward the challenger"),
     arrow_svg(-1, RWB$rep), htmltools::span("Toward the Republican"),
     htmltools::span(class = "tt-soft", sprintf("Longest arrow = %s points or more", round(max_shift))))
@@ -301,33 +294,6 @@ hover_text <- function(d) {
          "Shift ", lab_margin(d$shift, ind), dot, format(d$tot26, big.mark = ","), " votes")
 }
 
-then_now_plot <- function(d, sc, ind = FALSE) {
-  d <- d[order(-d$tot26), ]
-  r <- range(c(d$m_base, d$m26)); r <- r + c(-1, 1) * 0.04 * diff(r)
-  rx <- range(d$m_base) + c(-1, 1) * 0.04 * diff(range(d$m_base))
-  ry <- range(d$m26) + c(-1, 1) * 0.04 * diff(range(d$m26))
-  lo <- max(rx[1], ry[1]); hi <- min(rx[2], ry[2])
-  plot_ly(d, x = ~m_base, y = ~m26, type = "scatter", mode = "markers",
-          text = hover_text(d), hoverinfo = "text",
-          marker = list(color = sc$col(d$shift), size = point_size(d$tot26), sizemode = "diameter",
-                        opacity = 0.9, line = list(color = "rgba(31,29,26,0.35)", width = 0.5))) |>
-    rwb_plotly_layout(
-      xaxis = c(list(range = rx), axis_ticks(rx, rwb_lab)),
-      yaxis = c(list(range = ry), axis_ticks(ry, function(t) to_ind(rwb_lab(t), ind)))) |>
-    plotly::layout(
-      shapes = list(
-        list(type = "line", x0 = lo, y0 = lo, x1 = hi, y1 = hi, layer = "below",
-             line = list(color = RWB$soft, width = 1, dash = "dot")),
-        list(type = "line", x0 = 0, x1 = 0, y0 = ry[1], y1 = ry[2], layer = "below",
-             line = list(color = RWB$rule, width = 1)),
-        list(type = "line", y0 = 0, y1 = 0, x0 = rx[1], x1 = rx[2], layer = "below",
-             line = list(color = RWB$rule, width = 1))),
-      annotations = list(list(x = lo + 0.92 * (hi - lo), y = lo + 0.92 * (hi - lo), text = "No change",
-                              showarrow = FALSE, xanchor = "left", yanchor = "top",
-                              font = list(family = SANS, size = 11, color = RWB$soft)))) |>
-    plotly::config(displaylogo = FALSE, modeBarButtonsToRemove = list("lasso2d", "select2d"))
-}
-
 # --- States: one dumbbell per state -----------------------------------------------
 SEAT_LABEL <- c(open = "Open seat", incumbent = "Incumbent ran", appointed = "Appointed incumbent ran")
 
@@ -343,7 +309,8 @@ state_summary <- function(d) {
   out[order(out$swing), ]
 }
 
-states_plot <- function(s) {
+states_plot <- function(s, focus = "ALL") {
+  if (!focus %in% s$state) focus <- "ALL"
   s$name <- paste0(STATE_NAMES[s$state], ifelse(s$ind, " (I)", ""))
   s$name <- factor(s$name, levels = s$name)
   sc <- make_scale(s$swing, "shift")
@@ -353,13 +320,15 @@ states_plot <- function(s) {
                 "<br>Swing ", lab(s$swing, s$ind), " \u00b7 ", SEAT_LABEL[s$seat])
   segs <- lapply(seq_len(nrow(s)), function(i) list(
     type = "line", x0 = s$base[i], x1 = s$now[i], y0 = as.character(s$name[i]), y1 = as.character(s$name[i]),
-    layer = "below", line = list(color = col[i], width = 3)))
+    layer = "below", line = list(color = col[i], width = 3),
+    opacity = if (focus == "ALL" || s$state[i] == focus) 1 else 0.3))
   rx <- range(c(s$base, s$now)); rx <- rx + c(-0.05, 0.22) * diff(rx)
-  plot_ly(s) |>
+  plot_ly(s, source = "states", customdata = ~state) |>
     add_trace(x = ~base, y = ~name, type = "scatter", mode = "markers", hoverinfo = "text", text = txt,
               marker = list(color = RWB$paper, size = 8, line = list(color = RWB$soft, width = 1.5))) |>
     add_trace(x = ~now, y = ~name, type = "scatter", mode = "markers", hoverinfo = "text", text = txt,
               marker = list(color = col, size = 10,
+                            opacity = if (focus == "ALL") 1 else ifelse(s$state == focus, 1, 0.3),
                             symbol = ifelse(s$seat == "open", "diamond", "circle"),
                             line = list(color = RWB$ink, width = 0.6))) |>
     add_trace(x = rx[2], y = ~name, type = "scatter", mode = "text", hoverinfo = "skip",
@@ -371,16 +340,16 @@ states_plot <- function(s) {
                                   gridcolor = RWB$mid)) |>
     plotly::layout(shapes = c(segs, list(list(type = "line", x0 = 0, x1 = 0, y0 = 0, y1 = 1, yref = "paper",
                                               layer = "below", line = list(color = RWB$rule, width = 1)))),
-                   margin = list(l = 110, r = 8, t = 8, b = 36)) |>
+                   margin = list(l = 110, r = 8, t = 8, b = 36), clickmode = "event") |>
     plotly::config(displaylogo = FALSE, modeBarButtonsToRemove = list("lasso2d", "select2d"))
 }
 
-states_key <- function() {
+states_key <- function(base_label = "Baseline") {
   div(class = "rwb-legend",
-      span(class = "key-dot", style = sprintf("background:%s;border:1.5px solid %s", RWB$paper, RWB$soft)), span("Baseline"),
+      span(class = "key-dot", style = sprintf("background:%s;border:1.5px solid %s", RWB$paper, RWB$soft)),
+      span(sub("^the l", "L", base_label)),
       span(class = "key-dot", style = sprintf("background:%s", RWB$dem)), span("2026, incumbent ran"),
-      span(class = "key-dot key-diamond", style = sprintf("background:%s", RWB$dem)), span("2026, open seat"),
-      span(class = "tt-soft", "Line color shows the swing; number at right is the swing"))
+      span(class = "key-dot key-diamond", style = sprintf("background:%s", RWB$dem)), span("2026, open seat"))
 }
 
 # --- Demographic scatter ---------------------------------------------------------------
@@ -403,10 +372,29 @@ demo_fit_text <- function(d, var) {
   if (nrow(d) < 3) return(NULL)
   fit <- stats::lm(shift ~ x, data = data.frame(shift = d$shift, x = d[[var]]), weights = d$tot26)
   b <- unname(stats::coef(fit)[2]); r2 <- summary(fit)$r.squared
-  per <- if (var == "rucc") "step more rural" else if (var == "income") "$10k more" else if (var == "turnout") "10 points more turnout change" else "10 points more"
+  per <- if (var == "rucc") "step more rural" else if (var == "income") "$10k more"
+         else if (var == "turnout") "10 points more turnout change"
+         else if (var == "m_base") "10 points bluer baseline" else "10 points more"
   b <- if (var == "income") b * 10000 else if (var == "rucc") b else b * 10   # per $10k, class step, or 10 points
-  sprintf("Each %s goes with a %s point %s shift (vote-weighted, R\u00b2 = %.2f)",
+  sprintf("Each %s goes with a %s point %s shift (vote-weighted, R\u00b2 = %.2f).",
           per, formatC(abs(b), format = "f", digits = 1), if (b >= 0) "bluer" else "redder", r2)
+}
+
+# Chart title that states the finding, hedged by how much of the shift it explains
+DEMO_SUBJECT <- c(rucc = "More rural counties", hisp_cvap = "Counties with more Hispanic voters",
+                  black_cvap = "Counties with more Black voters", white_cvap = "Counties with more white voters",
+                  college = "More college-educated counties", income = "Higher-income counties",
+                  turnout = "Counties where turnout held up", m_base = "Counties that were bluer before")
+demo_title <- function(d, var) {
+  d <- d[is.finite(d[[var]]) & is.finite(d$shift), ]
+  if (nrow(d) < 3) return("Shift by county makeup")
+  fit <- stats::lm(shift ~ x, data = data.frame(shift = d$shift, x = d[[var]]), weights = d$tot26)
+  b <- unname(stats::coef(fit)[2]); r2 <- summary(fit)$r.squared
+  if (r2 < 0.02) return(paste("Little link between", switch(var, rucc = "urban-rural class", income = "income",
+    turnout = "turnout change", m_base = "the baseline margin", college = "college share",
+    tolower(sub("^Counties with more ", "", DEMO_SUBJECT[[var]]))), "and the shift"))
+  paste(DEMO_SUBJECT[[var]], "swung", if (r2 < 0.15) "a little" else "", if (b > 0) "more" else "less", "toward the challenger") |>
+    gsub(pattern = "  ", replacement = " ")
 }
 
 demo_plot <- function(d, var, label, homog, ind = FALSE) {
@@ -418,6 +406,7 @@ demo_plot <- function(d, var, label, homog, ind = FALSE) {
   fmt_x <- if (var == "rucc") function(t) RUCC_SHORT[as.character(round(t))]
            else if (var == "income") function(t) paste0("$", trimws(format(t / 1000, big.mark = ",")), "k")
            else if (var == "turnout") function(t) pct_lab(t)
+           else if (var == "m_base") function(t) rwb_lab(t)
            else function(t) paste0(t, "%")
   cols <- if (homog) ifelse(is.na(d$homog_group), RWB$nodata, RWB$accent[1])
           else make_scale(d$shift, "shift")$col(d$shift)
@@ -435,6 +424,10 @@ demo_plot <- function(d, var, label, homog, ind = FALSE) {
                             line = list(color = "rgba(31,29,26,0.35)", width = 0.5))) |>
     add_trace(x = xs, y = ys, type = "scatter", mode = "lines", hoverinfo = "skip",
               line = list(color = RWB$ink, width = 2)) |>
+    add_trace(x = x[1:min(3, length(x))], y = d$shift[1:min(3, length(x))], type = "scatter", mode = "text",
+              text = paste0(d$county[1:min(3, length(x))], ", ", d$state[1:min(3, length(x))]),
+              textposition = "top center", hoverinfo = "skip",
+              textfont = list(family = SANS, size = 11, color = RWB$ink)) |>
     rwb_plotly_layout(xaxis = c(list(range = rx), if (var == "rucc") list(tickmode = "array", tickvals = 1:9, ticktext = unname(RUCC_SHORT[as.character(1:9)])) else axis_ticks(rx, fmt_x)),
                       yaxis = c(list(range = ry), axis_ticks(ry, function(t) to_ind(rwb_lab(t), ind)))) |>
     plotly::layout(
@@ -467,7 +460,7 @@ movers_table <- function(d, dir = "pos") {
   sc <- make_scale(d$shift, "shift")
   ind <- d$challenger_type == "IND"
   t <- data.frame(
-    County = d$county, State = d$state, Baseline = d$base_label,
+    County = d$county, State = d$state,
     `Then` = round(d$m_base, 2), `2026` = round(d$m26, 2), Shift = round(d$shift, 2),
     `Votes cast` = d$tot26, Turnout = round(d$turnout, 1),
     Source = unname(TIER_LABEL[d$tier]), Seat = unname(SEAT_LABEL[d$seat_status]), fill = sc$col(d$shift),
@@ -480,12 +473,12 @@ movers_table <- function(d, dir = "pos") {
       pageLength = 15, lengthChange = FALSE, order = list(),
       dom = "ftip",
       columnDefs = list(
-        list(targets = 3, render = js_margin(13), className = "dt-right num"),
-        list(targets = c(4, 5), render = js_margin(12), className = "dt-right num"),
-        list(targets = 7, render = js_pct, className = "dt-right num"),
-        list(targets = 6, className = "dt-right num"),
-        list(targets = 10:13, visible = FALSE)),
-      rowCallback = DT::JS("function(row, data) { $('td:eq(5)', row).css({'background-color': data[10], 'color': data[11]}); }")
+        list(targets = 2, render = js_margin(12), className = "dt-right num"),
+        list(targets = c(3, 4), render = js_margin(11), className = "dt-right num"),
+        list(targets = 6, render = js_pct, className = "dt-right num"),
+        list(targets = 5, className = "dt-right num"),
+        list(targets = 9:12, visible = FALSE)),
+      rowCallback = DT::JS("function(row, data) { $('td:eq(4)', row).css({'background-color': data[9], 'color': data[10]}); }")
     )) |>
     DT::formatRound("Votes cast", digits = 0, mark = ",")
 }
@@ -580,4 +573,20 @@ set_basemap <- function(map, style_id) {
     map <- map |> leaflet::addTiles(urlTemplate = carto_url(bm$labels), group = "basemap",
                                     options = opts("cartoLabels"))
   map
+}
+
+# --- About page --------------------------------------------------------------------
+about_text <- function() {
+  div(class = "about-text",
+      h2(class = "plot-title", "About the data"),
+      p("Each county's margin is the main challenger minus the Republican, in points of all votes cast.",
+        "The shift is the 2026 margin minus the baseline margin: the last race for the same seat, or the 2024 presidential vote.",
+        "Blue moved toward the challenger, red toward the Republican."),
+      p(tags$b("Shift vs. state"), "is a county's shift minus its whole state's swing, so it shows which places beat their state.",
+        tags$b("R share change"), "is the Republican's share of all votes, 2026 minus the baseline. It doesn't depend on who the challenger was,",
+        "so it also covers the four independent races (Idaho, Montana, Nebraska, South Dakota) and Arkansas, where the 2020 race had no Democrat."),
+      p("Alaska reports by state house district. Its ranked-choice charts come from the state's cast vote records, one per ballot."),
+      p("2026 results are a mix of certified, official uncertified and backup sources while states finish certifying.",
+        "County data show how places moved, not how groups of voters moved."),
+      p(class = "plot-sub", SOURCE_LINE))
 }

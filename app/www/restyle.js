@@ -25,8 +25,9 @@
   }
 
   function apply(m) {
-    addHatch(map);
     var lm = map.layerManager;
+    if (!lm) { pending = m; setTimeout(function () { if (pending) { var p = pending; pending = null; apply(p); } }, 200); return; }
+    addHatch(map);
     for (var i = 0; i < m.id.length; i++) {
       var l = lm.getLayer("shape", m.id[i]);
       if (!l) continue;

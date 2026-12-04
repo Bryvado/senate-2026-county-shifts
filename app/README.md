@@ -1,13 +1,19 @@
 # Shiny app
 
-`app.R` is the whole app. It reads four prebuilt files from `data/` and only
+`app.R` is the whole app. It has four chapters in reading order, The swing
+(headline and the States chart), Map, Who moved and Alaska, plus an About page
+and a five-step guided tour. Only State and Compare with are global; every other
+control sits on the chart it changes, and the address bar keeps the current view
+so any view can be linked.
+
+The app reads four prebuilt files from `data/` and only
 filters and draws:
 
 | File | Built by | What it holds |
 | --- | --- | --- |
 | `data/panel.rds` | `data-raw/02_build_panel.R` | One row per county (Alaska: per house district) in a 2026 Senate race, with both baselines side by side |
 | `data/counties.rds`, `data/states.rds` | `data-raw/03_shapes.R` | Simplified county polygons and state outlines |
-| `data/build_info.csv` | `data-raw/02_build_panel.R` | Per-state units, votes, source and status for the Sources tab |
+| `data/build_info.csv` | `data-raw/02_build_panel.R` | Per-state units, votes, source and status for the About page |
 
 `R/theme_rwb.R` carries the Election Plot Theme design system (palette, shift,
 margin and metric ramps, 98th-percentile clipping, `R+20 / D+20` labels) into
@@ -37,9 +43,10 @@ and `app/app.R` as the primary file.
 
 ## Basemap and the CARTO key
 
-The map draws CARTO raster basemaps. The sidebar's Basemap menu (shown on the
-Map tab) offers Positron or Voyager, each with no labels or with place labels
-drawn on top of the counties, plus no basemap at all.
+The map draws CARTO raster basemaps, fixed to Positron with no labels. To use
+another style, change `BASEMAP` in `app.R` to any id in `BASEMAPS`
+(`R/helpers.R`): Positron or Voyager, each with no labels or with place labels
+drawn on top of the counties, or `none`.
 
 The app reads the key from the `CARTO` environment variable. In Connect Cloud,
 set it under the content's Settings, Variables, and never commit it. Without the

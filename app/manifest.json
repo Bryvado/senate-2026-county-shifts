@@ -2639,7 +2639,7 @@
       "checksum": "a28e386d9ad266a6cf68dcc15bab8ce3"
     },
     "R/alaska.R": {
-      "checksum": "f0e7adcab31a0fb1632491f2f3d5c698"
+      "checksum": "8bfe0f47fba74d6ac4bbea79d75f9b17"
     },
     "data/ak_hd_cvr.csv": {
       "checksum": "5ad11163fc10f042c06a4009ad94f76c"
@@ -2651,7 +2651,7 @@
       "checksum": "53024df74031d1c7b21ef37354209af7"
     },
     "app.R": {
-      "checksum": "6481816f901921b87ff7cae7ade0b238"
+      "checksum": "a3a49ef7e58c9f6b02ed9180f347d989"
     },
     "data/build_info.csv": {
       "checksum": "514130435fcb4a818aeff3600dec2563"
@@ -2666,19 +2666,19 @@
       "checksum": "491fca5724583c460e1ee331050f0991"
     },
     "R/helpers.R": {
-      "checksum": "c3fc55aed8e4ed25676789a5b63f4df5"
+      "checksum": "52d5b35d4734cc9196f647026ef33b7d"
     },
     "R/theme_rwb.R": {
       "checksum": "532a7cf6f39e4730a5ca406aea0f4497"
     },
     "README.md": {
-      "checksum": "2fca9cfbb9a7cfa82c967f16de7afcae"
+      "checksum": "8e283adf298f4da9a1b3ee3273157fba"
     },
     "www/app.css": {
-      "checksum": "663385bdf77c08e0f94b92afdfbfc973"
+      "checksum": "bebde941310ff7adc921bddec4004151"
     },
     "www/restyle.js": {
-      "checksum": "3f0161166ff6720ea739044311108b2e"
+      "checksum": "1a60a5d37e1a3cb5054d1a75a6096b55"
     }
   },
   "users": null
