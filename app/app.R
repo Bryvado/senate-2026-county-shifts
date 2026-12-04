@@ -123,7 +123,8 @@ ui <- function(request) page_navbar(
       tags$link(rel = "stylesheet", href = "app.css"),
       tags$script(src = "restyle.js")),
     busy,
-    conditionalPanel("input.tabs !== 'about' && input.tabs !== 'alaska'", topbar)
+    conditionalPanel("input.tabs !== 'about' && input.tabs !== 'alaska'", topbar),
+    uiOutput("tour_card")
   ),
 
   nav_panel(
@@ -176,6 +177,7 @@ ui <- function(request) page_navbar(
   ),
 
   nav_spacer(),
+  nav_item(actionButton("tour_start", "Take the tour", class = "btn-tour")),
   nav_panel(
     "About", value = "about",
     div(class = "about-page",
@@ -273,6 +275,23 @@ server <- function(input, output, session) {
     msg <- map_style(counties, panel, d, v, sc, input$state, input$baseline, measure(),
                      arrows = if (identical(input$map_style, "arrows")) county_pts)
     session$sendCustomMessage("rwb-restyle", msg)
+  })
+
+  # Name the biggest mover in view, so the map has one thing to point at
+  observe({
+    req(identical(input$tabs, "map"))
+    d <- filtered(); v <- measure_values()
+    p <- leafletProxy("map") |> clearGroup("annot")
+    ok <- which(is.finite(v))
+    if (!length(ok)) return()
+    k <- ok[which.max(abs(v[ok]))]; i <- match(d$fips[k], counties$fips)
+    if (is.na(i)) return()
+    ind <- d$challenger_type[k] == "IND"
+    val <- if (measure() == "turnout") pct_lab(v[k]) else if (measure() == "rshare") sprintf("%+.1f pts", v[k]) else lab_margin(v[k], ind)
+    addLabelOnlyMarkers(p, lng = county_pts$lng[i], lat = county_pts$lat[i], group = "annot",
+                        label = paste0("Biggest move: ", d$county[k], ", ", d$state[k], " ", val),
+                        labelOptions = labelOptions(noHide = TRUE, direction = "right", className = "rwb-annot",
+                                                    offset = c(6, 0)))
   })
 
   # Nebraska gets a third baseline: Osborn's own 2024 race
@@ -407,6 +426,47 @@ server <- function(input, output, session) {
   })
 
   output$sources <- renderDT(sources_table(build_info, panel), server = FALSE)
+
+  # --- Guided tour: five steps that set the view and say what it shows ----------
+  tour <- reactiveVal(0)
+  TOUR <- list(
+    list(tab = "swing", state = "ALL", baseline = "sen"),
+    list(tab = "map", state = "ALL", baseline = "sen", map_style = "arrows"),
+    list(tab = "map", state = "TX", baseline = "sen", map_style = "fill", measure = "relshift"),
+    list(tab = "who", state = "ALL", baseline = "sen", who_view = "chart", across = "rucc"),
+    list(tab = "alaska", ak_view = "rcv"))
+  go_step <- function(i) {
+    st <- TOUR[[i]]; tour(i)
+    if (!is.null(st$state)) updateSelectizeInput(session, "state", selected = st$state)
+    if (!is.null(st$baseline)) updateRadioButtons(session, "baseline", selected = st$baseline)
+    if (!is.null(st$map_style)) updateRadioButtons(session, "map_style", selected = st$map_style)
+    if (!is.null(st$measure)) updateRadioButtons(session, "measure", selected = st$measure)
+    if (!is.null(st$who_view)) updateRadioButtons(session, "who_view", selected = st$who_view)
+    if (!is.null(st$across)) updateSelectizeInput(session, "across", selected = st$across)
+    if (!is.null(st$ak_view)) updateRadioButtons(session, "ak_view", selected = st$ak_view)
+    nav_select("tabs", st$tab)
+  }
+  observeEvent(input$tour_start, go_step(1))
+  observeEvent(input$tour_next, if (tour() < length(TOUR)) go_step(tour() + 1) else tour(0))
+  observeEvent(input$tour_back, if (tour() > 1) go_step(tour() - 1))
+  observeEvent(input$tour_close, tour(0))
+  output$tour_card <- renderUI({
+    i <- tour(); if (i == 0) return(NULL)
+    # Each step says where to look, and leaves the numbers to the chart on screen
+    txt <- switch(i,
+      "Start with the states: each row is one race, sorted by how far it swung. Click a state to open it.",
+      "Each arrow is a county. Arrows lean left and blue toward the challenger, right and red toward the Republican.",
+      "Texas moved toward the challenger everywhere, so this view takes out the state's own swing to show which counties beat it.",
+      "Up is the shift, across is how rural a county is. The three biggest counties are labeled.",
+      "Alaska ranks its ballots. The flow shows where each first choice ended up in the final round.")
+    div(class = "tour-card", role = "dialog", `aria-label` = "Guided tour",
+        div(class = "tour-step", sprintf("%d of %d", i, length(TOUR))),
+        p(txt),
+        div(class = "tour-buttons",
+            if (i > 1) actionButton("tour_back", "Back", class = "btn-tour-sec"),
+            actionButton("tour_next", if (i < length(TOUR)) "Next" else "Done", class = "btn-tour"),
+            actionLink("tour_close", "Close")))
+  })
 
   # Every view has its own link: the address bar keeps the current settings
   BOOKMARKED <- c("tabs", "state", "baseline", "map_style", "measure", "across", "who_view",

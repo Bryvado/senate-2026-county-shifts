@@ -424,6 +424,10 @@ demo_plot <- function(d, var, label, homog, ind = FALSE) {
                             line = list(color = "rgba(31,29,26,0.35)", width = 0.5))) |>
     add_trace(x = xs, y = ys, type = "scatter", mode = "lines", hoverinfo = "skip",
               line = list(color = RWB$ink, width = 2)) |>
+    add_trace(x = x[1:min(3, length(x))], y = d$shift[1:min(3, length(x))], type = "scatter", mode = "text",
+              text = paste0(d$county[1:min(3, length(x))], ", ", d$state[1:min(3, length(x))]),
+              textposition = "top center", hoverinfo = "skip",
+              textfont = list(family = SANS, size = 11, color = RWB$ink)) |>
     rwb_plotly_layout(xaxis = c(list(range = rx), if (var == "rucc") list(tickmode = "array", tickvals = 1:9, ticktext = unname(RUCC_SHORT[as.character(1:9)])) else axis_ticks(rx, fmt_x)),
                       yaxis = c(list(range = ry), axis_ticks(ry, function(t) to_ind(rwb_lab(t), ind)))) |>
     plotly::layout(

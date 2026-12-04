@@ -96,10 +96,7 @@ table.dataTable.rwb-table tbody tr { background: var(--paper); }
 
 
 /* Phones: the page scrolls, so give the map and plots a fixed height */
-@media (max-width: 575.98px) {
-  #map, #scatter, #demo_plot, #states_plot, #ak_plot { min-height: 420px; }
-  .headline-title { font-size: 24px; line-height: 28px; }
-}
+
 
 /* Shift-arrow key */
 .arrow-key svg { display: block; }
@@ -108,3 +105,43 @@ table.dataTable.rwb-table tbody tr { background: var(--paper); }
 
 /* A conditionalPanel that holds a chart fills the card body */
 .fill-panel .datatables { overflow: auto; }
+
+/* Map callout for the biggest mover */
+.leaflet-tooltip.rwb-annot { background: rgba(251,249,244,.92); border: 1px solid var(--rule); box-shadow: none; border-radius: 2px;
+  font-family: var(--sans); font-size: 12px; color: var(--ink); padding: 1px 6px; }
+.leaflet-tooltip.rwb-annot::before { display: none; }
+
+/* Guided tour */
+.btn-tour { background: var(--metric-5); color: #fff; border: 0; border-radius: 2px; padding: 4px 12px; font-size: 14px; }
+.btn-tour:hover { background: #0b3f43; color: #fff; }
+.btn-tour-sec { background: #fff; color: var(--ink); border: 1px solid var(--rule); border-radius: 2px; padding: 4px 12px; font-size: 14px; }
+.navbar .btn-tour { margin: 0 12px 6px 0; }
+.tour-card { position: fixed; right: max(16px, env(safe-area-inset-right)); bottom: max(16px, env(safe-area-inset-bottom)); z-index: 1050;
+  width: min(380px, calc(100vw - 32px)); background: #fff; border: 1px solid var(--rule); border-left: 3px solid var(--metric-5);
+  box-shadow: 0 2px 8px rgba(31,29,26,.12); padding: 12px 14px; }
+.tour-card p { font-size: 15px; line-height: 1.4; margin: 4px 0 10px; color: var(--ink); }
+.tour-step { font-size: 12px; color: var(--ink-soft); }
+.tour-buttons { display: flex; gap: 8px; align-items: center; }
+.tour-buttons a { margin-left: auto; color: var(--ink-soft); font-size: 13px; }
+
+/* Phones: one column, the chart right under the controls */
+@media (max-width: 767.98px) {
+  .app-title { font-size: 17px; }
+  .topbar { gap: 6px 12px; padding-top: 4px; padding-bottom: 8px; }
+  .topbar-controls { gap: 6px 12px; }
+  .seg-label { display: none; }
+  .strip { font-size: 13px; width: 100%; }
+  .headline .card-body { padding: 8px 12px; }
+  .headline-title { font-size: 22px; line-height: 26px; }
+  .stats { gap: 6px 16px; }
+  .stat-value { font-size: 18px; line-height: 22px; }
+  .chart-card .card-header.chart-controls { padding: 6px 10px; }
+  .chart-controls .inline-panel { padding-left: 0; border-left: 0; }
+  #map, #who_plot, #states_plot, #ak_plot, #ak_map { min-height: 440px; }
+}
+@media (max-width: 767.98px) {
+  .navbar-brand { white-space: normal; max-width: calc(100% - 64px); margin-right: 0; }
+  .chart-card { min-height: 620px; }
+  .navbar-collapse .navbar-nav { flex-direction: column; }
+  #states_plot { min-height: 620px; }
+}
