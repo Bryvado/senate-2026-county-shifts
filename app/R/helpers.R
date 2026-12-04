@@ -61,7 +61,7 @@ with_baseline <- function(d, b) {
   ok <- is.finite(d$shift)
   sw <- tapply(seq_len(nrow(d))[ok], d$state[ok], function(i)
     100 * (sum(d$d26[i]) - sum(d$r26[i])) / sum(d$tot26[i]) - sum(d$m_base[i] * d$tot_base[i]) / sum(d$tot_base[i]))
-  d$state_swing <- unname(sw[d$state])
+  d$state_swing <- as.numeric(sw[d$state])
   d$relshift <- d$shift - d$state_swing
   d
 }
@@ -94,10 +94,19 @@ measure_title <- function(measure, state) {
 }
 measure_subtitle <- function(measure, b, d) {
   switch(measure,
-         relshift = "Each county's shift minus its state's swing",
+         relshift = rel_subtitle(d),
          rshare = "Republican share of all votes, 2026 minus the baseline",
          turnout = "Votes cast in 2026 against the baseline",
          NULL)
+}
+# Say what each county is measured against: its own state's swing, with the number
+rel_subtitle <- function(d) {
+  sw <- unique(as.numeric(d$state_swing)); sw <- sw[is.finite(sw)]
+  st <- unique(d$state)
+  if (length(st) == 1 && length(sw) == 1)
+    sprintf("Each county's shift minus %s's swing of %s",
+            STATE_NAMES[[st]], lab_shift(sw, ind = is_ind(st)))
+  else "Each county's shift minus its own state's swing"
 }
 legend_title <- function(measure) switch(measure, shift = "Shift", turnout = "Turnout",
                                          rshare = "R share", relshift = "Vs. state")
@@ -243,7 +252,7 @@ map_style <- function(counties, panel, d, v, sc, state, b, measure, arrows = NUL
       "2026 <b>", lab_margin(r$m26, ind), "</b> &middot; ", r$base_label, " <b>", base_txt, "</b><br>",
       "Shift <b>", lab_margin(r$shift, ind), "</b> &middot; Votes <b>", pct_lab(r$turnout), "</b><br>",
       "R share <b>", sprintf("%.0f%%", r$rs26), "</b> (", ifelse(is.finite(r$rs_base), sprintf("%.0f%%", r$rs_base), "n/a"), " before)",
-      ifelse(is.finite(r$relshift), paste0(" &middot; vs. state <b>", lab_margin(r$relshift, ind), "</b>"), ""), "<br>",
+      ifelse(is.finite(r$relshift), paste0(" &middot; vs. state <b>", rel_lab(r$relshift, 1), "</b>"), ""), "<br>",
       "<span class='tt-soft'>", TIER_LABEL[r$tier], ifelse(ind, " &middot; independent challenger", ""), "</span>")
   }
   out <- list(id = ids, fill = fill, op = op, label = lab, pending = any(pending & in_scope), arrows = NULL)

@@ -229,7 +229,7 @@ server <- function(input, output, session) {
   })
 
   scale <- reactive({
-    kind <- switch(measure(), shift = "shift", turnout = "change", rshare = "rshare", relshift = "shift")
+    kind <- switch(measure(), shift = "shift", turnout = "change", rshare = "rshare", relshift = "relative")
     make_scale(measure_values(), kind)
   })
 
@@ -287,9 +287,13 @@ server <- function(input, output, session) {
     k <- ok[which.max(abs(v[ok]))]; i <- match(d$fips[k], counties$fips)
     if (is.na(i)) return()
     ind <- d$challenger_type[k] == "IND"
-    val <- if (measure() == "turnout") pct_lab(v[k]) else if (measure() == "rshare") sprintf("%+.1f pts", v[k]) else lab_margin(v[k], ind)
+    m <- measure()
+    what <- switch(m, shift = "Biggest move", relshift = "Furthest from its state",
+                   rshare = "Biggest R share change", turnout = "Biggest turnout change")
+    val <- switch(m, turnout = pct_lab(v[k]), rshare = sprintf("%+.1f pts", v[k]),
+                  relshift = paste(rel_lab(v[k], 1), "pts vs. state"), lab_margin(v[k], ind))
     addLabelOnlyMarkers(p, lng = county_pts$lng[i], lat = county_pts$lat[i], group = "annot",
-                        label = paste0("Biggest move: ", d$county[k], ", ", d$state[k], " ", val),
+                        label = paste0(what, ": ", d$county[k], ", ", d$state[k], " ", val),
                         labelOptions = labelOptions(noHide = TRUE, direction = "right", className = "rwb-annot",
                                                     offset = c(6, 0)))
   })
@@ -332,7 +336,7 @@ server <- function(input, output, session) {
     plot_head(measure_title(measure(), input$state),
               measure_subtitle(measure(), input$baseline, filtered()),
               legend_strip(scale(), legend_title(measure()),
-                           ind = ind_view() && measure() != "turnout",
+                           ind = ind_view() && measure() %in% c("shift"),
                            pending = pending_any(),
                            has_data = any(is.finite(measure_values()))))
   })
