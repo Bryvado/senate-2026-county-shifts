@@ -95,11 +95,11 @@ make_scale <- function(x, kind = c("shift", "margin", "metric", "change", "rshar
 # The legend strip: one thin line under the subtitle, left aligned.
 # ind = TRUE labels the challenger end I+ (independent races); pending = TRUE adds
 # the hatched "results not in" key; has_data = FALSE draws no ramp at all.
-legend_strip <- function(sc, title = NULL, width = 160, ind = FALSE, pending = FALSE, has_data = TRUE) {
+legend_strip <- function(sc, title = NULL, width = 160, ind = FALSE, pending = FALSE, has_data = TRUE, chal = "D") {
   grad <- paste0("linear-gradient(90deg,", paste(sc$cols, collapse = ","), ")")
   ends <- sc$lab(sc$lim)
   if (ind) ends[2] <- sub("^D\\+", "I+", ends[2])
-  if (sc$kind == "relative") ends <- c(sprintf("%s pts less", sub("^-", "", ends[1])), sprintf("%s pts more", sub("^\\+", "", ends[2])))
+  if (sc$kind == "relative") ends <- c(sprintf("%s more R", sub("^-", "", ends[1])), sprintf("%s more %s", sub("^\\+", "", ends[2]), chal))
   if (sc$kind == "change") ends <- c(sprintf("%s fewer votes", sub("^-", "", ends[1])), paste(ends[2], "more"))
   htmltools::div(
     class = "rwb-legend",

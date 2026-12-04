@@ -82,6 +82,23 @@ lab_shift <- function(x, digits = 1, ind = FALSE) lab_margin(x, ind, digits)
 
 # The challenger's letter for a state: I for the independent races
 is_ind <- function(state) state %in% IND_STATES
+# Shift vs. state in words, naming the right challenger: "4.2 pts more I"
+rel_dir <- function(b, ind = FALSE, digits = 1) {
+  ifelse(is.na(b), "n/a", ifelse(round(b, digits) == 0, "even",
+    paste(formatC(abs(b), format = "f", digits = digits), "pts more",
+          ifelse(b < 0, "R", ifelse(ind, "I", "D")))))
+}
+# Which challenger letter a view's counties share: "D", "I" or "D or I"
+chal_letter <- function(d) {
+  t <- unique(d$challenger_type[is.finite(d$shift)])
+  if (!length(t) || all(t != "IND")) "D" else if (all(t == "IND")) "I" else "D or I"
+}
+# A swing that pools independents with Democrats can't take a party letter
+swing_text <- function(swing, h, state) {
+  if (state == "ALL" && any(h$challenger_type == "IND"))
+    sprintf("%.1f pts toward %s", abs(swing), if (swing >= 0) "the challengers" else "Republicans")
+  else lab_shift(swing, ind = is_ind(state))
+}
 to_ind <- function(lab, ind = TRUE) if (isTRUE(ind)) sub("^D\\+", "I+", lab) else lab
 
 # --- Text -------------------------------------------------------------------------
@@ -170,7 +187,7 @@ headline_card <- function(d, state, b, min_votes, firm_only, include_ind = FALSE
   unit <- if (state == "AK") "Districts" else "Counties"
   who <- if (ind) "the independent" else if (state == "ALL" && include_ind) "the challenger" else "Democrats"
   title <- paste(if (state == "ALL") "Combined vote swung" else paste(STATE_NAMES[[state]], "swung"),
-                 lab_shift(s$swing, ind = ind))
+                 swing_text(s$swing, h, state))
   if (!is.null(partial)) title <- paste(title, partial)
   card(class = "headline", card_body(
     div(class = "headline-row",
@@ -198,9 +215,18 @@ headline_strip <- function(d, state, include_ind = FALSE) {
   s <- headline_numbers(h); ind <- is_ind(state)
   span(class = "strip-text",
        tags$b(paste(if (state == "ALL") "Combined vote swung" else paste(STATE_NAMES[[state]], "swung"),
-                    lab_shift(s$swing, ind = ind))),
-       HTML(" &middot; "), sprintf("%s of %s %s toward the challenger", format(s$n_d, big.mark = ","),
-               format(s$n, big.mark = ","), if (state == "AK") "districts" else "counties"))
+                    swing_text(s$swing, h, state))),
+       HTML(" &middot; "), sprintf("%s of %s %s toward the %s", format(s$n_d, big.mark = ","),
+               format(s$n, big.mark = ","), if (state == "AK") "districts" else "counties",
+               if (ind) "independent" else if (state == "ALL") "challenger" else "Democrat"))
+}
+
+# Top-bar line for Shift vs. state across states, where each county has its own reference
+rel_strip <- function(d) {
+  h <- d[is.finite(d$relshift), ]
+  if (!nrow(h)) return(span(class = "strip-text", "No counties match"))
+  span(class = "strip-text", tags$b(sprintf("%s of %s counties moved more toward the challenger than their state",
+                                            format(sum(h$relshift > 0), big.mark = ","), format(nrow(h), big.mark = ","))))
 }
 
 # Top-bar line for the Republican share measure, which covers every race
@@ -252,7 +278,7 @@ map_style <- function(counties, panel, d, v, sc, state, b, measure, arrows = NUL
       "2026 <b>", lab_margin(r$m26, ind), "</b> &middot; ", r$base_label, " <b>", base_txt, "</b><br>",
       "Shift <b>", lab_margin(r$shift, ind), "</b> &middot; Votes <b>", pct_lab(r$turnout), "</b><br>",
       "R share <b>", sprintf("%.0f%%", r$rs26), "</b> (", ifelse(is.finite(r$rs_base), sprintf("%.0f%%", r$rs_base), "n/a"), " before)",
-      ifelse(is.finite(r$relshift), paste0(" &middot; vs. state <b>", rel_lab(r$relshift, 1), "</b>"), ""), "<br>",
+      ifelse(is.finite(r$relshift), paste0(" &middot; vs. state <b>", rel_dir(r$relshift, ind), "</b>"), ""), "<br>",
       "<span class='tt-soft'>", TIER_LABEL[r$tier], ifelse(ind, " &middot; independent challenger", ""), "</span>")
   }
   out <- list(id = ids, fill = fill, op = op, label = lab, pending = any(pending & in_scope), arrows = NULL)

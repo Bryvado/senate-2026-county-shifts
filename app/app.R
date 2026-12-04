@@ -196,9 +196,10 @@ server <- function(input, output, session) {
   firm_only <- reactive(isTRUE(input$firm_only))
   seats <- reactive(opt(input$seats, "all"))
   include_ind <- reactive(isTRUE(input$include_ind))
-  # The R share measure works for any challenger, so it brings the independent races in
+  # R share and Shift vs. state work for any challenger (vs. state compares each county
+  # with its own state's race), so they bring the independent races in
   rshare_on <- reactive(identical(input$tabs, "map") && identical(input$map_style, "fill") &&
-                          identical(input$measure, "rshare"))
+                          isTRUE(input$measure %in% c("rshare", "relshift")))
 
   apply_filters <- function(d, state) {
     if (state != "ALL") d <- d[d$state == state, ]
@@ -245,6 +246,8 @@ server <- function(input, output, session) {
   })
   output$strip <- renderUI({
     if (identical(input$tabs, "swing")) return(NULL)
+    if (rshare_on() && identical(input$measure, "relshift"))
+      return(if (input$state == "ALL") rel_strip(filtered()) else headline_strip(filtered(), input$state))
     if (rshare_on()) return(rshare_strip(filtered(), input$state))
     headline_strip(filtered(), input$state, include_ind())
   })
@@ -291,7 +294,7 @@ server <- function(input, output, session) {
     what <- switch(m, shift = "Biggest move", relshift = "Furthest from its state",
                    rshare = "Biggest R share change", turnout = "Biggest turnout change")
     val <- switch(m, turnout = pct_lab(v[k]), rshare = sprintf("%+.1f pts", v[k]),
-                  relshift = paste(rel_lab(v[k], 1), "pts vs. state"), lab_margin(v[k], ind))
+                  relshift = paste(rel_dir(v[k], ind), "than its state"), lab_margin(v[k], ind))
     addLabelOnlyMarkers(p, lng = county_pts$lng[i], lat = county_pts$lat[i], group = "annot",
                         label = paste0(what, ": ", d$county[k], ", ", d$state[k], " ", val),
                         labelOptions = labelOptions(noHide = TRUE, direction = "right", className = "rwb-annot",
@@ -337,6 +340,7 @@ server <- function(input, output, session) {
               measure_subtitle(measure(), input$baseline, filtered()),
               legend_strip(scale(), legend_title(measure()),
                            ind = ind_view() && measure() %in% c("shift"),
+                           chal = chal_letter(filtered()),
                            pending = pending_any(),
                            has_data = any(is.finite(measure_values()))))
   })
