@@ -41,14 +41,24 @@ rwb_lab <- function(b, digits = 0) {
   ifelse(is.na(b), "n/a",
          ifelse(r == 0, "0", paste0(ifelse(b > 0, "D+", "R+"), formatC(abs(r), format = "f", digits = digits))))
 }
+# Points more (+) or less (-) toward the challenger than the state as a whole
+rel_lab <- function(b, digits = 0)
+  ifelse(is.na(b), "n/a", ifelse(round(b, digits) == 0, "0",
+         paste0(ifelse(b > 0, "+", "-"), formatC(abs(b), format = "f", digits = digits))))
 pct_lab <- function(b, digits = 0)
   ifelse(is.na(b), "n/a", paste0(ifelse(b > 0, "+", ""), formatC(b, format = "f", digits = digits), "%"))
 
 # A scale object: colour function, limits, ticks and labels in one place so the
 # map, legend strip, scatter and table all agree.
-make_scale <- function(x, kind = c("shift", "margin", "metric", "change", "rshare")) {
+make_scale <- function(x, kind = c("shift", "margin", "metric", "change", "rshare", "relative")) {
   kind <- match.arg(kind)
-  if (kind == "rshare") {
+  if (kind == "relative") {
+    # Shift against the state: not a party colour, because a county can trail its
+    # state's swing while still moving toward the challenger. Gold trails, teal beats.
+    lim <- rwb_lim(x); cols <- RWB$change
+    ticks <- c(-lim[2], 0, lim[2])
+    lab <- function(b) rel_lab(b)
+  } else if (kind == "rshare") {
     # Republican share change: red when the R share rose, blue when it fell
     lim <- rwb_lim(x); cols <- rev(RWB$shift)
     ticks <- c(-lim[2], 0, lim[2])
@@ -85,10 +95,11 @@ make_scale <- function(x, kind = c("shift", "margin", "metric", "change", "rshar
 # The legend strip: one thin line under the subtitle, left aligned.
 # ind = TRUE labels the challenger end I+ (independent races); pending = TRUE adds
 # the hatched "results not in" key; has_data = FALSE draws no ramp at all.
-legend_strip <- function(sc, title = NULL, width = 160, ind = FALSE, pending = FALSE, has_data = TRUE) {
+legend_strip <- function(sc, title = NULL, width = 160, ind = FALSE, pending = FALSE, has_data = TRUE, chal = "D") {
   grad <- paste0("linear-gradient(90deg,", paste(sc$cols, collapse = ","), ")")
   ends <- sc$lab(sc$lim)
   if (ind) ends[2] <- sub("^D\\+", "I+", ends[2])
+  if (sc$kind == "relative") ends <- c(sprintf("%s more R", sub("^-", "", ends[1])), sprintf("%s more %s", sub("^\\+", "", ends[2]), chal))
   if (sc$kind == "change") ends <- c(sprintf("%s fewer votes", sub("^-", "", ends[1])), paste(ends[2], "more"))
   htmltools::div(
     class = "rwb-legend",
