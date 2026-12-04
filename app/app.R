@@ -17,12 +17,14 @@ suppressPackageStartupMessages({
 source("R/theme_rwb.R", local = TRUE)
 source("R/helpers.R", local = TRUE)
 source("R/alaska.R", local = TRUE)
+source("R/datacenters.R", local = TRUE)
 
 # --- Data: read once per process, shared by every viewer ---------------------
 panel <- readRDS("data/panel.rds")
 counties <- readRDS("data/counties.rds")
 states_outline <- readRDS("data/states.rds")
 build_info <- read.csv("data/build_info.csv", stringsAsFactors = FALSE)
+panel <- load_dc(panel, "data")   # power bills and data center fights, when built
 ak_cvr <- load_ak_cvr("data")   # Alaska cast vote record tables (NULL if not built)
 
 race_states <- sort(unique(panel$state))
@@ -52,7 +54,11 @@ DEMO_AXIS <- c(m_base = "baseline margin", turnout = "change in votes cast", ruc
                black_cvap = "Black share of eligible voters", white_cvap = "White share of eligible voters",
                college = "college degree share", income = "median household income")
 demo_choices <- demo_choices[vapply(demo_choices, function(v) any(!is.na(panel[[v]])), logical(1)) | !has_demo]
-ACROSS_CHOICES <- c("Last result (baseline margin)" = "m_base", "Turnout change" = "turnout", demo_choices)
+dc_choices <- c("Power bill change, 2024-25" = "bills", "Local data center fight" = "fight")
+dc_choices <- dc_choices[c(!is.null(panel$rate_change), !is.null(panel$fight))]
+ACROSS_CHOICES <- c("Last result (baseline margin)" = "m_base", "Turnout change" = "turnout", demo_choices,
+                    if (length(dc_choices)) list("Data centers (vs. state)" = as.list(dc_choices)))
+has_fights <- !is.null(panel$fight)
 
 MEASURES <- c("Shift" = "shift", "Shift vs. state" = "relshift",
               "R share change" = "rshare", "Turnout change" = "turnout")
@@ -146,7 +152,8 @@ ui <- function(request) page_navbar(
       controls = tagList(
         radioButtons("map_style", NULL, c("Arrows" = "arrows", "Shaded" = "fill"), inline = TRUE),
         conditionalPanel("input.map_style === 'fill'", class = "inline-panel",
-                         radioButtons("measure", NULL, MEASURES, inline = TRUE))),
+                         radioButtons("measure", NULL, MEASURES, inline = TRUE)),
+        if (has_fights) checkboxInput("dc_layer", "Data center fights", FALSE)),
       footer = SOURCE_LINE,
       uiOutput("map_head"),
       leafletOutput("map", height = "100%"))
@@ -160,7 +167,7 @@ ui <- function(request) page_navbar(
         conditionalPanel("input.who_view === 'chart'", class = "inline-panel",
           div(class = "seg-input", span(class = "seg-label", "Across"),
               selectInput("across", NULL, ACROSS_CHOICES, width = "270px"))),
-        conditionalPanel("input.who_view === 'chart' && !['m_base', 'turnout', 'rucc'].includes(input.across)",
+        conditionalPanel("input.who_view === 'chart' && !['m_base', 'turnout', 'rucc', 'bills', 'fight'].includes(input.across)",
                          class = "inline-panel",
                          checkboxInput("homog", "Highlight counties where one group is 85% or more", FALSE)),
         conditionalPanel("input.who_view === 'table'", class = "inline-panel",
@@ -194,8 +201,9 @@ server <- function(input, output, session) {
   include_ind <- reactive(isTRUE(input$include_ind))
   # R share and Shift vs. state work for any challenger (vs. state compares each county
   # with its own state's race), so they bring the independent races in
-  rshare_on <- reactive(identical(input$tabs, "map") && identical(input$map_style, "fill") &&
-                          isTRUE(input$measure %in% c("rshare", "relshift")))
+  rshare_on <- reactive((identical(input$tabs, "map") && identical(input$map_style, "fill") &&
+                           isTRUE(input$measure %in% c("rshare", "relshift"))) ||
+                          (identical(input$tabs, "who") && isTRUE(input$across %in% c("bills", "fight"))))
 
   apply_filters <- function(d, state) {
     if (state != "ALL") d <- d[d$state == state, ]
@@ -242,6 +250,8 @@ server <- function(input, output, session) {
   })
   output$strip <- renderUI({
     if (identical(input$tabs, "swing")) return(NULL)
+    if (identical(input$tabs, "who") && isTRUE(input$across %in% c("bills", "fight")))
+      return(if (input$state == "ALL") rel_strip(filtered()) else headline_strip(filtered(), input$state))
     if (rshare_on() && identical(input$measure, "relshift"))
       return(if (input$state == "ALL") rel_strip(filtered()) else headline_strip(filtered(), input$state))
     if (rshare_on()) return(rshare_strip(filtered(), input$state))
@@ -274,6 +284,19 @@ server <- function(input, output, session) {
     msg <- map_style(counties, panel, d, v, sc, input$state, input$baseline, measure(),
                      arrows = if (identical(input$map_style, "arrows")) county_pts)
     session$sendCustomMessage("rwb-restyle", msg)
+  })
+
+  # Data center fights: one dot per county with a fight, on either map style
+  observe({
+    req(identical(input$tabs, "map"), has_fights)
+    p <- leafletProxy("map") |> clearGroup("dc")
+    if (!isTRUE(input$dc_layer)) return()
+    f <- panel[panel$fight == 1, ]; i <- match(f$fips, counties$fips); ok <- !is.na(i)
+    addCircleMarkers(p, lng = county_pts$lng[i[ok]], lat = county_pts$lat[i[ok]], group = "dc",
+                     radius = 5, stroke = TRUE, color = RWB$paper, weight = 1.5, fillColor = RWB$ink, fillOpacity = 1,
+                     label = lapply(paste0("<b>", htmltools::htmlEscape(f$county[ok]), ", ", f$state[ok], "</b><br>",
+                                           f$fight_text[ok]), HTML),
+                     labelOptions = labelOptions(className = "rwb-tip"))
   })
 
   # Name the biggest mover in view, so the map has one thing to point at
@@ -362,10 +385,16 @@ server <- function(input, output, session) {
   # --- Who moved: one scatter, the shift always up, the x variable picked ----
   who_data <- reactive({
     d <- filtered(); v <- input$across
+    if (v %in% c("bills", "fight")) return(d[is.finite(d$relshift) & is.finite(d[[if (v == "bills") "rate_change" else "fight"]]), ])
     d[is.finite(d$shift) & is.finite(d[[v]]), ]
   })
   output$who_head <- renderUI({
     d <- who_data(); v <- input$across
+    if (v %in% c("bills", "fight"))
+      return(plot_head(dc_title(d, v),
+                       tagList(paste0("Shift vs. state (up) by ", if (v == "bills") "residential power price change, 2024 to 2025" else "whether the county had a local fight over a data center", " (across)."),
+                               tags$br(), dc_fit_text(d, v)),
+                       legend_strip(make_scale(d$relshift, "relative"), "Vs. state", chal = chal_letter(d))))
     homog <- isTRUE(input$homog) && !v %in% c("m_base", "turnout", "rucc")
     plot_head(demo_title(d, v),
               tagList(paste0("Margin shift (up) by ", if (v == "m_base") baseline_label(input$baseline, d) else DEMO_AXIS[[v]],
@@ -376,10 +405,14 @@ server <- function(input, output, session) {
   })
   output$who_plot <- renderPlotly({
     v <- input$across
-    validate(need(has_demo || v %in% c("m_base", "turnout"), paste(
+    validate(need(has_demo || v %in% c("m_base", "turnout", "bills", "fight"), paste(
       "Demographics are not built yet. Run data-raw/04_demographics.R on a computer that can reach census.gov,",
       "then data-raw/02_build_panel.R.")))
     d <- who_data()
+    if (v %in% c("bills", "fight")) {
+      validate(need(nrow(d) > 9, "Too few counties match. Loosen the filters."))
+      return(dc_plot(d, v))
+    }
     validate(need(nrow(d) > 2, "Too few counties match. Loosen the filters or pick the 2024 baseline."))
     demo_plot(d, v, names(ACROSS_CHOICES)[ACROSS_CHOICES == v],
               isTRUE(input$homog) && !v %in% c("m_base", "turnout", "rucc"), ind = ind_view())
@@ -447,7 +480,7 @@ server <- function(input, output, session) {
 
   # Every view has its own link: the address bar keeps the current settings
   BOOKMARKED <- c("tabs", "state", "baseline", "map_style", "measure", "across", "who_view",
-                  "movers_dir", "homog", "ak_view", "min_votes", "firm_only", "seats", "include_ind")
+                  "movers_dir", "homog", "ak_view", "min_votes", "firm_only", "seats", "include_ind", "dc_layer")
   observe({
     for (k in BOOKMARKED) input[[k]]
     setBookmarkExclude(setdiff(names(input), BOOKMARKED))

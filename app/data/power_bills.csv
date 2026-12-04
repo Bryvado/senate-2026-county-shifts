@@ -1,0 +1,3134 @@
+fips,state,pjm_share,rate24,rate25,main_utility,n_utilities,rate_change
+01001,AL,0.0,16.77,17.88,Alabama Power Co,3,6.7
+01003,AL,0.0,16.45,17.51,Alabama Power Co,6,6.4
+01005,AL,0.0,16.69,17.8,Alabama Power Co,4,6.6
+01007,AL,0.0,16.77,17.88,Alabama Power Co,2,6.7
+01009,AL,0.0,16.77,17.91,Alabama Power Co,1,6.8
+01011,AL,0.0,16.73,17.84,Alabama Power Co,3,6.7
+01013,AL,0.0,16.76,17.88,Alabama Power Co,3,6.7
+01015,AL,0.0,16.74,17.87,Alabama Power Co,4,6.8
+01017,AL,0.0,16.72,17.84,Alabama Power Co,5,6.7
+01019,AL,0.0,16.75,17.88,Alabama Power Co,2,6.8
+01021,AL,0.0,16.77,17.88,Alabama Power Co,2,6.7
+01023,AL,0.0,16.72,17.86,Alabama Power Co,2,6.8
+01025,AL,0.0,16.71,17.84,Alabama Power Co,3,6.8
+01027,AL,0.0,16.71,17.83,Alabama Power Co,3,6.7
+01029,AL,0.0,16.72,17.84,Alabama Power Co,2,6.7
+01031,AL,0.0,16.73,17.84,Alabama Power Co,6,6.6
+01033,AL,0.0,12.51,13.22,Sheffield Utilities,4,5.7
+01035,AL,0.0,16.73,17.85,Alabama Power Co,4,6.7
+01037,AL,0.0,16.77,17.88,Alabama Power Co,2,6.7
+01039,AL,0.0,16.7,17.82,Alabama Power Co,7,6.7
+01041,AL,0.0,16.75,17.88,Alabama Power Co,5,6.7
+01043,AL,0.0,16.6,17.74,Alabama Power Co,4,6.8
+01045,AL,0.0,16.62,17.71,Alabama Power Co,6,6.5
+01047,AL,0.0,16.72,17.84,Alabama Power Co,4,6.7
+01049,AL,0.0,13.17,14.05,Sand Mountain Electric Coop,4,6.7
+01051,AL,0.0,16.77,17.88,Alabama Power Co,2,6.7
+01053,AL,0.0,16.73,17.85,Alabama Power Co,3,6.7
+01055,AL,0.0,16.68,17.81,Alabama Power Co,4,6.7
+01057,AL,0.0,16.77,17.91,Alabama Power Co,2,6.8
+01059,AL,0.0,16.75,17.88,Alabama Power Co,3,6.7
+01061,AL,0.0,16.75,17.87,Alabama Power Co,4,6.7
+01063,AL,0.0,16.72,17.86,Alabama Power Co,2,6.8
+01065,AL,0.0,16.72,17.86,Alabama Power Co,2,6.8
+01067,AL,0.0,16.75,17.87,Alabama Power Co,3,6.7
+01069,AL,0.0,16.63,17.73,Alabama Power Co,3,6.6
+01071,AL,0.0,12.68,13.66,Sand Mountain Electric Coop,3,7.7
+01073,AL,0.0,16.74,17.87,Alabama Power Co,3,6.8
+01075,AL,0.0,16.77,17.91,Alabama Power Co,2,6.8
+01077,AL,0.0,11.61,12.39,City of Florence - (AL),1,6.7
+01079,AL,0.0,16.61,17.75,Alabama Power Co,4,6.8
+01081,AL,0.0,16.65,17.75,Alabama Power Co,4,6.6
+01083,AL,0.0,12.24,11.58,City of Athens - (AL),1,-5.3
+01085,AL,0.0,16.73,17.82,Alabama Power Co,5,6.5
+01087,AL,0.0,16.74,17.87,Alabama Power Co,3,6.7
+01089,AL,0.0,11.45,12.51,City of Huntsville - (AL),1,9.3
+01091,AL,0.0,16.72,17.86,Alabama Power Co,2,6.8
+01093,AL,0.0,16.77,17.91,Alabama Power Co,2,6.8
+01095,AL,0.0,16.49,17.6,Alabama Power Co,8,6.8
+01097,AL,0.0,16.77,17.9,Alabama Power Co,2,6.8
+01099,AL,0.0,16.55,17.62,Alabama Power Co,5,6.4
+01101,AL,0.0,16.73,17.84,Alabama Power Co,3,6.7
+01103,AL,0.0,13.18,14.29,"Cullman Electric Coop, Inc",4,8.4
+01105,AL,0.0,16.72,17.84,Alabama Power Co,3,6.7
+01107,AL,0.0,16.72,17.86,Alabama Power Co,2,6.8
+01109,AL,0.0,14.29,14.59,Dixie Electric Coop - (AL),4,2.1
+01111,AL,0.0,16.72,17.84,Alabama Power Co,2,6.7
+01113,AL,0.0,16.72,17.84,Alabama Power Co,2,6.7
+01115,AL,0.0,16.76,17.89,Alabama Power Co,2,6.8
+01117,AL,0.0,16.76,17.89,Alabama Power Co,2,6.8
+01119,AL,0.0,16.72,17.86,Alabama Power Co,2,6.8
+01121,AL,0.0,16.76,17.87,Alabama Power Co,4,6.7
+01123,AL,0.0,16.69,17.78,Alabama Power Co,5,6.5
+01125,AL,0.0,16.72,17.86,Alabama Power Co,2,6.8
+01127,AL,0.0,16.77,17.91,Alabama Power Co,1,6.8
+01129,AL,0.0,16.71,17.84,Alabama Power Co,4,6.8
+01131,AL,0.0,16.71,17.84,Alabama Power Co,4,6.8
+01133,AL,0.0,16.67,17.81,Alabama Power Co,2,6.8
+02013,AK,,,,,4,
+02016,AK,,,,,2,
+02020,AK,0.0,22.09,23.6,Chugach Electric Assn Inc,2,6.8
+02050,AK,0.0,69.95,65.93,"Alaska Village Elec Coop, Inc",10,-5.7
+02060,AK,,,,,1,
+02068,AK,0.0,30.32,31.47,Golden Valley Elec Assn Inc,1,3.8
+02070,AK,0.0,69.95,65.93,"Alaska Village Elec Coop, Inc",3,-5.7
+02090,AK,0.0,30.32,31.47,Golden Valley Elec Assn Inc,2,3.8
+02100,AK,0.0,37.18,41.78,Alaska Power and Telephone Co,2,12.4
+02105,AK,0.0,37.18,41.78,Alaska Power and Telephone Co,5,12.4
+02110,AK,0.0,12.93,13.73,Alaska Electric Light & Power Co.,1,6.2
+02122,AK,0.0,23.25,24.99,Chugach Electric Assn Inc,3,7.5
+02130,AK,0.0,12.48,13.88,Ketchikan Public Utilities,1,11.2
+02150,AK,0.0,50.87,48.59,"Alaska Village Elec Coop, Inc",4,-4.5
+02158,AK,0.0,69.95,65.93,"Alaska Village Elec Coop, Inc",1,-5.7
+02164,AK,,,,,6,
+02170,AK,0.0,23.37,24.54,Matanuska Electric Assn Inc,1,5.0
+02180,AK,0.0,69.95,65.93,"Alaska Village Elec Coop, Inc",4,-5.7
+02185,AK,,,,TDX North Slope Generating Co,3,
+02188,AK,0.0,66.99,64.09,"Alaska Village Elec Coop, Inc",3,-4.3
+02198,AK,0.0,37.18,41.78,Alaska Power and Telephone Co,2,12.4
+02220,AK,,,,,1,
+02240,AK,0.0,30.32,31.47,Golden Valley Elec Assn Inc,1,3.8
+02261,AK,,,,,5,
+02275,AK,,,,,4,
+02282,AK,0.0,69.95,65.93,"Alaska Village Elec Coop, Inc",1,-5.7
+02290,AK,0.0,36.75,37.52,Golden Valley Elec Assn Inc,10,2.1
+04001,AZ,0.0,,,Arizona Public Service Co,4,
+04003,AZ,0.0,,,Arizona Public Service Co,5,
+04005,AZ,0.0,,,Arizona Public Service Co,8,
+04007,AZ,0.0,,,Arizona Public Service Co,5,
+04009,AZ,0.0,16.38,16.94,Arizona Public Service Co,7,3.5
+04011,AZ,0.0,16.35,16.9,Arizona Public Service Co,4,3.4
+04012,AZ,,,,WAPA-- Western Area Power Administration,3,
+04013,AZ,0.0,,,Arizona Public Service Co,13,
+04015,AZ,0.0,,,Arizona Public Service Co,7,
+04017,AZ,0.0,,,Arizona Public Service Co,4,
+04019,AZ,0.0,,,Arizona Public Service Co,8,
+04021,AZ,0.0,,,Arizona Public Service Co,12,
+04023,AZ,0.0,16.25,16.85,Arizona Public Service Co,4,3.7
+04025,AZ,0.0,,,Arizona Public Service Co,3,
+04027,AZ,0.0,,,Arizona Public Service Co,3,
+05001,AR,0.0,12.88,13.31,Entergy Arkansas LLC,3,3.3
+05003,AR,0.0,12.97,13.36,Entergy Arkansas LLC,2,3.0
+05005,AR,0.0,12.96,13.4,Entergy Arkansas LLC,2,3.4
+05007,AR,0.0,12.15,12.89,Southwestern Electric Power Co,6,6.1
+05009,AR,0.0,12.86,13.36,Entergy Arkansas LLC,2,3.9
+05011,AR,0.0,12.98,13.38,Entergy Arkansas LLC,3,3.0
+05013,AR,0.0,12.97,13.36,Entergy Arkansas LLC,2,3.0
+05015,AR,0.0,12.69,13.2,Entergy Arkansas LLC,3,4.1
+05017,AR,0.0,12.97,13.36,Entergy Arkansas LLC,2,3.0
+05019,AR,0.0,13.0,13.4,Entergy Arkansas LLC,3,3.1
+05021,AR,0.0,12.99,13.38,Entergy Arkansas LLC,3,3.0
+05023,AR,0.0,12.94,13.39,Entergy Arkansas LLC,3,3.4
+05025,AR,0.0,12.98,13.37,Entergy Arkansas LLC,2,3.1
+05027,AR,0.0,12.97,13.38,Entergy Arkansas LLC,2,3.2
+05029,AR,0.0,12.94,13.39,Entergy Arkansas LLC,3,3.4
+05031,AR,0.0,12.6,13.0,Entergy Arkansas LLC,3,3.2
+05033,AR,0.0,12.64,13.19,Ozarks Electric Coop Corp - (AR),3,4.4
+05035,AR,0.0,12.85,13.25,Entergy Arkansas LLC,3,3.1
+05037,AR,0.0,12.94,13.34,Entergy Arkansas LLC,2,3.1
+05039,AR,0.0,13.0,13.41,Entergy Arkansas LLC,4,3.1
+05041,AR,0.0,12.98,13.37,Entergy Arkansas LLC,2,3.1
+05043,AR,0.0,12.98,13.37,Entergy Arkansas LLC,3,3.1
+05045,AR,0.0,12.75,13.23,Entergy Arkansas LLC,4,3.7
+05047,AR,0.0,12.64,13.19,Ozarks Electric Coop Corp - (AR),3,4.4
+05049,AR,0.0,12.96,13.4,Entergy Arkansas LLC,2,3.4
+05051,AR,0.0,12.87,13.3,Entergy Arkansas LLC,2,3.3
+05053,AR,0.0,12.88,13.31,Entergy Arkansas LLC,3,3.3
+05055,AR,0.0,12.88,13.26,Entergy Arkansas LLC,4,2.9
+05057,AR,0.0,12.77,13.23,Entergy Arkansas LLC,5,3.6
+05059,AR,0.0,12.99,13.4,Entergy Arkansas LLC,2,3.1
+05061,AR,0.0,11.99,12.71,Southwestern Electric Power Co,4,6.0
+05063,AR,0.0,12.84,13.27,Entergy Arkansas LLC,4,3.3
+05065,AR,0.0,12.96,13.4,Entergy Arkansas LLC,2,3.4
+05067,AR,0.0,12.97,13.36,Entergy Arkansas LLC,2,3.0
+05069,AR,0.0,12.88,13.31,Entergy Arkansas LLC,3,3.3
+05071,AR,0.0,12.85,13.26,Entergy Arkansas LLC,4,3.2
+05073,AR,0.0,12.76,13.2,Entergy Arkansas LLC,3,3.5
+05075,AR,0.0,12.93,13.37,Entergy Arkansas LLC,3,3.4
+05077,AR,0.0,12.94,13.34,Entergy Arkansas LLC,2,3.1
+05079,AR,0.0,12.98,13.37,Entergy Arkansas LLC,2,3.1
+05081,AR,0.0,11.8,12.47,Southwestern Electric Power Co,2,5.7
+05083,AR,0.0,12.7,13.13,Entergy Arkansas LLC,5,3.4
+05085,AR,0.0,12.87,13.3,Entergy Arkansas LLC,2,3.3
+05087,AR,0.0,12.75,13.67,Carroll Electric Coop Corp - (AR),3,7.2
+05089,AR,0.0,13.04,13.5,Entergy Arkansas LLC,3,3.5
+05091,AR,0.0,12.76,13.2,Entergy Arkansas LLC,3,3.5
+05093,AR,0.0,12.94,13.34,Entergy Arkansas LLC,3,3.0
+05095,AR,0.0,12.85,13.29,Entergy Arkansas LLC,3,3.4
+05097,AR,0.0,12.99,13.4,Entergy Arkansas LLC,3,3.1
+05099,AR,0.0,13.0,13.4,Entergy Arkansas LLC,4,3.1
+05101,AR,0.0,12.96,13.49,Entergy Arkansas LLC,4,4.1
+05103,AR,0.0,12.97,13.36,Entergy Arkansas LLC,2,3.0
+05105,AR,0.0,12.87,13.3,Entergy Arkansas LLC,2,3.3
+05107,AR,0.0,12.94,13.34,Entergy Arkansas LLC,2,3.1
+05109,AR,0.0,12.77,13.21,Entergy Arkansas LLC,3,3.4
+05111,AR,0.0,12.93,13.32,Entergy Arkansas LLC,3,3.0
+05113,AR,0.0,11.8,12.47,Southwestern Electric Power Co,3,5.7
+05115,AR,0.0,12.96,13.49,Entergy Arkansas LLC,4,4.1
+05117,AR,0.0,12.85,13.29,Entergy Arkansas LLC,3,3.4
+05119,AR,0.0,12.84,13.26,Entergy Arkansas LLC,3,3.3
+05121,AR,0.0,12.95,13.34,Entergy Arkansas LLC,3,3.0
+05123,AR,0.0,12.94,13.34,Entergy Arkansas LLC,2,3.1
+05125,AR,0.0,12.83,13.25,Entergy Arkansas LLC,3,3.3
+05127,AR,0.0,12.7,13.13,Entergy Arkansas LLC,4,3.4
+05129,AR,0.0,13.05,13.46,Entergy Arkansas LLC,2,3.1
+05131,AR,0.0,11.96,12.5,Southwestern Electric Power Co,3,4.5
+05133,AR,0.0,11.8,12.47,Southwestern Electric Power Co,3,5.7
+05135,AR,0.0,12.95,13.39,Entergy Arkansas LLC,4,3.4
+05137,AR,0.0,12.94,13.42,Entergy Arkansas LLC,4,3.7
+05139,AR,0.0,12.97,13.36,Entergy Arkansas LLC,1,3.0
+05141,AR,0.0,13.05,13.46,Entergy Arkansas LLC,2,3.1
+05143,AR,0.0,12.24,12.96,Southwestern Electric Power Co,5,5.9
+05145,AR,0.0,12.87,13.3,Entergy Arkansas LLC,3,3.3
+05147,AR,0.0,12.94,13.34,Entergy Arkansas LLC,4,3.1
+05149,AR,0.0,12.91,13.36,Entergy Arkansas LLC,3,3.5
+06001,CA,0.0,,,Pacific Gas & Electric Co.,4,
+06003,CA,0.0,39.5,37.43,Pacific Gas & Electric Co.,3,-5.2
+06005,CA,0.0,39.62,37.52,Pacific Gas & Electric Co.,2,-5.3
+06007,CA,0.0,,,Pacific Gas & Electric Co.,4,
+06009,CA,0.0,,,Pacific Gas & Electric Co.,2,
+06011,CA,0.0,,,Pacific Gas & Electric Co.,2,
+06013,CA,0.0,,,Pacific Gas & Electric Co.,2,
+06015,CA,0.0,20.64,24.18,PacifiCorp,1,17.2
+06017,CA,0.0,39.5,37.43,Pacific Gas & Electric Co.,2,-5.2
+06019,CA,0.0,,,Pacific Gas & Electric Co.,4,
+06021,CA,0.0,,,Pacific Gas & Electric Co.,2,
+06023,CA,0.0,39.62,37.52,Pacific Gas & Electric Co.,2,-5.3
+06025,CA,0.0,,,Southern California Edison Co,3,
+06027,CA,0.0,30.42,30.31,Southern California Edison Co,3,-0.4
+06029,CA,0.0,36.18,34.63,Pacific Gas & Electric Co.,2,-4.3
+06031,CA,0.0,36.18,34.63,Pacific Gas & Electric Co.,2,-4.3
+06033,CA,0.0,39.62,37.52,Pacific Gas & Electric Co.,1,-5.3
+06035,CA,0.0,,,Pacific Gas & Electric Co.,5,
+06037,CA,0.0,30.3,30.23,Southern California Edison Co,7,-0.2
+06039,CA,0.0,,,Pacific Gas & Electric Co.,3,
+06041,CA,0.0,39.62,37.52,Pacific Gas & Electric Co.,1,-5.3
+06043,CA,0.0,39.62,37.52,Pacific Gas & Electric Co.,1,-5.3
+06045,CA,0.0,39.62,37.52,Pacific Gas & Electric Co.,2,-5.3
+06047,CA,0.0,,,Pacific Gas & Electric Co.,4,
+06049,CA,0.0,,,Pacific Gas & Electric Co.,4,
+06051,CA,0.0,32.37,31.44,Southern California Edison Co,3,-2.9
+06053,CA,0.0,39.62,37.52,Pacific Gas & Electric Co.,2,-5.3
+06055,CA,0.0,39.62,37.52,Pacific Gas & Electric Co.,1,-5.3
+06057,CA,0.0,,,Pacific Gas & Electric Co.,4,
+06059,CA,0.0,34.68,34.49,Southern California Edison Co,3,-0.6
+06061,CA,0.0,,,Pacific Gas & Electric Co.,6,
+06063,CA,0.0,39.5,37.43,Pacific Gas & Electric Co.,3,-5.2
+06065,CA,0.0,,,Southern California Edison Co,8,
+06067,CA,0.0,,,Pacific Gas & Electric Co.,3,
+06069,CA,0.0,39.62,37.52,Pacific Gas & Electric Co.,2,-5.3
+06071,CA,0.0,,,Pacific Gas & Electric Co.,11,
+06073,CA,0.0,36.86,35.8,Pacific Gas & Electric Co.,5,-2.9
+06075,CA,0.0,39.61,37.51,Pacific Gas & Electric Co.,2,-5.3
+06077,CA,0.0,,,Pacific Gas & Electric Co.,6,
+06079,CA,0.0,39.62,37.52,Pacific Gas & Electric Co.,2,-5.3
+06081,CA,0.0,,,Pacific Gas & Electric Co.,3,
+06083,CA,0.0,36.18,34.63,Pacific Gas & Electric Co.,4,-4.3
+06085,CA,0.0,,,Pacific Gas & Electric Co.,4,
+06087,CA,0.0,39.62,37.52,Pacific Gas & Electric Co.,2,-5.3
+06089,CA,0.0,,,Pacific Gas & Electric Co.,5,
+06091,CA,0.0,39.5,37.43,Pacific Gas & Electric Co.,3,-5.2
+06093,CA,0.0,,,Pacific Gas & Electric Co.,3,
+06095,CA,0.0,,,Pacific Gas & Electric Co.,3,
+06097,CA,0.0,,,Pacific Gas & Electric Co.,3,
+06099,CA,0.0,,,Pacific Gas & Electric Co.,4,
+06101,CA,0.0,,,Pacific Gas & Electric Co.,2,
+06103,CA,0.0,,,Pacific Gas & Electric Co.,2,
+06105,CA,0.0,,,Pacific Gas & Electric Co.,3,
+06107,CA,0.0,36.18,34.63,Pacific Gas & Electric Co.,2,-4.3
+06109,CA,0.0,,,Pacific Gas & Electric Co.,5,
+06111,CA,0.0,32.43,31.48,Southern California Edison Co,1,-2.9
+06113,CA,0.0,,,Pacific Gas & Electric Co.,3,
+06115,CA,0.0,,,Pacific Gas & Electric Co.,2,
+08001,CO,0.0,,,Public Service Co of Colorado,5,
+08003,CO,0.0,15.07,15.93,Public Service Co of Colorado,2,5.7
+08005,CO,0.0,15.06,15.86,Public Service Co of Colorado,4,5.3
+08007,CO,0.0,15.09,15.97,Public Service Co of Colorado,2,5.8
+08009,CO,0.0,15.06,15.91,Public Service Co of Colorado,4,5.7
+08011,CO,0.0,15.06,15.91,Public Service Co of Colorado,4,5.7
+08013,CO,0.0,,,Public Service Co of Colorado,7,
+08014,CO,0.0,,,"United Power, Inc",2,
+08015,CO,0.0,,,Public Service Co of Colorado,4,
+08017,CO,0.0,16.01,16.48,Southeast Colorado Power Assn,3,3.0
+08019,CO,0.0,,,Public Service Co of Colorado,3,
+08021,CO,0.0,15.07,15.93,Public Service Co of Colorado,2,5.7
+08023,CO,0.0,15.11,15.97,Public Service Co of Colorado,3,5.7
+08025,CO,0.0,15.2,16.08,Public Service Co of Colorado,4,5.8
+08027,CO,0.0,,,Public Service Co of Colorado,5,
+08029,CO,0.0,,,Public Service Co of Colorado,5,
+08031,CO,0.0,15.05,15.9,Public Service Co of Colorado,1,5.7
+08033,CO,0.0,,,Public Service Co of Colorado,4,
+08035,CO,0.0,,,Public Service Co of Colorado,4,
+08037,CO,0.0,14.97,15.8,Public Service Co of Colorado,3,5.6
+08039,CO,0.0,15.06,15.86,Public Service Co of Colorado,3,5.3
+08041,CO,0.0,,,Public Service Co of Colorado,8,
+08043,CO,0.0,,,Public Service Co of Colorado,6,
+08045,CO,0.0,,,Public Service Co of Colorado,7,
+08047,CO,0.0,15.1,15.94,Public Service Co of Colorado,2,5.6
+08049,CO,0.0,,,Public Service Co of Colorado,4,
+08051,CO,0.0,,,Public Service Co of Colorado,6,
+08053,CO,0.0,15.11,15.99,Public Service Co of Colorado,4,5.8
+08055,CO,0.0,15.09,15.95,Public Service Co of Colorado,2,5.7
+08057,CO,0.0,,,"Mountain Parks Electric, Inc",2,
+08059,CO,0.0,,,Public Service Co of Colorado,4,
+08061,CO,0.0,15.05,15.91,Public Service Co of Colorado,4,5.7
+08063,CO,0.0,13.09,13.02,K C Electric Association,2,-0.6
+08065,CO,0.0,,,Public Service Co of Colorado,3,
+08067,CO,0.0,,,Public Service Co of Colorado,3,
+08069,CO,0.0,,,Public Service Co of Colorado,8,
+08071,CO,0.0,15.1,15.96,Public Service Co of Colorado,5,5.7
+08073,CO,0.0,,,"Mountain View Elec Assn, Inc",4,
+08075,CO,0.0,,,Public Service Co of Colorado,6,
+08077,CO,0.0,,,Public Service Co of Colorado,5,
+08079,CO,0.0,15.11,15.99,Public Service Co of Colorado,3,5.8
+08081,CO,0.0,,,Public Service Co of Colorado,5,
+08083,CO,0.0,,,Public Service Co of Colorado,3,
+08085,CO,0.0,,,Public Service Co of Colorado,4,
+08087,CO,0.0,,,Public Service Co of Colorado,5,
+08089,CO,0.0,15.23,16.14,Public Service Co of Colorado,5,6.0
+08091,CO,0.0,,,Public Service Co of Colorado,4,
+08093,CO,0.0,15.05,15.87,Public Service Co of Colorado,2,5.5
+08095,CO,0.0,,,Highline Electric Assn,4,
+08097,CO,0.0,14.94,15.78,Public Service Co of Colorado,3,5.6
+08099,CO,0.0,15.06,15.91,Public Service Co of Colorado,6,5.7
+08101,CO,0.0,,,Public Service Co of Colorado,6,
+08103,CO,0.0,,,Public Service Co of Colorado,6,
+08105,CO,0.0,15.07,15.93,Public Service Co of Colorado,3,5.7
+08107,CO,0.0,,,Public Service Co of Colorado,5,
+08109,CO,0.0,,,Public Service Co of Colorado,6,
+08111,CO,0.0,16.62,17.98,"La Plata Electric Assn, Inc",2,8.2
+08113,CO,0.0,,,Public Service Co of Colorado,4,
+08115,CO,0.0,,,Highline Electric Assn,3,
+08117,CO,0.0,,,Public Service Co of Colorado,3,
+08119,CO,0.0,15.08,15.97,Public Service Co of Colorado,4,5.9
+08121,CO,0.0,,,Public Service Co of Colorado,6,
+08123,CO,0.0,,,Public Service Co of Colorado,8,
+08125,CO,0.0,,,Public Service Co of Colorado,6,
+09001,CT,0.0,29.66,30.24,Connecticut Light & Power Co,4,1.9
+09003,CT,0.0,28.51,28.88,Connecticut Light & Power Co,2,1.3
+09005,CT,0.0,28.51,28.88,Connecticut Light & Power Co,1,1.3
+09007,CT,0.0,28.51,28.88,Connecticut Light & Power Co,1,1.3
+09009,CT,0.0,29.47,30.06,Connecticut Light & Power Co,3,2.0
+09011,CT,0.0,28.3,28.66,Connecticut Light & Power Co,6,1.3
+09013,CT,0.0,28.51,28.88,Connecticut Light & Power Co,1,1.3
+09015,CT,0.0,28.51,28.88,Connecticut Light & Power Co,1,1.3
+10001,DE,1.0,16.37,16.97,Delmarva Power,6,3.7
+10003,DE,1.0,17.29,18.18,Delmarva Power,5,5.1
+10005,DE,1.0,16.42,17.02,Delmarva Power,5,3.7
+11001,DC,1.0,16.58,20.77,Potomac Electric Power Co,1,25.3
+12001,FL,0.716,14.42,15.52,Florida Power & Light Co,7,7.6
+12003,FL,0.966,13.69,14.6,Florida Power & Light Co,3,6.6
+12005,FL,0.743,14.45,15.57,Florida Power & Light Co,3,7.7
+12007,FL,0.968,13.69,14.6,Florida Power & Light Co,3,6.7
+12009,FL,0.739,14.43,15.55,Florida Power & Light Co,3,7.7
+12011,FL,0.958,13.7,14.6,Florida Power & Light Co,2,6.6
+12013,FL,0.0,16.45,16.54,"West Florida El Coop Assn, Inc",4,0.6
+12015,FL,0.958,13.7,14.6,Florida Power & Light Co,2,6.6
+12017,FL,0.0,15.82,17.54,"Duke Energy Florida, LLC",3,10.8
+12019,FL,0.891,13.59,14.54,Florida Power & Light Co,4,7.0
+12021,FL,0.958,13.7,14.6,Florida Power & Light Co,2,6.6
+12023,FL,0.725,14.42,15.54,Florida Power & Light Co,4,7.8
+12027,FL,0.989,13.69,14.6,Florida Power & Light Co,2,6.6
+12029,FL,0.0,16.58,18.31,"Duke Energy Florida, LLC",3,10.4
+12031,FL,0.886,13.58,14.52,Florida Power & Light Co,4,7.0
+12033,FL,0.998,13.71,14.62,Florida Power & Light Co,2,6.6
+12035,FL,0.728,14.42,15.53,Florida Power & Light Co,3,7.7
+12037,FL,0.0,16.63,18.36,"Duke Energy Florida, LLC",1,10.4
+12039,FL,0.0,14.85,15.24,"Talquin Electric Coop, Inc",4,2.7
+12041,FL,0.0,16.28,17.94,"Duke Energy Florida, LLC",3,10.2
+12043,FL,0.997,13.71,14.63,Florida Power & Light Co,3,6.7
+12045,FL,0.0,16.6,18.32,"Duke Energy Florida, LLC",2,10.3
+12047,FL,0.0,16.6,18.35,"Duke Energy Florida, LLC",2,10.5
+12049,FL,0.989,13.69,14.6,Florida Power & Light Co,3,6.6
+12051,FL,0.955,13.71,14.61,Florida Power & Light Co,4,6.6
+12053,FL,0.0,15.82,17.54,"Duke Energy Florida, LLC",3,10.8
+12055,FL,0.738,14.43,15.55,Florida Power & Light Co,4,7.7
+12057,FL,0.0,15.96,17.93,"Duke Energy Florida, LLC",3,12.4
+12059,FL,0.984,13.71,14.62,Florida Power & Light Co,3,6.6
+12061,FL,0.989,13.69,14.6,Florida Power & Light Co,2,6.6
+12063,FL,0.986,13.74,14.64,Florida Power & Light Co,4,6.5
+12065,FL,0.0,16.64,18.36,"Duke Energy Florida, LLC",2,10.4
+12067,FL,0.0,16.55,18.3,"Duke Energy Florida, LLC",3,10.5
+12069,FL,0.0,15.94,17.62,"Duke Energy Florida, LLC",5,10.5
+12071,FL,0.0,13.54,14.2,"Lee County Electric Coop, Inc - (FL)",1,4.9
+12073,FL,0.0,16.42,18.04,"Duke Energy Florida, LLC",3,9.9
+12075,FL,0.0,15.94,17.63,"Duke Energy Florida, LLC",5,10.6
+12077,FL,0.0,15.87,16.07,"Talquin Electric Coop, Inc",2,1.3
+12079,FL,0.0,16.64,18.36,"Duke Energy Florida, LLC",2,10.4
+12081,FL,0.989,13.69,14.6,Florida Power & Light Co,2,6.6
+12083,FL,0.0,15.86,17.5,"Duke Energy Florida, LLC",5,10.4
+12085,FL,1.0,13.71,14.62,Florida Power & Light Co,1,6.6
+12086,FL,0.995,13.7,14.6,Florida Power & Light Co,2,6.6
+12087,FL,0.948,13.7,14.6,Florida Power & Light Co,4,6.6
+12089,FL,0.912,13.62,14.57,Florida Power & Light Co,4,6.9
+12091,FL,0.989,13.7,14.61,Florida Power & Light Co,2,6.6
+12093,FL,0.997,13.71,14.63,Florida Power & Light Co,2,6.7
+12095,FL,0.719,14.47,15.48,Florida Power & Light Co,5,7.0
+12097,FL,0.706,14.44,15.42,Florida Power & Light Co,6,6.8
+12099,FL,0.995,13.7,14.6,Florida Power & Light Co,2,6.6
+12101,FL,0.0,15.53,17.48,"Duke Energy Florida, LLC",4,12.5
+12103,FL,0.0,16.05,18.05,"Duke Energy Florida, LLC",2,12.5
+12105,FL,0.0,15.48,17.33,"Duke Energy Florida, LLC",7,12.0
+12107,FL,0.968,13.69,14.6,Florida Power & Light Co,2,6.7
+12109,FL,0.913,13.59,14.54,Florida Power & Light Co,3,7.0
+12111,FL,0.995,13.7,14.61,Florida Power & Light Co,2,6.6
+12113,FL,0.987,13.7,14.61,Florida Power & Light Co,3,6.6
+12115,FL,0.989,13.69,14.6,Florida Power & Light Co,2,6.6
+12117,FL,0.746,14.45,15.57,Florida Power & Light Co,2,7.8
+12119,FL,0.0,15.79,17.49,"Duke Energy Florida, LLC",5,10.8
+12121,FL,0.725,14.42,15.54,Florida Power & Light Co,4,7.8
+12123,FL,0.0,16.64,18.36,"Duke Energy Florida, LLC",2,10.4
+12125,FL,0.968,13.69,14.6,Florida Power & Light Co,2,6.7
+12127,FL,0.725,14.4,15.51,Florida Power & Light Co,4,7.7
+12129,FL,0.0,16.58,18.27,"Duke Energy Florida, LLC",2,10.2
+12131,FL,0.985,13.7,14.61,Florida Power & Light Co,3,6.6
+12133,FL,0.991,13.72,14.63,Florida Power & Light Co,3,6.6
+13001,GA,0.0,15.46,16.24,Georgia Power Co,2,5.1
+13003,GA,0.0,15.46,16.24,Georgia Power Co,2,5.1
+13005,GA,0.0,15.46,16.24,Georgia Power Co,2,5.1
+13007,GA,0.0,15.5,16.29,Georgia Power Co,3,5.1
+13009,GA,0.0,15.48,16.27,Georgia Power Co,4,5.1
+13011,GA,0.0,15.1,15.85,Georgia Power Co,3,5.0
+13013,GA,0.0,15.02,15.8,Georgia Power Co,3,5.2
+13015,GA,0.0,14.93,15.65,Georgia Power Co,7,4.9
+13017,GA,0.0,15.46,16.24,Georgia Power Co,5,5.1
+13019,GA,0.0,15.43,16.22,Georgia Power Co,4,5.1
+13021,GA,0.0,15.36,16.11,Georgia Power Co,6,4.9
+13023,GA,0.0,15.49,16.28,Georgia Power Co,3,5.1
+13025,GA,0.0,15.45,16.22,Georgia Power Co,3,5.0
+13027,GA,0.0,15.43,16.21,Georgia Power Co,4,5.1
+13029,GA,0.0,15.45,16.22,Georgia Power Co,4,5.0
+13031,GA,0.0,15.45,16.23,Georgia Power Co,4,5.0
+13033,GA,0.0,15.45,16.25,Georgia Power Co,3,5.1
+13035,GA,0.0,15.29,16.07,Georgia Power Co,4,5.1
+13037,GA,0.0,15.51,16.3,Georgia Power Co,3,5.1
+13039,GA,0.0,15.48,16.26,Georgia Power Co,2,5.0
+13043,GA,0.0,15.47,16.26,Georgia Power Co,2,5.1
+13045,GA,0.0,15.27,16.03,Georgia Power Co,3,5.0
+13047,GA,0.0,15.36,16.15,Georgia Power Co,3,5.1
+13049,GA,0.0,15.48,16.26,Georgia Power Co,3,5.0
+13051,GA,0.0,13.98,14.18,Canoochee Electric Member Corp,1,1.4
+13053,GA,0.0,15.42,16.17,Georgia Power Co,3,4.9
+13055,GA,0.0,15.37,16.16,Georgia Power Co,2,5.1
+13057,GA,0.0,14.9,15.69,Georgia Power Co,4,5.3
+13059,GA,0.0,15.02,15.79,Georgia Power Co,4,5.2
+13061,GA,0.0,15.52,16.3,Georgia Power Co,3,5.0
+13063,GA,0.0,15.32,16.09,Georgia Power Co,4,5.0
+13065,GA,0.0,15.49,16.28,Georgia Power Co,2,5.1
+13067,GA,0.0,14.99,15.7,Georgia Power Co,5,4.7
+13069,GA,0.0,15.45,16.24,Georgia Power Co,4,5.1
+13071,GA,0.0,15.43,16.22,Georgia Power Co,6,5.1
+13073,GA,0.0,15.46,16.26,Georgia Power Co,2,5.1
+13075,GA,0.0,15.43,16.22,Georgia Power Co,3,5.1
+13077,GA,0.0,15.25,16.0,Georgia Power Co,8,4.9
+13079,GA,0.0,15.43,16.19,Georgia Power Co,5,4.9
+13081,GA,0.0,15.49,16.29,Georgia Power Co,2,5.2
+13083,GA,0.0,15.48,16.27,Georgia Power Co,2,5.1
+13085,GA,0.0,15.17,16.0,Georgia Power Co,3,5.5
+13087,GA,0.0,15.5,16.28,Georgia Power Co,5,5.0
+13089,GA,0.0,15.25,16.04,Georgia Power Co,4,5.2
+13091,GA,0.0,15.49,16.28,Georgia Power Co,4,5.1
+13093,GA,0.0,15.42,16.19,Georgia Power Co,4,5.0
+13095,GA,0.0,15.47,16.25,Georgia Power Co,5,5.1
+13097,GA,0.0,15.31,16.08,Georgia Power Co,2,5.0
+13099,GA,0.0,15.52,16.3,Georgia Power Co,5,5.0
+13101,GA,0.0,15.43,16.22,Georgia Power Co,3,5.1
+13103,GA,0.0,15.47,16.25,Georgia Power Co,3,5.0
+13105,GA,0.0,15.46,16.24,Georgia Power Co,3,5.0
+13107,GA,0.0,15.42,16.2,Georgia Power Co,7,5.0
+13109,GA,0.0,15.46,16.24,Georgia Power Co,3,5.0
+13111,GA,0.0,13.15,14.21,Amicalola Electric Member Corp,3,8.0
+13113,GA,0.0,15.17,15.92,Georgia Power Co,4,5.0
+13115,GA,0.0,15.33,16.12,Georgia Power Co,3,5.1
+13117,GA,0.0,15.17,16.0,Georgia Power Co,4,5.5
+13119,GA,0.0,15.1,15.85,Georgia Power Co,3,5.0
+13121,GA,0.0,14.75,15.48,Georgia Power Co,9,5.0
+13123,GA,0.0,15.41,16.21,Georgia Power Co,3,5.2
+13125,GA,0.0,15.46,16.25,Georgia Power Co,3,5.1
+13127,GA,0.0,15.48,16.26,Georgia Power Co,2,5.0
+13129,GA,0.0,15.31,16.11,Georgia Power Co,4,5.2
+13131,GA,0.0,15.48,16.26,Georgia Power Co,6,5.1
+13133,GA,0.0,15.36,16.16,Georgia Power Co,3,5.2
+13135,GA,0.0,14.81,15.61,Georgia Power Co,7,5.4
+13137,GA,0.0,15.47,16.25,Georgia Power Co,2,5.0
+13139,GA,0.0,14.88,15.67,Georgia Power Co,5,5.3
+13141,GA,0.0,15.48,16.26,Georgia Power Co,3,5.1
+13143,GA,0.0,15.45,16.23,Georgia Power Co,2,5.1
+13145,GA,0.0,15.44,16.2,Georgia Power Co,4,4.9
+13147,GA,0.0,15.46,16.24,Georgia Power Co,2,5.0
+13149,GA,0.0,15.38,16.15,Georgia Power Co,4,5.0
+13151,GA,0.0,15.28,16.06,Georgia Power Co,5,5.1
+13153,GA,0.0,15.43,16.18,Georgia Power Co,3,4.9
+13155,GA,0.0,15.46,16.24,Georgia Power Co,3,5.1
+13157,GA,0.0,15.12,15.88,Georgia Power Co,3,5.0
+13159,GA,0.0,15.29,16.07,Georgia Power Co,5,5.1
+13161,GA,0.0,15.46,16.24,Georgia Power Co,2,5.1
+13163,GA,0.0,15.46,16.25,Georgia Power Co,3,5.1
+13165,GA,0.0,15.44,16.23,Georgia Power Co,4,5.1
+13167,GA,0.0,15.46,16.25,Georgia Power Co,4,5.1
+13169,GA,0.0,15.41,16.2,Georgia Power Co,3,5.1
+13171,GA,0.0,15.42,16.19,Georgia Power Co,5,5.0
+13173,GA,0.0,15.43,16.22,Georgia Power Co,3,5.1
+13175,GA,0.0,15.49,16.27,Georgia Power Co,6,5.0
+13177,GA,0.0,15.45,16.24,Georgia Power Co,4,5.1
+13179,GA,0.0,15.46,16.24,Georgia Power Co,3,5.0
+13181,GA,0.0,15.48,16.27,Georgia Power Co,2,5.1
+13183,GA,0.0,15.46,16.24,Georgia Power Co,3,5.0
+13185,GA,0.0,15.43,16.22,Georgia Power Co,3,5.1
+13187,GA,0.0,14.84,15.63,Georgia Power Co,5,5.3
+13189,GA,0.0,15.46,16.26,Georgia Power Co,2,5.1
+13191,GA,0.0,15.48,16.26,Georgia Power Co,2,5.1
+13193,GA,0.0,15.43,16.18,Georgia Power Co,3,4.9
+13195,GA,0.0,15.09,15.84,Georgia Power Co,4,5.0
+13197,GA,0.0,15.42,16.17,Georgia Power Co,3,4.9
+13199,GA,0.0,15.43,16.19,Georgia Power Co,6,5.0
+13201,GA,0.0,15.5,16.29,Georgia Power Co,3,5.1
+13205,GA,0.0,15.49,16.28,Georgia Power Co,4,5.1
+13207,GA,0.0,15.36,16.11,Georgia Power Co,5,4.9
+13209,GA,0.0,15.5,16.28,Georgia Power Co,3,5.1
+13211,GA,0.0,15.17,15.97,Georgia Power Co,6,5.2
+13213,GA,0.0,15.24,16.04,Georgia Power Co,4,5.2
+13215,GA,0.0,15.44,16.2,Georgia Power Co,3,4.9
+13217,GA,0.0,15.18,15.97,Georgia Power Co,7,5.2
+13219,GA,0.0,15.02,15.79,Georgia Power Co,4,5.2
+13221,GA,0.0,15.12,15.87,Georgia Power Co,3,5.0
+13223,GA,0.0,15.0,15.72,Georgia Power Co,4,4.8
+13225,GA,0.0,15.43,16.18,Georgia Power Co,3,4.9
+13227,GA,0.0,15.43,16.23,Georgia Power Co,2,5.2
+13229,GA,0.0,15.46,16.24,Georgia Power Co,2,5.1
+13231,GA,0.0,15.42,16.19,Georgia Power Co,5,5.0
+13233,GA,0.0,15.45,16.23,Georgia Power Co,2,5.1
+13235,GA,0.0,15.49,16.28,Georgia Power Co,3,5.1
+13237,GA,0.0,15.41,16.2,Georgia Power Co,3,5.1
+13239,GA,0.0,15.5,16.28,Georgia Power Co,3,5.0
+13241,GA,0.0,15.47,16.25,Georgia Power Co,3,5.0
+13243,GA,0.0,15.5,16.28,Georgia Power Co,3,5.0
+13245,GA,0.0,15.45,16.24,Georgia Power Co,4,5.1
+13247,GA,0.0,15.25,16.04,Georgia Power Co,3,5.2
+13249,GA,0.0,15.42,16.17,Georgia Power Co,4,4.9
+13251,GA,0.0,15.48,16.27,Georgia Power Co,3,5.1
+13253,GA,0.0,15.5,16.28,Georgia Power Co,2,5.1
+13255,GA,0.0,15.33,16.1,Georgia Power Co,5,5.0
+13257,GA,0.0,15.44,16.21,Georgia Power Co,3,5.0
+13259,GA,0.0,15.5,16.28,Georgia Power Co,3,5.0
+13261,GA,0.0,15.42,16.17,Georgia Power Co,3,4.9
+13263,GA,0.0,15.43,16.18,Georgia Power Co,3,4.9
+13265,GA,0.0,15.48,16.27,Georgia Power Co,2,5.1
+13267,GA,0.0,15.43,16.2,Georgia Power Co,5,5.0
+13269,GA,0.0,15.43,16.18,Georgia Power Co,3,4.9
+13271,GA,0.0,15.49,16.28,Georgia Power Co,3,5.1
+13273,GA,0.0,15.5,16.28,Georgia Power Co,3,5.0
+13275,GA,0.0,15.42,16.2,Georgia Power Co,5,5.1
+13277,GA,0.0,15.44,16.23,Georgia Power Co,5,5.1
+13279,GA,0.0,15.48,16.26,Georgia Power Co,3,5.0
+13281,GA,0.0,14.02,14.81,Blue Ridge Mountain EMC - (GA),1,5.7
+13283,GA,0.0,15.5,16.28,Georgia Power Co,2,5.1
+13285,GA,0.0,15.36,16.13,Georgia Power Co,7,5.0
+13287,GA,0.0,15.49,16.29,Georgia Power Co,5,5.2
+13289,GA,0.0,15.42,16.18,Georgia Power Co,4,4.9
+13291,GA,0.0,14.02,14.81,Blue Ridge Mountain EMC - (GA),1,5.7
+13293,GA,0.0,15.43,16.19,Georgia Power Co,5,4.9
+13295,GA,0.0,15.36,16.15,Georgia Power Co,6,5.1
+13297,GA,0.0,15.24,16.04,Georgia Power Co,5,5.2
+13299,GA,0.0,15.45,16.22,Georgia Power Co,4,5.0
+13301,GA,0.0,15.46,16.25,Georgia Power Co,3,5.1
+13303,GA,0.0,15.45,16.25,Georgia Power Co,4,5.1
+13305,GA,0.0,15.45,16.22,Georgia Power Co,3,5.0
+13307,GA,0.0,15.48,16.27,Georgia Power Co,2,5.1
+13309,GA,0.0,15.49,16.28,Georgia Power Co,2,5.1
+13311,GA,0.0,15.11,15.86,Georgia Power Co,3,5.0
+13313,GA,0.0,15.35,16.13,Georgia Power Co,3,5.1
+13315,GA,0.0,15.49,16.29,Georgia Power Co,4,5.2
+13317,GA,0.0,15.48,16.27,Georgia Power Co,3,5.1
+13319,GA,0.0,15.48,16.27,Georgia Power Co,4,5.1
+13321,GA,0.0,15.43,16.23,Georgia Power Co,6,5.2
+15001,HI,0.0,48.31,45.8,Hawaii Electric Light Co Inc,1,-5.2
+15003,HI,0.0,42.87,40.54,Hawaiian Electric Co Inc,1,-5.4
+15005,HI,0.0,43.96,41.97,Maui Electric Co Ltd,1,-4.5
+15007,HI,0.0,41.29,38.43,Kauai Island Utility Cooperative,1,-6.9
+15009,HI,0.0,43.96,41.97,Maui Electric Co Ltd,1,-4.5
+16001,ID,0.0,11.76,11.78,Idaho Power Co,1,0.2
+16003,ID,0.0,11.76,11.78,Idaho Power Co,1,0.2
+16005,ID,0.0,11.8,11.99,Idaho Power Co,2,1.6
+16007,ID,0.0,12.11,13.53,PacifiCorp,1,11.8
+16009,ID,0.0,11.7,12.12,Avista Corp,5,3.6
+16011,ID,0.0,11.8,11.99,Idaho Power Co,2,1.6
+16013,ID,0.0,11.75,11.77,Idaho Power Co,3,0.2
+16015,ID,0.0,11.76,11.78,Idaho Power Co,1,0.2
+16017,ID,0.0,11.68,12.12,Avista Corp,4,3.8
+16019,ID,0.0,11.24,12.36,PacifiCorp,3,9.9
+16021,ID,0.0,11.49,12.17,"Northern Lights, Inc",2,5.9
+16023,ID,0.0,12.11,13.53,PacifiCorp,2,11.8
+16025,ID,0.0,11.76,11.78,Idaho Power Co,1,0.2
+16027,ID,0.0,11.76,11.78,Idaho Power Co,1,0.2
+16029,ID,0.0,12.0,13.41,PacifiCorp,3,11.7
+16031,ID,0.0,11.72,11.74,Idaho Power Co,8,0.2
+16033,ID,0.0,11.93,13.11,PacifiCorp,3,9.9
+16035,ID,0.0,11.62,11.84,Avista Corp,2,1.9
+16037,ID,0.0,9.0,9.87,Salmon River Electric Coop Inc,2,9.8
+16039,ID,0.0,11.76,11.78,Idaho Power Co,1,0.2
+16041,ID,0.0,12.11,13.53,PacifiCorp,1,11.8
+16043,ID,0.0,11.93,13.11,PacifiCorp,2,9.9
+16045,ID,0.0,11.76,11.78,Idaho Power Co,1,0.2
+16047,ID,0.0,11.76,11.78,Idaho Power Co,1,0.2
+16049,ID,0.0,11.73,11.79,Idaho Power Co,5,0.5
+16051,ID,0.0,11.93,13.11,PacifiCorp,2,9.9
+16053,ID,0.0,11.76,11.78,Idaho Power Co,1,0.2
+16055,ID,0.0,11.68,12.12,Avista Corp,4,3.8
+16057,ID,0.0,11.62,11.84,Avista Corp,2,1.9
+16059,ID,0.0,11.75,11.77,Idaho Power Co,2,0.2
+16061,ID,0.0,11.62,11.84,Avista Corp,3,1.9
+16063,ID,0.0,11.76,11.78,Idaho Power Co,1,0.2
+16065,ID,0.0,11.93,13.11,PacifiCorp,2,9.9
+16067,ID,0.0,11.72,11.75,Idaho Power Co,9,0.2
+16069,ID,0.0,11.62,11.84,Avista Corp,2,1.9
+16071,ID,0.0,11.8,11.99,Idaho Power Co,3,1.6
+16073,ID,0.0,11.75,11.77,Idaho Power Co,2,0.2
+16075,ID,0.0,11.76,11.78,Idaho Power Co,1,0.2
+16077,ID,0.0,11.8,11.99,Idaho Power Co,3,1.6
+16079,ID,0.0,11.62,11.84,Avista Corp,2,1.9
+16081,ID,0.0,11.93,13.11,PacifiCorp,2,9.9
+16083,ID,0.0,11.76,11.78,Idaho Power Co,1,0.2
+16085,ID,0.0,11.76,11.78,Idaho Power Co,1,0.2
+16087,ID,0.0,11.76,11.78,Idaho Power Co,2,0.2
+17001,IL,0.0,15.26,16.7,Ameren Illinois Company,4,9.5
+17003,IL,0.0,15.26,16.7,Ameren Illinois Company,3,9.5
+17005,IL,0.0,15.22,16.67,Ameren Illinois Company,4,9.5
+17007,IL,0.997,15.22,17.7,Commonwealth Edison Co,2,16.4
+17009,IL,0.0,15.26,16.7,Ameren Illinois Company,3,9.5
+17011,IL,0.774,15.23,17.48,Commonwealth Edison Co,5,14.8
+17013,IL,0.0,15.26,16.7,Ameren Illinois Company,2,9.5
+17015,IL,0.995,15.24,17.72,Commonwealth Edison Co,2,16.3
+17017,IL,0.0,15.28,16.73,Ameren Illinois Company,3,9.5
+17019,IL,0.0,15.29,16.68,Ameren Illinois Company,5,9.1
+17021,IL,0.0,15.29,16.75,Ameren Illinois Company,3,9.6
+17023,IL,0.0,15.27,16.68,Ameren Illinois Company,6,9.3
+17025,IL,0.0,15.25,16.64,Ameren Illinois Company,7,9.1
+17027,IL,0.0,15.23,16.67,Ameren Illinois Company,7,9.4
+17029,IL,0.0,15.27,16.71,Ameren Illinois Company,3,9.4
+17031,IL,1.0,15.22,17.71,Commonwealth Edison Co,3,16.4
+17033,IL,0.0,15.25,16.68,Ameren Illinois Company,2,9.3
+17035,IL,0.0,15.3,16.73,Ameren Illinois Company,5,9.3
+17037,IL,1.0,15.22,17.71,Commonwealth Edison Co,1,16.4
+17039,IL,0.0,15.27,16.67,Ameren Illinois Company,3,9.1
+17041,IL,0.0,15.29,16.72,Ameren Illinois Company,4,9.4
+17043,IL,1.0,15.18,17.65,Commonwealth Edison Co,3,16.3
+17045,IL,0.0,15.29,16.72,Ameren Illinois Company,4,9.4
+17047,IL,0.0,15.27,16.7,Ameren Illinois Company,2,9.4
+17049,IL,0.0,15.25,16.69,Ameren Illinois Company,6,9.5
+17051,IL,0.0,15.25,16.72,Ameren Illinois Company,6,9.6
+17053,IL,0.772,15.23,17.48,Commonwealth Edison Co,4,14.7
+17055,IL,0.0,15.27,16.65,Ameren Illinois Company,5,9.0
+17057,IL,0.0,15.26,16.7,Ameren Illinois Company,3,9.5
+17059,IL,0.0,15.25,16.66,Ameren Illinois Company,3,9.2
+17061,IL,0.0,15.26,16.7,Ameren Illinois Company,4,9.5
+17063,IL,1.0,15.22,17.71,Commonwealth Edison Co,1,16.4
+17065,IL,0.0,15.46,15.61,"Southeastern IL Elec Coop, Inc",4,1.0
+17067,IL,0.0,15.26,16.7,Ameren Illinois Company,4,9.5
+17069,IL,0.0,14.47,14.8,"Southeastern IL Elec Coop, Inc",1,2.3
+17071,IL,0.0,15.26,16.7,Ameren Illinois Company,3,9.5
+17073,IL,0.062,15.01,16.31,Ameren Illinois Company,5,8.7
+17075,IL,0.0,15.28,16.71,Ameren Illinois Company,2,9.4
+17077,IL,0.0,15.26,16.7,Ameren Illinois Company,3,9.4
+17079,IL,0.0,15.25,16.68,Ameren Illinois Company,4,9.3
+17081,IL,0.0,15.28,16.69,Ameren Illinois Company,3,9.2
+17083,IL,0.0,15.26,16.7,Ameren Illinois Company,3,9.5
+17085,IL,0.995,15.24,17.72,Commonwealth Edison Co,3,16.3
+17087,IL,0.0,15.24,16.66,Ameren Illinois Company,4,9.3
+17089,IL,1.0,15.2,17.68,Commonwealth Edison Co,4,16.3
+17091,IL,1.0,15.22,17.71,Commonwealth Edison Co,1,16.4
+17093,IL,0.774,15.23,17.48,Commonwealth Edison Co,3,14.8
+17095,IL,0.0,15.27,16.67,Ameren Illinois Company,4,9.1
+17097,IL,1.0,15.22,17.71,Commonwealth Edison Co,1,16.4
+17099,IL,0.773,15.23,17.47,Commonwealth Edison Co,5,14.7
+17101,IL,0.0,15.25,16.68,Ameren Illinois Company,2,9.3
+17103,IL,1.0,15.21,17.7,Commonwealth Edison Co,2,16.4
+17105,IL,0.772,15.23,17.48,Commonwealth Edison Co,4,14.7
+17107,IL,0.0,15.3,16.69,Ameren Illinois Company,3,9.1
+17109,IL,0.0,15.26,16.7,Ameren Illinois Company,6,9.5
+17111,IL,0.997,15.22,17.7,Commonwealth Edison Co,2,16.4
+17113,IL,0.0,15.29,16.68,Ameren Illinois Company,3,9.1
+17115,IL,0.0,15.33,16.73,Ameren Illinois Company,4,9.2
+17117,IL,0.0,15.22,16.67,Ameren Illinois Company,5,9.5
+17119,IL,0.0,15.22,16.67,Ameren Illinois Company,5,9.5
+17121,IL,0.0,15.25,16.66,Ameren Illinois Company,6,9.3
+17123,IL,0.774,15.23,17.48,Commonwealth Edison Co,3,14.8
+17125,IL,0.0,15.28,16.73,Ameren Illinois Company,2,9.5
+17127,IL,0.0,15.24,16.66,Ameren Illinois Company,4,9.3
+17129,IL,0.0,15.28,16.73,Ameren Illinois Company,2,9.5
+17131,IL,0.065,14.92,16.27,Ameren Illinois Company,2,9.1
+17133,IL,0.0,15.26,16.7,Ameren Illinois Company,4,9.4
+17135,IL,0.0,15.25,16.72,Ameren Illinois Company,5,9.6
+17137,IL,0.0,15.28,16.73,Ameren Illinois Company,4,9.5
+17139,IL,0.0,15.32,16.76,Ameren Illinois Company,6,9.4
+17141,IL,1.0,15.21,17.7,Commonwealth Edison Co,2,16.4
+17143,IL,0.0,15.26,16.7,Ameren Illinois Company,2,9.5
+17145,IL,0.0,15.27,16.69,Ameren Illinois Company,3,9.3
+17147,IL,0.0,15.31,16.69,Ameren Illinois Company,4,9.0
+17149,IL,0.0,15.26,16.7,Ameren Illinois Company,3,9.5
+17151,IL,0.0,14.47,14.8,"Southeastern IL Elec Coop, Inc",2,2.3
+17153,IL,0.0,15.26,16.7,Ameren Illinois Company,3,9.5
+17155,IL,0.0,15.27,16.67,Ameren Illinois Company,2,9.1
+17157,IL,0.0,15.26,16.7,Ameren Illinois Company,4,9.4
+17159,IL,0.0,15.27,16.67,Ameren Illinois Company,4,9.2
+17161,IL,1.0,9.99,9.99,MidAmerican Energy Co,1,0.0
+17163,IL,0.0,15.24,16.66,Ameren Illinois Company,9,9.3
+17165,IL,0.0,15.24,16.66,Ameren Illinois Company,2,9.3
+17167,IL,0.0,15.14,16.58,Ameren Illinois Company,7,9.5
+17169,IL,0.0,15.26,16.7,Ameren Illinois Company,4,9.5
+17171,IL,0.0,15.26,16.7,Ameren Illinois Company,2,9.5
+17173,IL,0.0,15.26,16.7,Ameren Illinois Company,5,9.4
+17175,IL,0.0,15.27,16.67,Ameren Illinois Company,2,9.1
+17177,IL,0.997,15.22,17.7,Commonwealth Edison Co,3,16.4
+17179,IL,0.0,15.3,16.69,Ameren Illinois Company,3,9.1
+17181,IL,0.0,15.26,16.7,Ameren Illinois Company,3,9.4
+17183,IL,0.0,15.28,16.71,Ameren Illinois Company,3,9.4
+17185,IL,0.0,15.28,16.69,Ameren Illinois Company,5,9.2
+17187,IL,0.0,15.26,16.7,Ameren Illinois Company,2,9.5
+17189,IL,0.0,15.27,16.69,Ameren Illinois Company,4,9.3
+17191,IL,0.0,15.28,16.69,Ameren Illinois Company,5,9.2
+17193,IL,0.0,15.25,16.66,Ameren Illinois Company,4,9.2
+17195,IL,0.995,15.24,17.72,Commonwealth Edison Co,4,16.3
+17197,IL,1.0,15.18,17.66,Commonwealth Edison Co,2,16.3
+17199,IL,0.0,15.24,16.66,Ameren Illinois Company,4,9.3
+17201,IL,0.997,15.22,17.7,Commonwealth Edison Co,2,16.4
+17203,IL,0.774,15.23,17.48,Commonwealth Edison Co,3,14.8
+18001,IN,1.0,16.22,17.03,Indiana Michigan Power Co,4,5.0
+18003,IN,1.0,16.08,16.84,Indiana Michigan Power Co,5,4.7
+18005,IN,0.0,13.23,14.88,"Duke Energy Indiana, LLC",7,12.5
+18007,IN,0.0,14.99,17.4,"Duke Energy Indiana, LLC",6,16.1
+18009,IN,1.0,16.31,17.16,Indiana Michigan Power Co,2,5.2
+18011,IN,0.0,13.22,14.88,"Duke Energy Indiana, LLC",9,12.6
+18013,IN,0.0,13.05,15.01,"Duke Energy Indiana, LLC",4,15.1
+18015,IN,0.0,14.99,17.4,"Duke Energy Indiana, LLC",5,16.1
+18017,IN,0.0,12.77,14.9,"Duke Energy Indiana, LLC",6,16.7
+18019,IN,0.0,12.91,14.9,"Duke Energy Indiana, LLC",4,15.5
+18021,IN,0.0,13.05,15.09,"Duke Energy Indiana, LLC",5,15.7
+18023,IN,0.0,12.97,15.02,"Duke Energy Indiana, LLC",5,15.8
+18025,IN,0.0,12.8,14.92,"Duke Energy Indiana, LLC",4,16.5
+18027,IN,0.0,13.17,14.88,"Duke Energy Indiana, LLC",5,13.0
+18029,IN,0.0,12.87,15.0,"Duke Energy Indiana, LLC",6,16.6
+18031,IN,0.0,12.88,15.0,"Duke Energy Indiana, LLC",4,16.5
+18033,IN,0.5,17.59,19.46,Northern Indiana Pub Serv Co,6,10.6
+18035,IN,0.345,13.97,15.73,"Duke Energy Indiana, LLC",4,12.6
+18037,IN,0.0,13.45,15.61,"Duke Energy Indiana, LLC",7,16.0
+18039,IN,0.501,17.66,19.55,Northern Indiana Pub Serv Co,6,10.7
+18041,IN,0.0,12.86,15.01,"Duke Energy Indiana, LLC",4,16.7
+18043,IN,0.0,12.84,14.92,"Duke Energy Indiana, LLC",3,16.2
+18045,IN,0.0,12.86,15.03,"Duke Energy Indiana, LLC",5,16.8
+18047,IN,0.0,12.96,15.03,"Duke Energy Indiana, LLC",5,15.9
+18049,IN,0.0,14.94,17.39,"Duke Energy Indiana, LLC",5,16.4
+18051,IN,0.0,13.54,15.33,"Duke Energy Indiana, LLC",4,13.2
+18053,IN,0.354,13.98,15.71,"Duke Energy Indiana, LLC",4,12.4
+18055,IN,0.0,13.19,14.88,"Duke Energy Indiana, LLC",6,12.9
+18057,IN,0.243,13.95,15.44,"Duke Energy Indiana, LLC",6,10.7
+18059,IN,0.0,13.19,14.9,"Duke Energy Indiana, LLC",6,12.9
+18061,IN,0.0,12.78,14.94,"Duke Energy Indiana, LLC",2,16.9
+18063,IN,0.0,13.18,14.85,"Duke Energy Indiana, LLC",7,12.6
+18065,IN,0.34,14.01,15.74,"Duke Energy Indiana, LLC",10,12.3
+18067,IN,0.34,13.99,15.73,"Duke Energy Indiana, LLC",3,12.5
+18069,IN,0.37,14.01,15.71,"Duke Energy Indiana, LLC",5,12.1
+18071,IN,0.0,12.85,14.95,"Duke Energy Indiana, LLC",3,16.4
+18073,IN,0.0,18.89,21.73,Northern Indiana Pub Serv Co,5,15.0
+18075,IN,1.0,16.31,17.16,Indiana Michigan Power Co,2,5.2
+18077,IN,0.0,12.95,14.96,"Duke Energy Indiana, LLC",4,15.5
+18079,IN,0.0,12.95,14.98,"Duke Energy Indiana, LLC",5,15.7
+18081,IN,0.0,13.29,14.93,"Duke Energy Indiana, LLC",7,12.3
+18083,IN,0.0,13.17,14.88,"Duke Energy Indiana, LLC",4,13.0
+18085,IN,0.046,14.92,17.27,"Duke Energy Indiana, LLC",9,15.7
+18087,IN,0.496,17.66,19.55,Northern Indiana Pub Serv Co,6,10.7
+18089,IN,0.0,18.92,21.74,Northern Indiana Pub Serv Co,2,14.9
+18091,IN,0.484,17.66,19.52,Northern Indiana Pub Serv Co,4,10.6
+18093,IN,0.0,12.92,14.98,"Duke Energy Indiana, LLC",5,15.9
+18095,IN,0.26,13.91,15.41,"Duke Energy Indiana, LLC",8,10.8
+18097,IN,0.0,13.12,14.87,"Duke Energy Indiana, LLC",2,13.4
+18099,IN,0.484,17.66,19.52,Northern Indiana Pub Serv Co,7,10.6
+18101,IN,0.0,12.87,14.97,"Duke Energy Indiana, LLC",6,16.3
+18103,IN,0.352,13.98,15.69,"Duke Energy Indiana, LLC",6,12.2
+18105,IN,0.0,13.32,14.94,"Duke Energy Indiana, LLC",5,12.2
+18107,IN,0.0,12.99,14.96,"Duke Energy Indiana, LLC",10,15.2
+18109,IN,0.0,13.27,14.88,"Duke Energy Indiana, LLC",6,12.1
+18111,IN,0.0,19.02,21.94,Northern Indiana Pub Serv Co,3,15.3
+18113,IN,0.518,17.57,19.41,Northern Indiana Pub Serv Co,7,10.5
+18115,IN,0.0,12.83,15.0,"Duke Energy Indiana, LLC",3,16.9
+18117,IN,0.0,12.77,14.96,"Duke Energy Indiana, LLC",4,17.1
+18119,IN,0.0,13.28,14.95,"Duke Energy Indiana, LLC",4,12.6
+18121,IN,0.0,12.75,14.98,"Duke Energy Indiana, LLC",4,17.5
+18123,IN,0.0,14.92,14.54,Dubois Rural Electric Coop Inc,5,-2.5
+18125,IN,0.0,13.55,15.32,"Duke Energy Indiana, LLC",5,13.1
+18127,IN,0.0,18.86,21.64,Northern Indiana Pub Serv Co,3,14.7
+18129,IN,0.0,13.44,15.65,"Duke Energy Indiana, LLC",3,16.4
+18131,IN,0.0,18.74,21.45,Northern Indiana Pub Serv Co,6,14.4
+18133,IN,0.0,13.3,14.92,"Duke Energy Indiana, LLC",7,12.2
+18135,IN,0.341,13.99,15.73,"Duke Energy Indiana, LLC",5,12.4
+18137,IN,0.0,12.85,15.0,"Duke Energy Indiana, LLC",3,16.7
+18139,IN,0.0,12.91,15.04,"Duke Energy Indiana, LLC",6,16.4
+18141,IN,0.499,17.45,19.32,Northern Indiana Pub Serv Co,8,10.7
+18143,IN,0.0,12.88,14.94,"Duke Energy Indiana, LLC",4,16.0
+18145,IN,0.0,13.17,14.86,"Duke Energy Indiana, LLC",5,12.8
+18147,IN,0.0,17.41,19.51,Southern Indiana Gas & Elec Co,3,12.1
+18149,IN,0.0,18.86,21.64,Northern Indiana Pub Serv Co,5,14.7
+18151,IN,0.496,17.66,19.55,Northern Indiana Pub Serv Co,5,10.7
+18153,IN,0.0,13.17,14.88,"Duke Energy Indiana, LLC",4,13.0
+18155,IN,0.0,13.16,14.89,"Duke Energy Indiana, LLC",3,13.2
+18157,IN,0.0,12.9,15.03,"Duke Energy Indiana, LLC",4,16.5
+18159,IN,0.342,13.96,15.7,"Duke Energy Indiana, LLC",4,12.5
+18161,IN,0.0,12.79,14.98,"Duke Energy Indiana, LLC",2,17.1
+18163,IN,0.0,17.52,19.78,Southern Indiana Gas & Elec Co,1,12.9
+18165,IN,0.0,12.75,14.98,"Duke Energy Indiana, LLC",2,17.5
+18167,IN,0.0,12.85,14.99,"Duke Energy Indiana, LLC",4,16.6
+18169,IN,0.365,14.0,15.67,"Duke Energy Indiana, LLC",6,11.9
+18171,IN,0.0,14.96,17.45,"Duke Energy Indiana, LLC",4,16.6
+18173,IN,0.0,,,"Duke Energy Indiana, LLC",4,
+18175,IN,0.0,12.91,14.9,"Duke Energy Indiana, LLC",5,15.5
+18177,IN,0.019,12.8,14.93,"Duke Energy Indiana, LLC",7,16.7
+18179,IN,0.347,13.96,15.71,"Duke Energy Indiana, LLC",4,12.5
+18181,IN,0.0,14.99,17.39,"Duke Energy Indiana, LLC",8,16.0
+18183,IN,0.37,13.99,15.65,"Duke Energy Indiana, LLC",8,11.8
+19001,IA,0.604,13.74,13.81,MidAmerican Energy Co,10,0.5
+19003,IA,0.604,13.74,13.81,MidAmerican Energy Co,4,0.5
+19005,IA,0.0,17.89,17.76,Interstate Power and Light Co,3,-0.7
+19007,IA,0.0,17.9,17.77,Interstate Power and Light Co,3,-0.8
+19009,IA,1.0,11.01,11.21,MidAmerican Energy Co,8,1.8
+19011,IA,0.0,17.58,17.45,Interstate Power and Light Co,6,-0.7
+19013,IA,0.59,13.68,13.77,MidAmerican Energy Co,6,0.6
+19015,IA,0.0,17.78,17.65,Interstate Power and Light Co,4,-0.7
+19017,IA,0.598,13.74,13.81,MidAmerican Energy Co,9,0.5
+19019,IA,0.592,13.74,13.81,MidAmerican Energy Co,6,0.5
+19021,IA,0.598,13.74,13.81,MidAmerican Energy Co,6,0.5
+19023,IA,0.592,13.69,13.77,MidAmerican Energy Co,7,0.6
+19025,IA,0.981,11.06,11.26,MidAmerican Energy Co,5,1.8
+19027,IA,0.604,13.74,13.81,MidAmerican Energy Co,8,0.5
+19029,IA,0.604,13.74,13.81,MidAmerican Energy Co,9,0.5
+19031,IA,0.0,17.39,17.32,Interstate Power and Light Co,7,-0.4
+19033,IA,0.597,13.75,13.81,MidAmerican Energy Co,6,0.5
+19035,IA,0.593,13.7,13.77,MidAmerican Energy Co,6,0.5
+19037,IA,0.596,13.76,13.83,MidAmerican Energy Co,10,0.5
+19039,IA,0.0,17.9,17.77,Interstate Power and Light Co,2,-0.8
+19041,IA,0.0,17.63,17.5,Interstate Power and Light Co,4,-0.7
+19043,IA,0.0,17.72,17.59,Interstate Power and Light Co,7,-0.7
+19045,IA,0.585,13.74,13.83,MidAmerican Energy Co,5,0.7
+19047,IA,0.985,10.99,11.19,MidAmerican Energy Co,8,1.8
+19049,IA,0.597,13.74,13.81,MidAmerican Energy Co,5,0.5
+19051,IA,0.0,17.84,17.71,Interstate Power and Light Co,5,-0.8
+19053,IA,0.0,17.9,17.77,Interstate Power and Light Co,5,-0.8
+19055,IA,0.0,17.72,17.59,Interstate Power and Light Co,6,-0.7
+19057,IA,0.0,17.65,17.57,Interstate Power and Light Co,5,-0.4
+19059,IA,0.0,17.81,17.68,Interstate Power and Light Co,6,-0.7
+19061,IA,0.0,17.8,17.67,Interstate Power and Light Co,4,-0.7
+19063,IA,0.0,17.81,17.68,Interstate Power and Light Co,4,-0.7
+19065,IA,0.0,17.79,17.65,Interstate Power and Light Co,6,-0.8
+19067,IA,0.599,13.74,13.81,MidAmerican Energy Co,6,0.5
+19069,IA,0.593,13.75,13.81,MidAmerican Energy Co,6,0.5
+19071,IA,1.0,11.01,11.21,MidAmerican Energy Co,3,1.8
+19073,IA,0.0,17.78,17.65,Interstate Power and Light Co,7,-0.7
+19075,IA,0.0,17.49,17.41,Interstate Power and Light Co,6,-0.5
+19077,IA,0.0,17.78,17.65,Interstate Power and Light Co,8,-0.7
+19079,IA,0.595,13.74,13.81,MidAmerican Energy Co,11,0.5
+19081,IA,0.0,17.82,17.69,Interstate Power and Light Co,6,-0.7
+19083,IA,0.595,13.74,13.81,MidAmerican Energy Co,6,0.5
+19085,IA,1.0,11.01,11.21,MidAmerican Energy Co,5,1.8
+19087,IA,0.0,17.65,17.57,Interstate Power and Light Co,6,-0.4
+19089,IA,0.0,17.84,17.71,Interstate Power and Light Co,3,-0.7
+19091,IA,0.976,11.08,11.27,MidAmerican Energy Co,7,1.8
+19093,IA,0.971,11.03,11.22,MidAmerican Energy Co,6,1.8
+19095,IA,0.0,17.58,17.45,Interstate Power and Light Co,6,-0.7
+19097,IA,0.0,17.57,17.51,Interstate Power and Light Co,7,-0.4
+19099,IA,0.6,13.75,13.82,MidAmerican Energy Co,4,0.5
+19101,IA,0.0,17.84,17.71,Interstate Power and Light Co,3,-0.8
+19103,IA,0.572,13.75,13.83,MidAmerican Energy Co,7,0.6
+19105,IA,0.0,17.39,17.32,Interstate Power and Light Co,5,-0.4
+19107,IA,0.0,17.84,17.71,Interstate Power and Light Co,3,-0.8
+19109,IA,0.587,13.74,13.8,MidAmerican Energy Co,12,0.5
+19111,IA,0.0,17.84,17.71,Interstate Power and Light Co,3,-0.8
+19113,IA,0.0,17.32,17.26,Interstate Power and Light Co,6,-0.4
+19115,IA,0.0,17.65,17.57,Interstate Power and Light Co,4,-0.4
+19117,IA,0.0,17.9,17.77,Interstate Power and Light Co,3,-0.8
+19119,IA,0.599,13.7,13.77,MidAmerican Energy Co,8,0.5
+19121,IA,0.604,13.74,13.81,MidAmerican Energy Co,6,0.5
+19123,IA,0.604,13.74,13.81,MidAmerican Energy Co,5,0.5
+19125,IA,0.604,13.74,13.81,MidAmerican Energy Co,5,0.5
+19127,IA,0.0,17.74,17.61,Interstate Power and Light Co,5,-0.7
+19129,IA,1.0,11.01,11.21,MidAmerican Energy Co,2,1.8
+19131,IA,0.0,17.84,17.71,Interstate Power and Light Co,4,-0.7
+19133,IA,1.0,11.01,11.21,MidAmerican Energy Co,6,1.8
+19135,IA,0.604,13.74,13.81,MidAmerican Energy Co,3,0.5
+19137,IA,0.604,13.74,13.81,MidAmerican Energy Co,5,0.5
+19139,IA,0.587,13.73,13.82,MidAmerican Energy Co,8,0.7
+19141,IA,0.593,13.7,13.77,MidAmerican Energy Co,9,0.5
+19143,IA,0.0,17.62,17.5,Interstate Power and Light Co,8,-0.7
+19145,IA,1.0,11.01,11.21,MidAmerican Energy Co,4,1.8
+19147,IA,0.598,13.74,13.81,MidAmerican Energy Co,5,0.5
+19149,IA,0.971,11.03,11.22,MidAmerican Energy Co,8,1.8
+19151,IA,0.592,13.74,13.81,MidAmerican Energy Co,8,0.5
+19153,IA,0.593,13.75,13.81,MidAmerican Energy Co,5,0.5
+19155,IA,1.0,11.01,11.21,MidAmerican Energy Co,7,1.8
+19157,IA,0.604,13.74,13.81,MidAmerican Energy Co,6,0.5
+19159,IA,0.0,17.9,17.77,Interstate Power and Light Co,5,-0.8
+19161,IA,0.971,11.03,11.22,MidAmerican Energy Co,9,1.8
+19163,IA,0.592,13.74,13.83,MidAmerican Energy Co,7,0.7
+19165,IA,1.0,11.01,11.21,MidAmerican Energy Co,7,1.8
+19167,IA,0.599,13.7,13.77,MidAmerican Energy Co,8,0.5
+19169,IA,0.0,17.43,17.31,Interstate Power and Light Co,6,-0.7
+19171,IA,0.0,17.78,17.64,Interstate Power and Light Co,7,-0.8
+19173,IA,0.604,13.74,13.81,MidAmerican Energy Co,5,0.5
+19175,IA,0.0,17.9,17.77,Interstate Power and Light Co,5,-0.8
+19177,IA,0.0,17.84,17.71,Interstate Power and Light Co,4,-0.8
+19179,IA,0.0,17.84,17.71,Interstate Power and Light Co,5,-0.8
+19181,IA,0.604,13.74,13.81,MidAmerican Energy Co,6,0.5
+19183,IA,0.588,13.75,13.84,MidAmerican Energy Co,7,0.6
+19185,IA,0.0,17.9,17.77,Interstate Power and Light Co,4,-0.8
+19187,IA,0.595,13.74,13.81,MidAmerican Energy Co,10,0.5
+19189,IA,0.0,17.82,17.69,Interstate Power and Light Co,5,-0.7
+19191,IA,0.0,17.89,17.76,Interstate Power and Light Co,3,-0.7
+19193,IA,0.985,10.99,11.19,MidAmerican Energy Co,6,1.8
+19195,IA,0.0,17.82,17.69,Interstate Power and Light Co,5,-0.7
+19197,IA,0.595,13.74,13.81,MidAmerican Energy Co,8,0.5
+20001,KS,0.0,14.25,14.54,"Evergy Kansas South, Inc",7,2.0
+20003,KS,0.0,13.75,13.94,"Evergy Kansas South, Inc",4,1.4
+20005,KS,0.0,14.39,14.72,"Evergy Kansas Central, Inc",6,2.2
+20007,KS,0.0,16.37,17.42,Southern Pioneer Electric Company,6,6.4
+20009,KS,0.0,12.64,13.36,Midwest Energy Inc - (KS),7,5.7
+20011,KS,0.0,13.75,13.94,"Evergy Kansas South, Inc",4,1.4
+20013,KS,0.0,14.29,14.56,"Evergy Kansas Central, Inc",7,1.9
+20015,KS,0.0,14.27,14.55,"Evergy Kansas Central, Inc",6,1.9
+20017,KS,0.0,14.29,14.56,"Evergy Kansas Central, Inc",3,1.9
+20019,KS,0.0,14.25,14.54,"Evergy Kansas South, Inc",2,2.0
+20021,KS,0.0,14.23,14.51,"Evergy Kansas South, Inc",4,1.9
+20023,KS,0.0,12.32,12.87,Midwest Energy Inc - (KS),3,4.4
+20025,KS,0.0,14.27,15.05,Victory Electric Coop Assn Inc,4,5.5
+20027,KS,0.0,14.29,14.56,"Evergy Kansas Central, Inc",5,1.9
+20029,KS,0.0,14.29,14.56,"Evergy Kansas Central, Inc",6,1.9
+20031,KS,0.0,13.96,14.18,"Evergy Kansas Central, Inc",5,1.6
+20033,KS,0.0,16.45,17.51,Southern Pioneer Electric Company,3,6.5
+20035,KS,0.0,14.24,14.52,"Evergy Kansas South, Inc",6,1.9
+20037,KS,0.0,14.25,14.54,"Evergy Kansas South, Inc",6,2.0
+20039,KS,0.0,12.32,12.87,Midwest Energy Inc - (KS),3,4.4
+20041,KS,0.0,14.29,14.56,"Evergy Kansas Central, Inc",7,1.9
+20043,KS,0.0,14.29,14.56,"Evergy Kansas Central, Inc",6,1.9
+20045,KS,0.0,13.88,14.1,"Evergy Kansas Central, Inc",5,1.6
+20047,KS,0.0,11.58,12.12,Midwest Energy Inc - (KS),3,4.7
+20049,KS,0.0,14.27,14.55,"Evergy Kansas Central, Inc",3,1.9
+20051,KS,0.0,11.89,12.43,Midwest Energy Inc - (KS),2,4.5
+20053,KS,0.0,14.06,14.36,"Evergy Kansas Central, Inc",7,2.1
+20055,KS,0.0,13.47,14.24,"Wheatland Electric Coop, Inc",5,5.7
+20057,KS,0.0,13.12,14.07,Victory Electric Coop Assn Inc,2,7.2
+20059,KS,0.0,13.8,13.99,"Evergy Kansas Central, Inc",4,1.4
+20061,KS,0.0,14.29,14.56,"Evergy Kansas Central, Inc",4,1.9
+20063,KS,0.0,11.89,12.43,Midwest Energy Inc - (KS),3,4.5
+20065,KS,0.0,12.54,13.07,Midwest Energy Inc - (KS),4,4.2
+20067,KS,0.0,11.19,11.85,"Pioneer Electric Coop, Inc - (KS)",1,5.9
+20069,KS,0.0,13.29,14.25,"Wheatland Electric Coop, Inc",6,7.2
+20071,KS,0.0,12.46,13.22,Midwest Energy Inc - (KS),2,6.1
+20073,KS,0.0,14.27,14.55,"Evergy Kansas Central, Inc",3,1.9
+20075,KS,0.0,13.41,14.37,"Wheatland Electric Coop, Inc",2,7.2
+20077,KS,0.0,14.67,15.53,"Wheatland Electric Coop, Inc",7,5.8
+20079,KS,0.0,14.25,14.54,"Evergy Kansas South, Inc",5,2.0
+20081,KS,0.0,13.83,14.6,Victory Electric Coop Assn Inc,4,5.6
+20083,KS,0.0,11.58,12.12,Midwest Energy Inc - (KS),4,4.7
+20085,KS,0.0,14.39,14.72,"Evergy Kansas Central, Inc",6,2.2
+20087,KS,0.0,14.39,14.72,"Evergy Kansas Central, Inc",3,2.2
+20089,KS,0.0,,,Prairie Land Electric Coop Inc,4,
+20091,KS,0.0,13.8,13.99,"Evergy Kansas Central, Inc",3,1.4
+20093,KS,0.0,13.41,14.37,"Wheatland Electric Coop, Inc",3,7.2
+20095,KS,0.0,14.3,14.64,"Evergy Kansas South, Inc",8,2.4
+20097,KS,0.0,14.27,15.05,Victory Electric Coop Assn Inc,5,5.5
+20099,KS,0.0,14.24,14.52,"Evergy Kansas Central, Inc",8,1.9
+20101,KS,0.0,11.44,12.01,Midwest Energy Inc - (KS),3,5.0
+20103,KS,0.0,13.88,14.1,"Evergy Kansas Central, Inc",3,1.6
+20105,KS,0.0,14.06,14.36,"Evergy Kansas Central, Inc",5,2.1
+20107,KS,0.0,13.75,13.94,"Evergy Kansas South, Inc",5,1.4
+20109,KS,0.0,12.46,13.22,Midwest Energy Inc - (KS),3,6.1
+20111,KS,0.0,14.29,14.56,"Evergy Kansas Central, Inc",2,1.9
+20113,KS,0.0,14.09,14.38,"Evergy Kansas Central, Inc",10,2.1
+20115,KS,0.0,14.27,14.55,"Evergy Kansas Central, Inc",7,1.9
+20117,KS,0.0,14.29,14.56,"Evergy Kansas Central, Inc",7,1.9
+20119,KS,0.0,14.27,15.05,Victory Electric Coop Assn Inc,4,5.5
+20121,KS,0.0,13.13,13.21,Evergy Metro,3,0.6
+20123,KS,0.0,14.29,14.79,Prairie Land Electric Coop Inc,5,3.5
+20125,KS,0.0,14.21,14.51,"Evergy Kansas South, Inc",4,2.1
+20127,KS,0.0,14.29,14.56,"Evergy Kansas Central, Inc",4,1.9
+20129,KS,0.0,12.1,12.66,"Pioneer Electric Coop, Inc - (KS)",2,4.6
+20131,KS,0.0,14.29,14.56,"Evergy Kansas Central, Inc",6,1.9
+20133,KS,0.0,14.26,14.55,"Evergy Kansas Central, Inc",6,2.0
+20135,KS,0.0,11.89,12.43,Midwest Energy Inc - (KS),3,4.5
+20137,KS,0.0,12.32,12.87,Midwest Energy Inc - (KS),3,4.4
+20139,KS,0.0,13.88,14.1,"Evergy Kansas Central, Inc",6,1.6
+20141,KS,0.0,12.54,13.07,Midwest Energy Inc - (KS),5,4.2
+20143,KS,0.0,14.29,14.56,"Evergy Kansas Central, Inc",5,1.9
+20145,KS,0.0,11.44,12.01,Midwest Energy Inc - (KS),3,5.0
+20147,KS,0.0,12.32,12.87,Midwest Energy Inc - (KS),3,4.4
+20149,KS,0.0,14.39,14.72,"Evergy Kansas Central, Inc",6,2.2
+20151,KS,0.0,12.76,13.33,Midwest Energy Inc - (KS),5,4.5
+20153,KS,0.0,12.32,12.87,Midwest Energy Inc - (KS),3,4.4
+20155,KS,0.0,14.18,14.47,"Evergy Kansas Central, Inc",9,2.1
+20157,KS,0.0,14.29,14.79,Prairie Land Electric Coop Inc,3,3.5
+20159,KS,0.0,14.06,14.35,"Evergy Kansas Central, Inc",5,2.1
+20161,KS,0.0,14.29,14.56,"Evergy Kansas Central, Inc",3,1.9
+20163,KS,0.0,12.54,13.07,Midwest Energy Inc - (KS),5,4.2
+20165,KS,0.0,11.89,12.43,Midwest Energy Inc - (KS),4,4.5
+20167,KS,0.0,11.89,12.43,Midwest Energy Inc - (KS),6,4.5
+20169,KS,0.0,14.06,14.35,"Evergy Kansas Central, Inc",5,2.1
+20171,KS,0.0,12.46,13.22,Midwest Energy Inc - (KS),3,6.1
+20173,KS,0.0,14.25,14.54,"Evergy Kansas South, Inc",6,2.0
+20175,KS,0.0,15.23,16.15,Southern Pioneer Electric Company,4,6.1
+20177,KS,0.0,14.39,14.72,"Evergy Kansas Central, Inc",2,2.2
+20179,KS,0.0,12.54,13.07,Midwest Energy Inc - (KS),3,4.2
+20181,KS,0.0,12.32,12.87,Midwest Energy Inc - (KS),3,4.4
+20183,KS,0.0,14.29,14.79,Prairie Land Electric Coop Inc,2,3.5
+20185,KS,0.0,11.44,12.01,Midwest Energy Inc - (KS),6,5.0
+20187,KS,0.0,11.19,11.85,"Pioneer Electric Coop, Inc - (KS)",2,5.9
+20189,KS,0.0,14.12,15.7,"Pioneer Electric Coop, Inc - (KS)",3,11.1
+20191,KS,0.0,14.25,14.54,"Evergy Kansas South, Inc",6,2.0
+20193,KS,0.0,12.32,12.87,Midwest Energy Inc - (KS),3,4.4
+20195,KS,0.0,11.89,12.43,Midwest Energy Inc - (KS),2,4.5
+20197,KS,0.0,14.39,14.72,"Evergy Kansas Central, Inc",5,2.2
+20199,KS,0.0,12.46,13.22,Midwest Energy Inc - (KS),3,6.1
+20201,KS,0.0,14.29,14.56,"Evergy Kansas Central, Inc",6,1.9
+20203,KS,0.0,13.97,15.01,"Wheatland Electric Coop, Inc",1,7.5
+20205,KS,0.0,14.27,14.55,"Evergy Kansas Central, Inc",5,1.9
+20207,KS,0.0,14.27,14.55,"Evergy Kansas Central, Inc",4,1.9
+20209,KS,0.0,13.95,14.08,"Evergy Kansas Central, Inc",3,0.9
+21001,KY,0.153,12.1,12.23,Kentucky Utilities Co,5,1.1
+21003,KY,0.0,12.52,13.13,Tri-County Elec Member Corp (TN),1,4.9
+21005,KY,0.227,11.85,11.94,Kentucky Utilities Co,4,0.8
+21007,KY,0.0,12.04,12.18,Kentucky Utilities Co,2,1.2
+21009,KY,0.044,11.96,12.1,Kentucky Utilities Co,5,1.2
+21011,KY,0.0,11.98,12.03,Kentucky Utilities Co,3,0.4
+21013,KY,0.047,11.9,11.95,Kentucky Utilities Co,2,0.5
+21015,KY,0.684,13.16,13.46,Duke Energy Kentucky,2,2.3
+21017,KY,0.114,11.97,12.05,Kentucky Utilities Co,4,0.7
+21019,KY,1.0,15.07,15.95,Kentucky Power Co,1,5.9
+21021,KY,0.056,11.95,12.0,Kentucky Utilities Co,2,0.4
+21023,KY,0.115,11.95,12.03,Kentucky Utilities Co,3,0.6
+21025,KY,0.945,14.56,15.54,Kentucky Power Co,4,6.8
+21027,KY,0.322,14.26,14.89,Kenergy Corp,3,4.5
+21029,KY,0.097,12.02,12.09,Kentucky Utilities Co,4,0.6
+21031,KY,0.0,12.45,13.14,Warren Rural Elec Coop Corp,2,5.5
+21033,KY,0.0,12.16,12.31,Kentucky Utilities Co,3,1.2
+21035,KY,0.0,13.43,14.18,West Kentucky Rural E C C,2,5.7
+21037,KY,0.214,12.26,12.38,Kentucky Utilities Co,3,1.0
+21039,KY,0.0,12.13,12.32,Kentucky Utilities Co,5,1.5
+21041,KY,0.032,11.98,12.05,Kentucky Utilities Co,3,0.6
+21043,KY,0.9,15.17,15.96,Kentucky Power Co,3,5.2
+21045,KY,0.162,12.12,12.23,Kentucky Utilities Co,4,0.9
+21047,KY,0.0,11.97,12.08,Kentucky Utilities Co,3,1.0
+21049,KY,0.0,11.92,11.98,Kentucky Utilities Co,2,0.4
+21051,KY,0.308,12.66,12.96,Kentucky Utilities Co,4,2.4
+21053,KY,0.76,12.82,13.45,South Kentucky Rural E C C,2,4.9
+21055,KY,0.0,12.16,12.31,Kentucky Utilities Co,2,1.2
+21057,KY,0.589,12.92,13.43,South Kentucky Rural E C C,3,3.9
+21059,KY,0.0,12.22,12.36,Kentucky Utilities Co,3,1.2
+21061,KY,0.046,11.92,12.04,Kentucky Utilities Co,3,1.0
+21063,KY,0.91,15.03,15.88,Kentucky Power Co,3,5.6
+21065,KY,0.188,12.11,12.27,Kentucky Utilities Co,4,1.4
+21067,KY,0.114,11.97,12.05,Kentucky Utilities Co,3,0.7
+21069,KY,0.0,11.91,11.95,Kentucky Utilities Co,2,0.4
+21071,KY,0.919,14.96,15.86,Kentucky Power Co,2,6.0
+21073,KY,0.144,11.92,12.02,Kentucky Utilities Co,4,0.8
+21075,KY,0.0,11.86,11.92,Kentucky Utilities Co,4,0.5
+21077,KY,0.214,12.26,12.38,Kentucky Utilities Co,3,1.0
+21079,KY,0.234,12.13,12.29,Kentucky Utilities Co,4,1.3
+21081,KY,0.266,12.31,12.48,Kentucky Utilities Co,6,1.4
+21083,KY,0.0,14.28,15.47,West Kentucky Rural E C C,4,8.4
+21085,KY,0.102,12.1,12.24,Kentucky Utilities Co,5,1.1
+21087,KY,0.114,12.05,12.08,Kentucky Utilities Co,4,0.2
+21089,KY,0.9,15.17,15.96,Kentucky Power Co,2,5.2
+21091,KY,0.0,14.82,15.9,Kenergy Corp,2,7.3
+21093,KY,0.066,12.19,12.29,Kentucky Utilities Co,5,0.8
+21095,KY,0.045,11.92,12.0,Kentucky Utilities Co,4,0.7
+21097,KY,0.12,11.9,11.98,Kentucky Utilities Co,2,0.6
+21099,KY,0.114,12.05,12.08,Kentucky Utilities Co,4,0.2
+21101,KY,0.0,12.13,12.28,Kentucky Utilities Co,3,1.2
+21103,KY,0.086,12.09,12.2,Kentucky Utilities Co,4,1.0
+21105,KY,0.0,11.96,12.06,Kentucky Utilities Co,3,0.8
+21107,KY,0.0,12.17,12.34,Kentucky Utilities Co,4,1.4
+21109,KY,1.0,12.92,13.57,Blue Grass Energy Coop Corp,2,5.0
+21111,KY,0.155,12.15,12.31,Louisville Gas & Electric Co,3,1.3
+21113,KY,0.12,11.9,11.98,Kentucky Utilities Co,3,0.6
+21115,KY,0.919,14.96,15.86,Kentucky Power Co,2,6.0
+21117,KY,0.684,13.16,13.46,Duke Energy Kentucky,2,2.3
+21119,KY,0.919,14.96,15.86,Kentucky Power Co,2,6.0
+21121,KY,0.047,11.9,11.95,Kentucky Utilities Co,4,0.5
+21123,KY,0.239,11.97,11.99,Kentucky Utilities Co,5,0.2
+21125,KY,0.232,12.16,12.36,Kentucky Utilities Co,4,1.7
+21127,KY,0.834,15.06,15.87,Kentucky Power Co,3,5.4
+21129,KY,0.128,12.08,12.28,Kentucky Utilities Co,3,1.6
+21131,KY,1.0,14.48,15.34,Kentucky Power Co,3,6.0
+21133,KY,1.0,14.74,15.53,Kentucky Power Co,2,5.3
+21135,KY,0.773,14.87,15.54,Kentucky Power Co,4,4.5
+21137,KY,0.238,12.2,12.4,Kentucky Utilities Co,4,1.6
+21139,KY,0.0,12.44,12.73,Kentucky Utilities Co,5,2.4
+21141,KY,0.0,12.44,13.13,Warren Rural Elec Coop Corp,3,5.5
+21143,KY,0.0,12.16,12.31,Kentucky Utilities Co,2,1.2
+21145,KY,0.0,12.17,12.31,Kentucky Utilities Co,3,1.1
+21147,KY,0.162,12.02,12.15,Kentucky Utilities Co,3,1.0
+21149,KY,0.0,12.16,12.31,Kentucky Utilities Co,2,1.2
+21151,KY,0.222,12.16,12.32,Kentucky Utilities Co,6,1.3
+21153,KY,0.927,14.84,15.79,Kentucky Power Co,3,6.4
+21155,KY,0.145,11.91,11.96,Kentucky Utilities Co,4,0.4
+21157,KY,0.0,,,West Kentucky Rural E C C,4,
+21159,KY,0.919,14.96,15.86,Kentucky Power Co,2,6.0
+21161,KY,0.0,11.91,11.95,Kentucky Utilities Co,2,0.4
+21163,KY,0.081,12.48,12.64,Louisville Gas & Electric Co,3,1.3
+21165,KY,0.391,13.48,14.08,Clark Energy Coop Inc - (KY),2,4.5
+21167,KY,0.239,11.89,11.97,Kentucky Utilities Co,4,0.6
+21169,KY,0.356,12.99,13.18,Farmers Rural Electric Coop Corp - (KY),3,1.5
+21171,KY,0.549,12.83,13.08,Farmers Rural Electric Coop Corp - (KY),2,1.9
+21173,KY,0.0,11.92,11.98,Kentucky Utilities Co,2,0.4
+21175,KY,0.796,14.61,15.44,Kentucky Power Co,4,5.7
+21177,KY,0.0,12.24,12.43,Kentucky Utilities Co,3,1.6
+21179,KY,0.239,11.89,11.97,Kentucky Utilities Co,5,0.6
+21181,KY,0.115,11.95,12.03,Kentucky Utilities Co,3,0.6
+21183,KY,0.0,12.25,12.5,Kentucky Utilities Co,4,2.0
+21185,KY,0.02,12.07,12.18,Kentucky Utilities Co,3,0.9
+21187,KY,0.032,11.98,12.05,Kentucky Utilities Co,3,0.6
+21189,KY,1.0,14.68,15.62,Kentucky Power Co,2,6.4
+21191,KY,0.281,12.26,12.4,Kentucky Utilities Co,5,1.1
+21193,KY,1.0,15.07,15.95,Kentucky Power Co,1,5.9
+21195,KY,1.0,15.07,15.95,Kentucky Power Co,1,5.9
+21197,KY,0.653,13.52,14.27,Jackson Energy Coop Corp - (KY),2,5.6
+21199,KY,0.238,12.2,12.4,Kentucky Utilities Co,4,1.6
+21201,KY,0.115,11.95,12.03,Kentucky Utilities Co,3,0.6
+21203,KY,0.238,12.2,12.4,Kentucky Utilities Co,4,1.6
+21205,KY,0.201,12.69,12.9,Kentucky Utilities Co,5,1.7
+21207,KY,0.12,12.04,12.16,Kentucky Utilities Co,3,1.0
+21209,KY,0.106,11.98,12.05,Kentucky Utilities Co,3,0.6
+21211,KY,0.134,12.01,12.12,Kentucky Utilities Co,6,0.9
+21213,KY,0.0,12.05,12.72,Warren Rural Elec Coop Corp,2,5.6
+21215,KY,0.136,12.02,12.13,Kentucky Utilities Co,5,0.9
+21217,KY,0.117,12.09,12.11,Kentucky Utilities Co,4,0.2
+21219,KY,0.0,13.16,13.86,Pennyrile Rural Electric Coop,1,5.3
+21221,KY,0.0,13.16,13.86,Pennyrile Rural Electric Coop,1,5.3
+21223,KY,0.02,12.07,12.18,Kentucky Utilities Co,3,0.9
+21225,KY,0.0,12.16,12.31,Kentucky Utilities Co,2,1.2
+21227,KY,0.22,12.1,12.62,Warren Rural Elec Coop Corp,3,4.3
+21229,KY,0.239,11.89,11.97,Kentucky Utilities Co,4,0.6
+21231,KY,1.0,12.92,13.55,South Kentucky Rural E C C,1,4.9
+21233,KY,0.0,12.16,12.31,Kentucky Utilities Co,3,1.2
+21235,KY,0.047,11.9,11.96,Kentucky Utilities Co,4,0.5
+21237,KY,1.0,13.7,14.87,Jackson Energy Coop Corp - (KY),2,8.5
+21239,KY,0.116,11.88,11.95,Kentucky Utilities Co,3,0.6
+22001,LA,0.0,11.34,12.32,Entergy Louisiana LLC,4,8.7
+22003,LA,0.0,11.42,12.43,Entergy Louisiana LLC,4,8.9
+22005,LA,0.0,11.14,12.07,Entergy Louisiana LLC,2,8.3
+22007,LA,0.0,11.35,12.39,Entergy Louisiana LLC,3,9.2
+22009,LA,0.0,11.34,12.32,Entergy Louisiana LLC,3,8.7
+22011,LA,0.0,11.4,12.42,Entergy Louisiana LLC,3,8.9
+22013,LA,0.0,11.51,12.27,Entergy Louisiana LLC,3,6.6
+22015,LA,0.0,11.48,12.25,Entergy Louisiana LLC,2,6.7
+22017,LA,0.0,13.28,13.7,Southwestern Electric Power Co,2,3.2
+22019,LA,0.0,11.42,12.43,Entergy Louisiana LLC,6,8.9
+22021,LA,0.0,11.08,11.92,Entergy Louisiana LLC,2,7.5
+22023,LA,0.0,11.13,11.89,Entergy Louisiana LLC,3,6.8
+22025,LA,0.0,11.34,12.4,Entergy Louisiana LLC,4,9.3
+22027,LA,0.0,11.1,11.93,Entergy Louisiana LLC,2,7.5
+22029,LA,0.0,11.08,11.92,Entergy Louisiana LLC,3,7.5
+22031,LA,0.0,12.77,14.0,Cleco Power LLC,3,9.7
+22033,LA,0.0,11.14,12.07,Entergy Louisiana LLC,2,8.3
+22035,LA,0.0,11.05,11.89,Entergy Louisiana LLC,2,7.6
+22037,LA,0.0,11.14,12.07,Entergy Louisiana LLC,2,8.3
+22039,LA,0.0,12.26,13.42,Cleco Power LLC,3,9.5
+22041,LA,0.0,11.08,11.91,Entergy Louisiana LLC,3,7.5
+22043,LA,0.0,11.65,12.61,Entergy Louisiana LLC,4,8.3
+22045,LA,0.0,11.34,12.32,Entergy Louisiana LLC,3,8.7
+22047,LA,0.0,11.07,11.92,Entergy Louisiana LLC,3,7.7
+22049,LA,0.0,11.05,11.9,Entergy Louisiana LLC,1,7.7
+22051,LA,0.0,11.05,11.9,Entergy Louisiana LLC,1,7.7
+22053,LA,0.0,11.42,12.43,Entergy Louisiana LLC,5,8.9
+22055,LA,0.0,11.05,11.85,Entergy Louisiana LLC,3,7.2
+22057,LA,0.0,11.1,11.91,Entergy Louisiana LLC,2,7.3
+22059,LA,0.0,11.34,12.4,Entergy Louisiana LLC,3,9.3
+22061,LA,0.0,11.04,11.87,Entergy Louisiana LLC,3,7.5
+22063,LA,0.0,11.14,12.07,Entergy Louisiana LLC,2,8.3
+22065,LA,0.0,11.05,11.89,Entergy Louisiana LLC,2,7.6
+22067,LA,0.0,11.05,11.89,Entergy Louisiana LLC,3,7.6
+22069,LA,0.0,11.62,12.59,Entergy Louisiana LLC,4,8.4
+22071,LA,0.0,11.38,12.11,Entergy Louisiana LLC,2,6.5
+22073,LA,0.0,11.1,11.93,Entergy Louisiana LLC,2,7.5
+22075,LA,0.0,11.05,11.9,Entergy Louisiana LLC,1,7.7
+22077,LA,0.0,11.07,11.92,Entergy Louisiana LLC,3,7.7
+22079,LA,0.0,11.41,12.4,Entergy Louisiana LLC,6,8.7
+22081,LA,0.0,11.63,12.6,Entergy Louisiana LLC,3,8.4
+22083,LA,0.0,11.05,11.89,Entergy Louisiana LLC,2,7.6
+22085,LA,0.0,11.63,12.6,Entergy Louisiana LLC,3,8.4
+22087,LA,0.0,11.38,12.11,Entergy Louisiana LLC,2,6.5
+22089,LA,0.0,11.05,11.9,Entergy Louisiana LLC,1,7.7
+22091,LA,0.0,11.14,12.07,Entergy Louisiana LLC,2,8.3
+22093,LA,0.0,11.05,11.9,Entergy Louisiana LLC,1,7.7
+22095,LA,0.0,11.05,11.9,Entergy Louisiana LLC,1,7.7
+22097,LA,0.0,11.34,12.32,Entergy Louisiana LLC,3,8.7
+22099,LA,0.0,11.37,12.32,Entergy Louisiana LLC,5,8.4
+22101,LA,0.0,12.4,14.13,Cleco Power LLC,3,14.0
+22103,LA,0.0,11.34,12.34,Entergy Louisiana LLC,3,8.8
+22105,LA,0.0,11.18,12.02,Entergy Louisiana LLC,3,7.6
+22107,LA,0.0,11.08,11.91,Entergy Louisiana LLC,3,7.5
+22109,LA,0.0,11.09,11.89,Entergy Louisiana LLC,3,7.2
+22111,LA,0.0,11.1,11.93,Entergy Louisiana LLC,2,7.5
+22113,LA,0.0,11.36,12.34,Entergy Louisiana LLC,8,8.7
+22115,LA,0.0,11.69,12.62,Entergy Louisiana LLC,4,8.0
+22117,LA,0.0,11.34,12.34,Entergy Louisiana LLC,3,8.8
+22119,LA,0.0,11.51,12.27,Entergy Louisiana LLC,4,6.6
+22121,LA,0.0,11.07,11.92,Entergy Louisiana LLC,2,7.7
+22123,LA,0.0,11.05,11.89,Entergy Louisiana LLC,2,7.6
+22125,LA,0.0,11.14,12.07,Entergy Louisiana LLC,2,8.3
+22127,LA,0.0,11.48,12.25,Entergy Louisiana LLC,3,6.7
+23001,ME,0.0,23.43,27.41,Central Maine Power Co,1,16.9
+23003,ME,0.0,26.89,28.98,Versant Power,4,7.8
+23005,ME,0.0,23.43,27.41,Central Maine Power Co,1,16.9
+23007,ME,0.0,23.43,27.41,Central Maine Power Co,1,16.9
+23009,ME,0.0,24.32,27.93,Central Maine Power Co,2,14.8
+23011,ME,0.0,23.43,27.41,Central Maine Power Co,1,16.9
+23013,ME,0.0,23.43,27.41,Central Maine Power Co,3,16.9
+23015,ME,0.0,23.43,27.41,Central Maine Power Co,1,16.9
+23017,ME,0.0,23.43,27.41,Central Maine Power Co,1,16.9
+23019,ME,0.0,24.21,27.8,Central Maine Power Co,3,14.8
+23021,ME,0.0,24.32,27.93,Central Maine Power Co,2,14.8
+23023,ME,0.0,23.43,27.41,Central Maine Power Co,1,16.9
+23025,ME,0.0,23.4,27.35,Central Maine Power Co,2,16.9
+23027,ME,0.0,24.32,27.93,Central Maine Power Co,2,14.8
+23029,ME,0.0,27.28,29.37,Versant Power,2,7.6
+23031,ME,0.0,23.43,27.41,Central Maine Power Co,2,16.9
+24001,MD,1.0,13.83,15.44,The Potomac Edison Company,1,11.6
+24003,MD,1.0,17.91,20.19,Baltimore Gas & Electric Co,1,12.7
+24009,MD,1.0,17.55,19.74,Baltimore Gas & Electric Co,2,12.5
+24011,MD,1.0,19.42,20.8,Delmarva Power,2,7.1
+24013,MD,1.0,17.19,19.36,Baltimore Gas & Electric Co,2,12.6
+24015,MD,1.0,19.42,20.8,Delmarva Power,2,7.1
+24017,MD,1.0,14.84,16.43,Southern Maryland Elec Coop Inc,1,10.7
+24019,MD,1.0,19.42,20.8,Delmarva Power,2,7.1
+24021,MD,1.0,13.83,15.44,The Potomac Edison Company,2,11.6
+24023,MD,1.0,13.83,15.44,The Potomac Edison Company,1,11.6
+24025,MD,1.0,18.22,20.4,Baltimore Gas & Electric Co,2,12.0
+24027,MD,1.0,17.19,19.36,Baltimore Gas & Electric Co,2,12.6
+24029,MD,1.0,19.42,20.8,Delmarva Power,2,7.1
+24031,MD,1.0,17.99,20.01,Baltimore Gas & Electric Co,3,11.3
+24033,MD,1.0,18.27,20.32,Baltimore Gas & Electric Co,3,11.2
+24035,MD,1.0,19.42,20.8,Delmarva Power,2,7.1
+24037,MD,1.0,14.84,16.43,Southern Maryland Elec Coop Inc,1,10.7
+24039,MD,1.0,19.41,20.8,Delmarva Power,3,7.1
+24041,MD,1.0,19.19,20.6,Delmarva Power,3,7.4
+24043,MD,1.0,13.5,15.21,The Potomac Edison Company,3,12.7
+24045,MD,1.0,19.42,20.8,Delmarva Power,2,7.1
+24047,MD,1.0,19.42,20.8,Delmarva Power,3,7.1
+24510,MD,1.0,17.91,20.19,Baltimore Gas & Electric Co,1,12.7
+25001,MA,0.0,31.72,27.47,NSTAR Electric Company,2,-13.4
+25003,MA,0.0,31.72,27.47,NSTAR Electric Company,3,-13.4
+25005,MA,0.0,31.45,27.25,NSTAR Electric Company,5,-13.3
+25007,MA,0.0,29.91,21.49,NSTAR Electric Company,1,-28.2
+25009,MA,0.0,33.12,33.21,Massachusetts Electric Co,10,0.3
+25011,MA,0.0,31.72,27.47,NSTAR Electric Company,2,-13.4
+25013,MA,0.0,31.4,27.25,NSTAR Electric Company,7,-13.2
+25015,MA,0.0,31.72,27.47,NSTAR Electric Company,4,-13.4
+25017,MA,0.0,31.52,27.39,NSTAR Electric Company,11,-13.1
+25019,MA,0.0,35.11,35.91,Nantucket Electric Co,1,2.3
+25021,MA,0.0,31.5,27.32,NSTAR Electric Company,6,-13.3
+25023,MA,0.0,31.63,27.4,NSTAR Electric Company,5,-13.4
+25025,MA,0.0,31.72,27.47,NSTAR Electric Company,3,-13.4
+25027,MA,0.0,33.5,33.5,Massachusetts Electric Co,11,-0.0
+26001,MI,0.0,19.13,20.71,Consumers Energy Co - (MI),3,8.2
+26003,MI,0.0,22.44,23.61,Upper Peninsula Power Company,3,5.2
+26005,MI,0.059,18.88,20.31,Consumers Energy Co - (MI),6,7.5
+26007,MI,0.0,19.93,22.36,Presque Isle Elec & Gas Coop,3,12.2
+26009,MI,0.0,19.11,20.64,Consumers Energy Co - (MI),3,8.0
+26011,MI,0.0,19.11,20.66,Consumers Energy Co - (MI),1,8.1
+26013,MI,0.0,22.21,23.52,Upper Peninsula Power Company,5,5.9
+26015,MI,0.0,19.1,20.61,Consumers Energy Co - (MI),4,7.9
+26017,MI,0.0,19.65,20.41,DTE Electric Company,3,3.8
+26019,MI,0.0,19.05,20.59,Consumers Energy Co - (MI),3,8.1
+26021,MI,1.0,17.6,17.67,Indiana Michigan Power Co,3,0.4
+26023,MI,0.0,19.67,20.42,DTE Electric Company,4,3.8
+26025,MI,0.0,19.11,20.66,Consumers Energy Co - (MI),2,8.1
+26027,MI,1.0,17.6,17.67,Indiana Michigan Power Co,4,0.4
+26029,MI,0.0,19.11,20.64,Consumers Energy Co - (MI),4,8.0
+26031,MI,0.0,19.15,20.7,Consumers Energy Co - (MI),4,8.1
+26033,MI,0.0,14.37,14.27,Cloverland Electric Co-op,1,-0.7
+26035,MI,0.0,19.1,20.61,Consumers Energy Co - (MI),3,7.9
+26037,MI,0.0,19.13,20.57,Consumers Energy Co - (MI),4,7.5
+26039,MI,0.0,19.11,20.64,Consumers Energy Co - (MI),3,8.0
+26041,MI,0.0,20.12,20.28,DTE Electric Company,7,0.8
+26043,MI,0.0,22.33,23.5,Upper Peninsula Power Company,4,5.2
+26045,MI,0.0,19.13,20.57,Consumers Energy Co - (MI),5,7.5
+26047,MI,0.0,19.15,20.7,Consumers Energy Co - (MI),6,8.1
+26049,MI,0.0,19.67,20.43,DTE Electric Company,2,3.8
+26051,MI,0.0,19.67,20.43,DTE Electric Company,2,3.8
+26053,MI,0.0,14.74,17.09,Upper Michigan Energy Resources Corp.,5,16.0
+26055,MI,0.0,19.02,20.53,Consumers Energy Co - (MI),5,7.9
+26057,MI,0.0,19.66,20.42,DTE Electric Company,4,3.8
+26059,MI,0.0,19.11,20.66,Consumers Energy Co - (MI),2,8.1
+26061,MI,0.0,22.35,23.66,Upper Peninsula Power Company,3,5.9
+26063,MI,0.0,20.13,20.25,DTE Electric Company,3,0.6
+26065,MI,0.0,19.67,20.4,DTE Electric Company,5,3.7
+26067,MI,0.0,19.09,20.63,Consumers Energy Co - (MI),4,8.0
+26069,MI,0.0,19.11,20.66,Consumers Energy Co - (MI),1,8.1
+26071,MI,0.0,22.28,23.58,Upper Peninsula Power Company,3,5.8
+26073,MI,0.0,19.66,20.42,DTE Electric Company,4,3.8
+26075,MI,0.0,19.09,20.63,Consumers Energy Co - (MI),2,8.0
+26077,MI,0.079,18.99,20.43,Consumers Energy Co - (MI),4,7.6
+26079,MI,0.0,19.06,20.57,Consumers Energy Co - (MI),4,7.9
+26081,MI,0.0,19.11,20.64,Consumers Energy Co - (MI),3,8.0
+26083,MI,0.0,27.64,27.98,Upper Peninsula Power Company,2,1.2
+26085,MI,0.0,19.11,20.64,Consumers Energy Co - (MI),3,8.0
+26087,MI,0.0,19.67,20.43,DTE Electric Company,2,3.8
+26089,MI,0.0,19.01,20.55,Consumers Energy Co - (MI),4,8.1
+26091,MI,0.008,19.68,20.42,DTE Electric Company,4,3.8
+26093,MI,0.0,19.67,20.43,DTE Electric Company,2,3.8
+26095,MI,0.0,14.37,14.27,Cloverland Electric Co-op,2,-0.7
+26097,MI,0.0,17.51,18.85,Cloverland Electric Co-op,2,7.7
+26099,MI,0.0,20.13,20.25,DTE Electric Company,1,0.6
+26101,MI,0.0,19.06,20.57,Consumers Energy Co - (MI),4,7.9
+26103,MI,0.0,21.66,22.59,Upper Peninsula Power Company,5,4.3
+26105,MI,0.0,19.11,20.64,Consumers Energy Co - (MI),3,8.0
+26107,MI,0.0,19.1,20.61,Consumers Energy Co - (MI),4,7.9
+26109,MI,0.0,22.44,23.61,Upper Peninsula Power Company,5,5.2
+26111,MI,0.0,19.67,20.43,DTE Electric Company,2,3.8
+26113,MI,0.0,19.11,20.64,Consumers Energy Co - (MI),3,8.0
+26115,MI,0.008,19.68,20.42,DTE Electric Company,3,3.8
+26117,MI,0.0,19.65,20.41,DTE Electric Company,5,3.9
+26119,MI,0.0,19.13,20.68,Consumers Energy Co - (MI),5,8.1
+26121,MI,0.0,19.11,20.64,Consumers Energy Co - (MI),3,8.0
+26123,MI,0.0,19.11,20.64,Consumers Energy Co - (MI),3,8.0
+26125,MI,0.0,19.67,20.43,DTE Electric Company,2,3.8
+26127,MI,0.0,19.11,20.64,Consumers Energy Co - (MI),4,8.0
+26129,MI,0.0,19.11,20.66,Consumers Energy Co - (MI),1,8.1
+26131,MI,0.0,21.69,22.96,Upper Peninsula Power Company,4,5.9
+26133,MI,0.0,19.1,20.61,Consumers Energy Co - (MI),4,7.9
+26135,MI,0.0,19.15,20.7,Consumers Energy Co - (MI),3,8.1
+26137,MI,0.0,19.15,20.7,Consumers Energy Co - (MI),4,8.1
+26139,MI,0.0,18.94,20.43,Consumers Energy Co - (MI),6,7.8
+26141,MI,0.0,19.68,20.45,DTE Electric Company,5,4.0
+26143,MI,0.0,19.11,20.66,Consumers Energy Co - (MI),1,8.1
+26145,MI,0.0,19.66,20.42,DTE Electric Company,3,3.8
+26147,MI,0.0,20.13,20.25,DTE Electric Company,1,0.6
+26149,MI,0.082,18.97,20.41,Consumers Energy Co - (MI),4,7.6
+26151,MI,0.0,20.13,20.25,DTE Electric Company,3,0.6
+26153,MI,0.0,22.07,22.2,Upper Peninsula Power Company,3,0.6
+26155,MI,0.0,19.67,20.43,DTE Electric Company,2,3.8
+26157,MI,0.0,19.67,20.43,DTE Electric Company,3,3.8
+26159,MI,0.079,18.99,20.43,Consumers Energy Co - (MI),5,7.6
+26161,MI,0.0,19.67,20.43,DTE Electric Company,4,3.8
+26163,MI,0.0,20.11,20.23,DTE Electric Company,2,0.6
+26165,MI,0.0,19.06,20.57,Consumers Energy Co - (MI),3,7.9
+27001,MN,0.0,16.49,16.85,"ALLETE, Inc.",5,2.2
+27003,MN,0.0,16.65,16.77,Northern States Power Co - Minnesota,3,0.8
+27005,MN,0.0,12.49,12.56,Otter Tail Power Co,7,0.5
+27007,MN,0.0,12.24,12.51,Otter Tail Power Co,6,2.2
+27009,MN,0.0,16.86,16.99,Northern States Power Co - Minnesota,3,0.8
+27011,MN,0.0,11.54,11.47,Otter Tail Power Co,4,-0.7
+27013,MN,0.0,16.84,16.96,Northern States Power Co - Minnesota,7,0.7
+27015,MN,0.0,16.97,17.07,Northern States Power Co - Minnesota,7,0.5
+27017,MN,0.0,16.27,16.54,"ALLETE, Inc.",3,1.6
+27019,MN,0.0,16.78,16.9,Northern States Power Co - Minnesota,5,0.7
+27021,MN,0.0,14.77,15.12,"ALLETE, Inc.",7,2.4
+27023,MN,0.0,,,Northern States Power Co - Minnesota,8,
+27025,MN,0.0,16.66,16.81,Northern States Power Co - Minnesota,3,0.9
+27027,MN,0.0,,,Northern States Power Co - Minnesota,9,
+27029,MN,0.0,12.68,12.9,Otter Tail Power Co,7,1.7
+27031,MN,0.0,15.66,15.86,"ALLETE, Inc.",3,1.3
+27033,MN,0.0,13.23,14.02,Federated Rural Electric Assn,8,6.0
+27035,MN,0.0,15.14,15.49,"ALLETE, Inc.",4,2.3
+27037,MN,0.0,16.65,16.88,Northern States Power Co - Minnesota,4,1.3
+27039,MN,0.0,16.94,17.04,Northern States Power Co - Minnesota,7,0.6
+27041,MN,0.0,16.58,16.68,Northern States Power Co - Minnesota,7,0.6
+27043,MN,0.0,16.89,17.01,Northern States Power Co - Minnesota,8,0.7
+27045,MN,0.0,16.16,16.49,People's Cooperative Services,10,2.1
+27047,MN,0.0,16.94,17.04,Northern States Power Co - Minnesota,4,0.6
+27049,MN,0.0,16.73,16.95,Northern States Power Co - Minnesota,6,1.3
+27051,MN,0.0,,,Otter Tail Power Co,6,
+27053,MN,0.0,16.49,16.64,Northern States Power Co - Minnesota,6,0.9
+27055,MN,0.0,16.98,17.07,Northern States Power Co - Minnesota,5,0.6
+27057,MN,0.0,15.34,15.61,"ALLETE, Inc.",5,1.8
+27059,MN,0.0,14.6,15.13,Connexus Energy,2,3.7
+27061,MN,0.0,16.07,16.42,"ALLETE, Inc.",7,2.2
+27063,MN,0.0,13.23,14.02,Federated Rural Electric Assn,6,6.0
+27065,MN,0.0,16.89,17.63,East Central Energy,2,4.4
+27067,MN,0.0,16.65,16.75,Northern States Power Co - Minnesota,9,0.6
+27069,MN,0.0,11.33,11.27,Otter Tail Power Co,2,-0.6
+27071,MN,0.0,16.07,16.42,"ALLETE, Inc.",5,2.2
+27073,MN,0.0,,,Northern States Power Co - Minnesota,6,
+27075,MN,0.0,16.27,16.54,"ALLETE, Inc.",5,1.6
+27077,MN,,,,,3,
+27079,MN,0.0,16.84,16.97,Northern States Power Co - Minnesota,8,0.7
+27081,MN,0.0,16.73,16.82,Northern States Power Co - Minnesota,7,0.5
+27083,MN,0.0,16.71,16.8,Northern States Power Co - Minnesota,7,0.5
+27085,MN,0.0,16.82,16.92,Northern States Power Co - Minnesota,7,0.6
+27087,MN,0.0,11.99,12.02,Otter Tail Power Co,3,0.2
+27089,MN,0.0,11.33,11.27,Otter Tail Power Co,8,-0.6
+27091,MN,0.0,13.23,14.02,Federated Rural Electric Assn,5,6.0
+27093,MN,0.0,16.86,16.97,Northern States Power Co - Minnesota,6,0.6
+27095,MN,0.0,14.81,15.3,Connexus Energy,4,3.3
+27097,MN,0.0,15.33,15.79,"ALLETE, Inc.",7,3.0
+27099,MN,0.0,16.93,17.03,Northern States Power Co - Minnesota,6,0.6
+27101,MN,0.0,16.94,17.04,Northern States Power Co - Minnesota,7,0.6
+27103,MN,0.0,16.95,17.06,Northern States Power Co - Minnesota,5,0.6
+27105,MN,0.0,16.93,17.03,Northern States Power Co - Minnesota,9,0.6
+27107,MN,0.0,16.76,16.85,Northern States Power Co - Minnesota,6,0.5
+27109,MN,0.0,16.99,17.11,Northern States Power Co - Minnesota,6,0.7
+27111,MN,0.0,,,"ALLETE, Inc.",8,
+27113,MN,0.0,11.33,11.27,Otter Tail Power Co,3,-0.6
+27115,MN,0.0,16.89,17.03,Northern States Power Co - Minnesota,5,0.8
+27117,MN,0.0,16.97,17.06,Northern States Power Co - Minnesota,4,0.6
+27119,MN,0.0,,,Northern States Power Co - Minnesota,11,
+27121,MN,0.0,16.67,16.76,Northern States Power Co - Minnesota,5,0.5
+27123,MN,0.0,16.65,16.78,Northern States Power Co - Minnesota,3,0.8
+27125,MN,0.0,11.33,11.27,Otter Tail Power Co,3,-0.6
+27127,MN,0.0,16.74,16.83,Northern States Power Co - Minnesota,9,0.5
+27129,MN,0.0,16.94,17.04,Northern States Power Co - Minnesota,8,0.6
+27131,MN,0.0,16.65,16.87,Northern States Power Co - Minnesota,5,1.4
+27133,MN,0.0,16.97,17.06,Northern States Power Co - Minnesota,4,0.6
+27135,MN,0.0,11.33,11.27,Otter Tail Power Co,5,-0.6
+27137,MN,0.0,16.27,16.54,"ALLETE, Inc.",12,1.6
+27139,MN,0.0,16.64,16.86,Northern States Power Co - Minnesota,5,1.3
+27141,MN,0.0,16.58,16.74,Northern States Power Co - Minnesota,6,1.0
+27143,MN,0.0,16.85,16.97,Northern States Power Co - Minnesota,9,0.7
+27145,MN,0.0,16.68,16.8,Northern States Power Co - Minnesota,9,0.7
+27147,MN,0.0,16.93,17.02,Northern States Power Co - Minnesota,5,0.6
+27149,MN,0.0,,,Otter Tail Power Co,5,
+27151,MN,0.0,,,Otter Tail Power Co,6,
+27153,MN,0.0,16.44,16.57,Northern States Power Co - Minnesota,9,0.8
+27155,MN,0.0,11.33,11.27,Otter Tail Power Co,2,-0.6
+27157,MN,0.0,16.98,17.07,Northern States Power Co - Minnesota,4,0.6
+27159,MN,0.0,15.11,15.3,"ALLETE, Inc.",5,1.2
+27161,MN,0.0,16.87,16.98,Northern States Power Co - Minnesota,5,0.6
+27163,MN,0.0,16.66,16.81,Northern States Power Co - Minnesota,4,0.9
+27165,MN,0.0,16.95,17.05,Northern States Power Co - Minnesota,6,0.6
+27167,MN,0.0,,,Northern States Power Co - Minnesota,6,
+27169,MN,0.0,16.97,17.07,Northern States Power Co - Minnesota,4,0.6
+27171,MN,0.0,16.85,16.96,Northern States Power Co - Minnesota,7,0.6
+27173,MN,0.0,,,Northern States Power Co - Minnesota,7,
+28001,MS,0.0,13.32,13.95,Entergy Mississippi LLC,2,4.7
+28003,MS,0.0,12.92,13.48,Alcorn County Elec Power Assn,1,4.3
+28005,MS,0.0,13.44,14.1,Entergy Mississippi LLC,3,4.9
+28007,MS,0.0,13.19,13.77,Entergy Mississippi LLC,5,4.4
+28009,MS,0.0,12.31,12.87,City of Holly Springs,2,4.5
+28011,MS,0.0,13.24,13.8,Entergy Mississippi LLC,3,4.2
+28013,MS,0.0,13.19,13.85,Entergy Mississippi LLC,3,5.0
+28015,MS,0.0,13.21,13.76,Entergy Mississippi LLC,3,4.2
+28017,MS,0.0,12.8,13.56,Natchez Trace Elec Power Assn,2,5.9
+28019,MS,0.0,13.21,13.79,Entergy Mississippi LLC,3,4.4
+28021,MS,0.0,13.32,13.95,Entergy Mississippi LLC,2,4.7
+28023,MS,0.0,14.27,15.33,Mississippi Power Co,3,7.4
+28025,MS,0.0,13.17,13.84,Entergy Mississippi LLC,3,5.1
+28027,MS,0.0,13.21,13.86,Entergy Mississippi LLC,3,4.9
+28029,MS,0.0,13.41,14.02,Entergy Mississippi LLC,3,4.5
+28031,MS,0.0,13.66,14.47,Entergy Mississippi LLC,6,5.9
+28033,MS,0.0,13.16,13.83,Entergy Mississippi LLC,3,5.0
+28035,MS,0.0,14.21,15.2,Mississippi Power Co,4,7.0
+28037,MS,0.0,13.44,14.1,Entergy Mississippi LLC,3,4.9
+28039,MS,0.0,14.17,15.12,Mississippi Power Co,3,6.7
+28041,MS,0.0,14.15,15.01,Mississippi Power Co,2,6.1
+28043,MS,0.0,13.24,13.8,Entergy Mississippi LLC,2,4.2
+28045,MS,0.0,14.24,15.11,Mississippi Power Co,2,6.1
+28047,MS,0.0,14.06,14.74,Mississippi Power Co,3,4.9
+28049,MS,0.0,13.32,13.95,Entergy Mississippi LLC,2,4.7
+28051,MS,0.0,13.31,13.86,Entergy Mississippi LLC,4,4.1
+28053,MS,0.0,13.31,13.86,Entergy Mississippi LLC,4,4.1
+28055,MS,0.0,13.29,13.92,Entergy Mississippi LLC,3,4.8
+28057,MS,0.0,12.23,13.03,Tombigbee Electric Power Assn,1,6.6
+28059,MS,0.0,14.17,15.12,Mississippi Power Co,3,6.7
+28061,MS,0.0,14.21,15.12,Mississippi Power Co,4,6.4
+28063,MS,0.0,13.32,13.95,Entergy Mississippi LLC,2,4.7
+28065,MS,0.0,13.68,14.5,Entergy Mississippi LLC,4,6.0
+28067,MS,0.0,14.27,15.34,Mississippi Power Co,2,7.5
+28069,MS,0.0,14.26,14.94,East Mississippi Elec Pwr Assn,1,4.8
+28071,MS,0.0,12.75,13.43,North East Mississippi EPA,3,5.3
+28073,MS,0.0,14.42,15.66,Mississippi Power Co,2,8.6
+28075,MS,0.0,14.46,15.65,Mississippi Power Co,2,8.2
+28077,MS,0.0,13.52,14.24,Entergy Mississippi LLC,4,5.3
+28079,MS,0.0,13.51,14.32,Entergy Mississippi LLC,3,6.0
+28081,MS,0.0,11.75,12.53,Tombigbee Electric Power Assn,3,6.6
+28083,MS,0.0,13.21,13.76,Entergy Mississippi LLC,5,4.2
+28085,MS,0.0,13.44,14.1,Entergy Mississippi LLC,3,4.9
+28087,MS,0.0,12.69,13.47,4-County Electric Power Assn,3,6.1
+28089,MS,0.0,13.21,13.86,Entergy Mississippi LLC,2,4.9
+28091,MS,0.0,14.42,15.66,Mississippi Power Co,2,8.6
+28093,MS,0.0,12.79,13.53,Northcentral Mississippi E P A,4,5.8
+28095,MS,0.0,12.73,13.5,4-County Electric Power Assn,4,6.0
+28097,MS,0.0,13.24,13.8,Entergy Mississippi LLC,2,4.2
+28099,MS,0.0,14.42,15.6,Mississippi Power Co,3,8.2
+28101,MS,0.0,14.09,15.04,Mississippi Power Co,4,6.8
+28103,MS,0.0,13.14,13.92,4-County Electric Power Assn,3,5.9
+28105,MS,0.0,12.69,13.46,4-County Electric Power Assn,2,6.0
+28107,MS,0.0,13.17,13.82,Entergy Mississippi LLC,2,4.9
+28109,MS,0.0,14.24,15.19,Mississippi Power Co,3,6.7
+28111,MS,0.0,14.08,14.97,Mississippi Power Co,4,6.3
+28113,MS,0.0,13.35,14.03,Entergy Mississippi LLC,2,5.1
+28115,MS,0.0,12.78,13.57,Tombigbee Electric Power Assn,3,6.2
+28117,MS,0.0,12.07,12.81,Tombigbee Electric Power Assn,3,6.1
+28119,MS,0.0,13.21,13.86,Entergy Mississippi LLC,2,4.9
+28121,MS,0.0,13.26,13.89,Entergy Mississippi LLC,3,4.8
+28123,MS,0.0,13.56,14.33,Entergy Mississippi LLC,4,5.7
+28125,MS,0.0,13.29,13.92,Entergy Mississippi LLC,3,4.8
+28127,MS,0.0,13.33,13.95,Entergy Mississippi LLC,2,4.7
+28129,MS,0.0,13.63,14.4,Entergy Mississippi LLC,3,5.7
+28131,MS,0.0,14.17,15.12,Mississippi Power Co,3,6.7
+28133,MS,0.0,13.24,13.8,Entergy Mississippi LLC,4,4.2
+28135,MS,0.0,13.2,13.76,Entergy Mississippi LLC,4,4.3
+28137,MS,0.0,13.1,13.75,Entergy Mississippi LLC,3,5.0
+28139,MS,0.0,12.82,13.64,Tippah Electric Power Assn,2,6.4
+28141,MS,0.0,12.75,13.33,Tishomingo County E P A,1,4.6
+28143,MS,0.0,13.21,13.86,Entergy Mississippi LLC,2,4.9
+28145,MS,0.0,13.16,13.97,North East Mississippi EPA,2,6.1
+28147,MS,0.0,13.45,14.2,Entergy Mississippi LLC,3,5.6
+28149,MS,0.0,13.29,13.92,Entergy Mississippi LLC,3,4.8
+28151,MS,0.0,13.24,13.8,Entergy Mississippi LLC,4,4.2
+28153,MS,0.0,14.06,14.86,Mississippi Power Co,4,5.7
+28155,MS,0.0,13.2,13.78,Entergy Mississippi LLC,4,4.4
+28157,MS,0.0,13.32,13.95,Entergy Mississippi LLC,2,4.7
+28159,MS,0.0,13.59,14.26,East Mississippi Elec Pwr Assn,2,4.9
+28161,MS,0.0,13.17,13.81,Entergy Mississippi LLC,3,4.9
+28163,MS,0.0,13.29,13.92,Entergy Mississippi LLC,3,4.8
+29001,MO,0.0,12.58,13.29,Union Electric Co - (MO),4,5.6
+29003,MO,0.0,12.55,12.1,Evergy Missouri West,2,-3.6
+29005,MO,0.0,12.55,12.1,Evergy Missouri West,4,-3.6
+29007,MO,0.0,12.63,13.31,Union Electric Co - (MO),6,5.4
+29009,MO,0.0,14.47,14.69,Empire District Electric Co,6,1.5
+29011,MO,0.0,13.33,12.95,Evergy Missouri West,7,-2.8
+29013,MO,0.0,13.13,12.87,Evergy Missouri West,4,-1.9
+29015,MO,0.0,12.75,12.46,Evergy Missouri West,6,-2.3
+29017,MO,0.0,12.6,13.29,Union Electric Co - (MO),5,5.4
+29019,MO,0.0,12.68,13.4,Union Electric Co - (MO),7,5.7
+29021,MO,0.0,12.54,12.16,Evergy Missouri West,4,-3.1
+29023,MO,0.0,12.53,13.22,Union Electric Co - (MO),4,5.5
+29025,MO,0.0,12.57,13.26,Union Electric Co - (MO),3,5.5
+29027,MO,0.0,12.63,13.31,Union Electric Co - (MO),5,5.4
+29029,MO,0.0,12.58,13.25,Union Electric Co - (MO),6,5.3
+29031,MO,0.0,12.63,13.32,Union Electric Co - (MO),5,5.4
+29033,MO,0.0,13.11,12.84,Evergy Missouri West,4,-2.1
+29035,MO,0.0,11.66,12.28,Ozark Border Electric Coop,1,5.4
+29037,MO,0.0,13.11,12.88,Evergy Missouri West,5,-1.8
+29039,MO,0.0,13.21,12.9,Evergy Missouri West,6,-2.4
+29041,MO,0.0,12.81,13.36,Union Electric Co - (MO),6,4.2
+29043,MO,0.0,14.36,14.65,Empire District Electric Co,5,2.0
+29045,MO,0.0,12.56,13.26,Union Electric Co - (MO),4,5.6
+29047,MO,0.0,12.75,13.11,Union Electric Co - (MO),4,2.8
+29049,MO,0.0,12.57,13.01,Union Electric Co - (MO),6,3.6
+29051,MO,0.0,12.63,13.31,Union Electric Co - (MO),3,5.3
+29053,MO,0.0,12.64,13.31,Union Electric Co - (MO),2,5.3
+29055,MO,0.0,12.58,13.26,Union Electric Co - (MO),6,5.4
+29057,MO,0.0,13.27,13.06,Evergy Missouri West,7,-1.5
+29059,MO,0.0,13.61,13.65,Empire District Electric Co,4,0.3
+29061,MO,0.0,12.57,13.01,Union Electric Co - (MO),6,3.6
+29063,MO,0.0,12.57,13.01,Union Electric Co - (MO),6,3.6
+29065,MO,0.0,12.88,13.26,Intercounty Electric Coop Assn - (MO),4,2.9
+29067,MO,0.0,12.84,13.61,White River Valley El Coop Inc,5,5.9
+29069,MO,0.0,12.54,13.24,Union Electric Co - (MO),5,5.6
+29071,MO,0.0,12.56,13.26,Union Electric Co - (MO),4,5.5
+29073,MO,0.0,12.58,13.25,Union Electric Co - (MO),5,5.4
+29075,MO,0.0,12.56,13.01,Union Electric Co - (MO),6,3.6
+29077,MO,0.0,13.18,13.34,Empire District Electric Co,5,1.2
+29079,MO,0.0,12.55,12.1,Evergy Missouri West,3,-3.6
+29081,MO,0.0,12.58,12.16,Evergy Missouri West,6,-3.4
+29083,MO,0.0,12.62,12.24,Evergy Missouri West,3,-3.1
+29085,MO,0.0,14.31,14.22,Empire District Electric Co,3,-0.6
+29087,MO,0.0,12.55,12.1,Evergy Missouri West,3,-3.6
+29089,MO,0.0,12.81,13.34,Union Electric Co - (MO),5,4.2
+29091,MO,0.0,12.54,13.12,"Howell-Oregon Elec Coop, Inc",4,4.6
+29093,MO,0.0,12.57,13.27,Union Electric Co - (MO),2,5.6
+29095,MO,0.0,13.3,13.13,Evergy Missouri West,4,-1.3
+29097,MO,0.0,14.58,14.76,Empire District Electric Co,5,1.2
+29099,MO,0.0,12.63,13.31,Union Electric Co - (MO),3,5.4
+29101,MO,0.0,13.11,12.88,Evergy Missouri West,4,-1.8
+29103,MO,0.0,12.58,13.29,Union Electric Co - (MO),4,5.6
+29105,MO,0.0,11.45,11.86,"Southwest Electric Coop, Inc",5,3.6
+29107,MO,0.0,13.08,12.82,Evergy Missouri West,6,-2.0
+29109,MO,0.0,14.58,14.74,Empire District Electric Co,5,1.1
+29111,MO,0.0,12.56,13.26,Union Electric Co - (MO),2,5.6
+29113,MO,0.0,12.47,13.15,Union Electric Co - (MO),3,5.4
+29115,MO,0.0,12.59,13.29,Union Electric Co - (MO),8,5.6
+29117,MO,0.0,12.75,13.11,Union Electric Co - (MO),6,2.8
+29119,MO,0.0,14.57,14.55,Empire District Electric Co,4,-0.1
+29121,MO,0.0,12.58,13.29,Union Electric Co - (MO),5,5.6
+29123,MO,0.0,12.57,13.27,Union Electric Co - (MO),3,5.6
+29125,MO,0.0,12.57,13.25,Union Electric Co - (MO),4,5.4
+29127,MO,0.0,12.57,13.27,Union Electric Co - (MO),7,5.6
+29129,MO,0.0,12.55,12.1,Evergy Missouri West,2,-3.6
+29131,MO,0.0,12.63,13.31,Union Electric Co - (MO),4,5.4
+29133,MO,0.0,12.56,13.27,Union Electric Co - (MO),2,5.6
+29135,MO,0.0,12.63,13.31,Union Electric Co - (MO),4,5.3
+29137,MO,0.0,12.61,13.3,Union Electric Co - (MO),8,5.4
+29139,MO,0.0,12.51,13.19,Union Electric Co - (MO),4,5.4
+29141,MO,0.0,12.64,13.31,Union Electric Co - (MO),2,5.3
+29143,MO,0.0,12.52,13.22,Union Electric Co - (MO),6,5.6
+29145,MO,0.0,13.52,14.8,Ozark Electric Coop Inc - (MO),2,9.5
+29147,MO,0.0,12.55,12.1,Evergy Missouri West,3,-3.6
+29149,MO,0.0,12.02,12.63,Ozark Border Electric Coop,4,5.0
+29151,MO,0.0,12.56,13.26,Union Electric Co - (MO),2,5.6
+29153,MO,0.0,13.65,14.6,White River Valley El Coop Inc,2,6.9
+29155,MO,0.0,12.56,13.26,Union Electric Co - (MO),2,5.6
+29157,MO,0.0,12.62,13.31,Union Electric Co - (MO),2,5.4
+29159,MO,0.0,12.79,13.14,Union Electric Co - (MO),6,2.7
+29161,MO,0.0,12.56,13.24,Union Electric Co - (MO),7,5.4
+29163,MO,0.0,12.47,13.15,Union Electric Co - (MO),4,5.4
+29165,MO,0.0,13.08,12.82,Evergy Missouri West,4,-1.9
+29167,MO,0.0,14.28,14.43,Empire District Electric Co,4,1.1
+29169,MO,0.0,12.55,13.23,Union Electric Co - (MO),7,5.5
+29171,MO,,,,,4,
+29173,MO,0.0,12.57,13.27,Union Electric Co - (MO),6,5.6
+29175,MO,0.0,12.82,13.36,Union Electric Co - (MO),5,4.2
+29177,MO,0.0,12.57,13.01,Union Electric Co - (MO),4,3.6
+29179,MO,0.0,12.54,13.24,Union Electric Co - (MO),3,5.6
+29181,MO,0.0,11.66,12.29,Ozark Border Electric Coop,2,5.4
+29183,MO,0.0,12.47,13.14,Union Electric Co - (MO),2,5.4
+29185,MO,0.0,13.24,12.96,Evergy Missouri West,6,-2.1
+29186,MO,0.0,12.62,13.31,Union Electric Co - (MO),2,5.4
+29187,MO,0.0,12.61,13.32,Union Electric Co - (MO),3,5.6
+29195,MO,0.0,12.85,13.37,Union Electric Co - (MO),6,4.1
+29197,MO,0.0,12.56,13.26,Union Electric Co - (MO),2,5.6
+29199,MO,0.0,12.56,13.26,Union Electric Co - (MO),4,5.6
+29201,MO,0.0,12.55,13.25,Union Electric Co - (MO),3,5.6
+29203,MO,0.0,12.45,12.94,Ozark Border Electric Coop,5,3.9
+29205,MO,0.0,14.42,15.24,Macon Electric Coop,5,5.7
+29207,MO,0.0,12.54,13.24,Union Electric Co - (MO),3,5.6
+29209,MO,0.0,14.62,14.96,Empire District Electric Co,5,2.3
+29211,MO,0.0,12.58,13.29,Union Electric Co - (MO),6,5.6
+29213,MO,0.0,14.48,14.67,Empire District Electric Co,4,1.3
+29215,MO,0.0,12.81,13.07,Intercounty Electric Coop Assn - (MO),5,2.1
+29217,MO,0.0,12.62,12.24,Evergy Missouri West,4,-3.1
+29219,MO,0.0,12.51,13.18,Union Electric Co - (MO),3,5.4
+29221,MO,0.0,12.57,13.26,Union Electric Co - (MO),2,5.5
+29223,MO,0.0,12.11,12.81,Ozark Border Electric Coop,2,5.8
+29225,MO,0.0,11.54,11.96,"Southwest Electric Coop, Inc",5,3.7
+29227,MO,0.0,12.55,12.1,Evergy Missouri West,2,-3.6
+29229,MO,0.0,11.84,12.16,"Laclede Electric Coop, Inc",5,2.7
+29510,MO,0.0,12.58,13.28,Union Electric Co - (MO),2,5.5
+30001,MT,0.0,14.23,14.42,NorthWestern Energy LLC - (MT),2,1.4
+30003,MT,0.0,,,NorthWestern Energy LLC - (MT),8,
+30005,MT,0.0,,,NorthWestern Energy LLC - (MT),5,
+30007,MT,0.0,14.23,14.42,NorthWestern Energy LLC - (MT),2,1.4
+30009,MT,0.0,,,NorthWestern Energy LLC - (MT),6,
+30011,MT,0.0,6.96,6.99,"Black Hills Power, Inc.",4,0.5
+30013,MT,0.0,,,NorthWestern Energy LLC - (MT),4,
+30015,MT,0.0,,,NorthWestern Energy LLC - (MT),5,
+30017,MT,0.0,,,Montana-Dakota Utilities Co,6,
+30019,MT,0.0,12.89,12.33,Montana-Dakota Utilities Co,3,-4.4
+30021,MT,0.0,,,Montana-Dakota Utilities Co,6,
+30023,MT,0.0,14.23,14.42,NorthWestern Energy LLC - (MT),2,1.4
+30025,MT,0.0,,,Montana-Dakota Utilities Co,5,
+30027,MT,0.0,14.25,14.45,NorthWestern Energy LLC - (MT),3,1.4
+30029,MT,0.0,9.51,9.91,Flathead Electric Coop Inc,4,4.2
+30031,MT,0.0,14.22,14.41,NorthWestern Energy LLC - (MT),4,1.4
+30033,MT,,,,WAPA-- Western Area Power Administration,2,
+30035,MT,,,,,1,
+30037,MT,0.0,14.25,14.45,NorthWestern Energy LLC - (MT),2,1.4
+30039,MT,0.0,14.07,14.28,NorthWestern Energy LLC - (MT),2,1.5
+30041,MT,0.0,,,NorthWestern Energy LLC - (MT),3,
+30043,MT,0.0,14.23,14.42,NorthWestern Energy LLC - (MT),2,1.4
+30045,MT,0.0,14.25,14.45,NorthWestern Energy LLC - (MT),3,1.4
+30047,MT,0.0,9.67,10.07,Flathead Electric Coop Inc,3,4.2
+30049,MT,0.0,,,NorthWestern Energy LLC - (MT),4,
+30051,MT,0.0,,,NorthWestern Energy LLC - (MT),5,
+30053,MT,0.0,9.86,10.25,Flathead Electric Coop Inc,4,3.9
+30055,MT,0.0,,,Montana-Dakota Utilities Co,4,
+30057,MT,0.0,14.23,14.42,NorthWestern Energy LLC - (MT),2,1.4
+30059,MT,0.0,14.25,14.45,NorthWestern Energy LLC - (MT),4,1.4
+30061,MT,0.0,14.07,14.28,NorthWestern Energy LLC - (MT),2,1.5
+30063,MT,0.0,13.84,14.06,NorthWestern Energy LLC - (MT),4,1.6
+30065,MT,0.0,14.2,14.44,NorthWestern Energy LLC - (MT),3,1.7
+30067,MT,0.0,13.49,13.72,NorthWestern Energy LLC - (MT),3,1.7
+30069,MT,0.0,15.52,15.91,"Fergus Electric Coop, Inc",2,2.6
+30071,MT,0.0,,,NorthWestern Energy LLC - (MT),4,
+30073,MT,0.0,,,NorthWestern Energy LLC - (MT),5,
+30075,MT,0.0,11.52,11.94,Powder River Energy Corp,4,3.6
+30077,MT,0.0,14.07,14.28,NorthWestern Energy LLC - (MT),2,1.5
+30079,MT,0.0,,,Montana-Dakota Utilities Co,4,
+30081,MT,0.0,14.07,14.28,NorthWestern Energy LLC - (MT),3,1.5
+30083,MT,0.0,,,Montana-Dakota Utilities Co,5,
+30085,MT,0.0,,,Montana-Dakota Utilities Co,6,
+30087,MT,0.0,,,NorthWestern Energy LLC - (MT),6,
+30089,MT,0.0,13.3,13.54,NorthWestern Energy LLC - (MT),5,1.8
+30091,MT,0.0,12.89,12.33,Montana-Dakota Utilities Co,2,-4.4
+30093,MT,0.0,14.23,14.42,NorthWestern Energy LLC - (MT),2,1.4
+30095,MT,0.0,14.2,14.44,NorthWestern Energy LLC - (MT),4,1.7
+30097,MT,0.0,14.25,14.45,NorthWestern Energy LLC - (MT),4,1.4
+30099,MT,0.0,,,NorthWestern Energy LLC - (MT),3,
+30101,MT,,,,WAPA-- Western Area Power Administration,4,
+30103,MT,0.0,,,Yellowstone Valley Elec Co-op,4,
+30105,MT,0.0,,,NorthWestern Energy LLC - (MT),4,
+30107,MT,0.0,14.25,14.45,NorthWestern Energy LLC - (MT),2,1.4
+30109,MT,0.0,,,Montana-Dakota Utilities Co,4,
+30111,MT,0.0,,,NorthWestern Energy LLC - (MT),5,
+31001,NE,0.0,10.05,10.18,Southern Public Power District,3,1.3
+31003,NE,0.0,,,Nebraska Public Power District,5,
+31005,NE,,,,,2,
+31007,NE,0.0,,,"High West Energy, Inc",6,
+31009,NE,0.0,12.71,13.09,Custer Public Power District,1,3.0
+31011,NE,0.0,,,Loup River Public Power Dist,4,
+31013,NE,0.0,,,Nebraska Public Power District,7,
+31015,NE,0.0,,,Nebraska Public Power District,4,
+31017,NE,0.0,10.75,11.08,Nebraska Public Power District,3,3.0
+31019,NE,0.0,10.64,10.83,Nebraska Public Power District,4,1.9
+31021,NE,0.0,12.07,12.89,Omaha Public Power District,6,6.8
+31023,NE,0.0,11.1,11.64,Butler Public Power District - (NE),4,4.8
+31025,NE,0.0,12.07,12.89,Omaha Public Power District,3,6.8
+31027,NE,0.0,,,Nebraska Public Power District,5,
+31029,NE,0.0,11.57,11.88,Midwest Electric Member Corp - (NE),5,2.7
+31031,NE,0.0,10.75,11.08,Nebraska Public Power District,8,3.0
+31033,NE,0.0,,,"High West Energy, Inc",4,
+31035,NE,0.0,10.01,10.16,Southern Public Power District,5,1.5
+31037,NE,0.0,12.26,13.14,Omaha Public Power District,7,7.2
+31039,NE,0.0,,,Stanton County Public Pwr Dist,5,
+31041,NE,0.0,11.7,11.72,Dawson Power District,8,0.1
+31043,NE,0.0,,,Nebraska Public Power District,5,
+31045,NE,0.0,,,Nebraska Public Power District,4,
+31047,NE,0.0,10.58,10.58,Dawson Power District,6,0.0
+31049,NE,0.0,,,Nebraska Public Power District,5,
+31051,NE,0.0,9.13,9.31,Northeast Power,4,2.0
+31053,NE,0.0,12.34,13.25,Omaha Public Power District,6,7.3
+31055,NE,0.0,12.36,13.29,Omaha Public Power District,1,7.5
+31057,NE,0.0,11.18,11.76,Southwest Public Power Dist,4,5.2
+31059,NE,0.0,10.54,10.84,Nebraska Public Power District,5,2.8
+31061,NE,0.0,9.21,9.1,Southern Public Power District,4,-1.3
+31063,NE,0.0,11.26,11.22,Dawson Power District,5,-0.3
+31065,NE,,,,,5,
+31067,NE,0.0,10.42,10.66,Nebraska Public Power District,5,2.3
+31069,NE,0.0,10.63,10.95,Nebraska Public Power District,3,3.0
+31071,NE,0.0,12.71,13.09,Custer Public Power District,4,3.0
+31073,NE,0.0,10.34,10.23,Dawson Power District,4,-1.0
+31075,NE,0.0,12.71,13.09,Custer Public Power District,2,3.0
+31077,NE,0.0,,,Cornhusker Public Power Dist,5,
+31079,NE,0.0,10.5,10.57,Nebraska Public Power District,4,0.7
+31081,NE,0.0,10.33,10.56,Nebraska Public Power District,7,2.3
+31083,NE,0.0,9.21,9.1,Southern Public Power District,3,-1.3
+31085,NE,0.0,11.14,11.32,Midwest Electric Member Corp - (NE),3,1.6
+31087,NE,0.0,10.16,10.54,Southwest Public Power Dist,4,3.7
+31089,NE,0.0,,,Nebraska Public Power District,7,
+31091,NE,0.0,12.71,13.09,Custer Public Power District,3,3.0
+31093,NE,0.0,10.39,10.63,Nebraska Public Power District,4,2.3
+31095,NE,0.0,9.61,9.54,Norris Public Power District,4,-0.7
+31097,NE,0.0,12.07,12.89,Omaha Public Power District,5,6.8
+31099,NE,0.0,9.21,9.1,Southern Public Power District,3,-1.3
+31101,NE,0.0,,,Nebraska Public Power District,4,
+31103,NE,,,,,2,
+31105,NE,0.0,,,"High West Energy, Inc",3,
+31107,NE,0.0,10.47,10.8,Nebraska Public Power District,4,3.2
+31109,NE,0.0,11.71,12.39,Omaha Public Power District,5,5.8
+31111,NE,0.0,10.95,11.2,Nebraska Public Power District,6,2.3
+31113,NE,0.0,12.71,13.09,Custer Public Power District,1,3.0
+31115,NE,0.0,12.71,13.09,Custer Public Power District,3,3.0
+31117,NE,0.0,12.71,13.09,Custer Public Power District,2,3.0
+31119,NE,0.0,10.55,10.82,Nebraska Public Power District,6,2.6
+31121,NE,0.0,,,City of Grand Island - (NE),5,
+31123,NE,0.0,,,Nebraska Public Power District,9,
+31125,NE,0.0,,,Loup River Public Power Dist,5,
+31127,NE,0.0,12.07,12.89,Omaha Public Power District,4,6.8
+31129,NE,0.0,9.54,9.48,South Central Public Pwr Dist,3,-0.6
+31131,NE,0.0,12.07,12.89,Omaha Public Power District,5,6.8
+31133,NE,0.0,12.07,12.89,Omaha Public Power District,2,6.8
+31135,NE,0.0,10.71,11.02,Nebraska Public Power District,4,2.9
+31137,NE,0.0,9.21,9.1,Southern Public Power District,3,-1.3
+31139,NE,0.0,10.34,10.61,Nebraska Public Power District,7,2.6
+31141,NE,0.0,10.41,10.55,Loup River Public Power Dist,3,1.4
+31143,NE,,,,,3,
+31145,NE,0.0,10.62,10.94,Nebraska Public Power District,6,3.0
+31147,NE,0.0,12.07,12.89,Omaha Public Power District,4,6.8
+31149,NE,0.0,10.63,10.95,Nebraska Public Power District,2,3.0
+31151,NE,0.0,9.61,9.54,Norris Public Power District,4,-0.7
+31153,NE,0.0,12.36,13.29,Omaha Public Power District,1,7.5
+31155,NE,0.0,12.34,13.26,Omaha Public Power District,4,7.5
+31157,NE,0.0,,,Nebraska Public Power District,9,
+31159,NE,0.0,10.39,10.63,Nebraska Public Power District,4,2.3
+31161,NE,0.0,10.63,10.95,Nebraska Public Power District,3,3.0
+31163,NE,0.0,10.87,11.12,Nebraska Public Power District,4,2.3
+31165,NE,0.0,,,Nebraska Public Power District,9,
+31167,NE,0.0,9.58,9.43,Northeast Power,4,-1.5
+31169,NE,0.0,9.6,9.53,Norris Public Power District,7,-0.7
+31171,NE,0.0,12.71,13.09,Custer Public Power District,1,3.0
+31173,NE,0.0,10.55,10.83,Nebraska Public Power District,7,2.6
+31175,NE,0.0,12.71,13.09,Custer Public Power District,3,3.0
+31177,NE,0.0,12.36,13.29,Omaha Public Power District,2,7.5
+31179,NE,0.0,9.13,9.31,Northeast Power,7,2.0
+31181,NE,0.0,9.28,9.17,Southern Public Power District,4,-1.1
+31183,NE,0.0,,,Cornhusker Public Power Dist,5,
+31185,NE,0.0,10.36,10.6,Nebraska Public Power District,5,2.4
+32001,NV,0.0,14.52,13.65,Sierra Pacific Power Co,2,-6.0
+32003,NV,0.0,,,Nevada Power Co,7,
+32005,NV,0.0,14.52,13.65,Sierra Pacific Power Co,1,-6.0
+32007,NV,0.0,14.35,13.53,Sierra Pacific Power Co,4,-5.7
+32009,NV,0.0,14.66,13.76,Sierra Pacific Power Co,2,-6.1
+32011,NV,0.0,14.37,13.54,Sierra Pacific Power Co,3,-5.8
+32013,NV,0.0,14.52,13.65,Sierra Pacific Power Co,2,-6.0
+32015,NV,0.0,14.52,13.65,Sierra Pacific Power Co,1,-6.0
+32017,NV,,,,,3,
+32019,NV,0.0,14.52,13.65,Sierra Pacific Power Co,1,-6.0
+32021,NV,0.0,14.52,13.65,Sierra Pacific Power Co,1,-6.0
+32023,NV,0.0,15.12,13.25,Nevada Power Co,4,-12.3
+32027,NV,0.0,14.52,13.65,Sierra Pacific Power Co,1,-6.0
+32029,NV,0.0,14.52,13.65,Sierra Pacific Power Co,1,-6.0
+32031,NV,0.0,14.52,13.65,Sierra Pacific Power Co,3,-6.0
+32033,NV,0.0,8.5,9.42,"Mt Wheeler Power, Inc",1,10.8
+32510,NV,0.0,14.52,13.65,Sierra Pacific Power Co,1,-6.0
+33001,NH,0.0,22.82,24.24,Public Service Co of NH,4,6.3
+33003,NH,0.0,22.82,24.24,Public Service Co of NH,3,6.3
+33005,NH,0.0,22.82,24.13,Public Service Co of NH,3,5.7
+33007,NH,0.0,22.82,24.24,Public Service Co of NH,2,6.3
+33009,NH,0.0,22.82,24.13,Public Service Co of NH,6,5.7
+33011,NH,0.0,22.67,24.04,Public Service Co of NH,2,6.1
+33013,NH,0.0,22.87,23.96,Public Service Co of NH,3,4.7
+33015,NH,0.0,22.87,23.87,Public Service Co of NH,4,4.4
+33017,NH,0.0,22.82,24.24,Public Service Co of NH,2,6.3
+33019,NH,0.0,22.82,24.13,Public Service Co of NH,3,5.7
+34001,NJ,1.0,23.41,25.84,Atlantic City Electric Co,1,10.3
+34003,NJ,1.0,20.44,24.97,Public Service Elec & Gas Co,3,22.2
+34005,NJ,1.0,19.46,23.22,Public Service Elec & Gas Co,4,19.3
+34007,NJ,1.0,21.01,25.19,Public Service Elec & Gas Co,2,19.9
+34009,NJ,1.0,23.41,25.84,Atlantic City Electric Co,1,10.3
+34011,NJ,1.0,23.17,25.52,Atlantic City Electric Co,2,10.1
+34013,NJ,1.0,18.82,22.8,Public Service Elec & Gas Co,2,21.2
+34015,NJ,1.0,21.01,25.19,Public Service Elec & Gas Co,2,19.9
+34017,NJ,1.0,20.42,25.03,Public Service Elec & Gas Co,1,22.6
+34019,NJ,1.0,15.65,18.39,Jersey Central Power & Lt Co,1,17.5
+34021,NJ,1.0,18.82,22.8,Public Service Elec & Gas Co,2,21.2
+34023,NJ,1.0,18.82,22.8,Public Service Elec & Gas Co,4,21.2
+34025,NJ,1.0,18.82,22.8,Public Service Elec & Gas Co,2,21.2
+34027,NJ,1.0,18.82,22.8,Public Service Elec & Gas Co,4,21.2
+34029,NJ,1.0,18.19,20.82,Jersey Central Power & Lt Co,4,14.5
+34031,NJ,1.0,18.86,22.81,Public Service Elec & Gas Co,4,20.9
+34033,NJ,1.0,21.01,25.19,Public Service Elec & Gas Co,2,19.9
+34035,NJ,1.0,18.82,22.8,Public Service Elec & Gas Co,2,21.2
+34037,NJ,1.0,15.97,18.68,Jersey Central Power & Lt Co,3,16.9
+34039,NJ,1.0,18.82,22.8,Public Service Elec & Gas Co,2,21.2
+34041,NJ,1.0,15.65,18.39,Jersey Central Power & Lt Co,1,17.5
+35001,NM,0.0,15.65,16.41,Public Service Co of NM,3,4.9
+35003,NM,0.0,15.57,16.35,Public Service Co of NM,4,5.0
+35005,NM,0.0,13.02,13.95,Southwestern Public Service Co,6,7.1
+35006,NM,0.0,15.59,16.37,Public Service Co of NM,3,5.0
+35007,NM,0.0,18.53,16.64,"Kit Carson Electric Coop, Inc",5,-10.2
+35009,NM,0.0,14.91,15.71,Public Service Co of NM,4,5.4
+35011,NM,0.0,15.25,15.8,"Central New Mexico El Coop, Inc",3,3.6
+35013,NM,0.0,14.69,15.37,Public Service Co of NM,3,4.7
+35015,NM,0.0,11.7,12.59,Southwestern Public Service Co,4,7.5
+35017,NM,0.0,15.57,16.35,Public Service Co of NM,3,5.0
+35019,NM,0.0,15.67,16.1,"Central New Mexico El Coop, Inc",3,2.8
+35021,NM,0.0,15.05,16.27,"Farmers Electric Coop, Inc - (NM)",3,8.1
+35023,NM,0.0,15.57,16.35,Public Service Co of NM,3,5.0
+35025,NM,0.0,11.69,12.57,Southwestern Public Service Co,3,7.6
+35027,NM,0.0,15.69,16.49,Public Service Co of NM,4,5.1
+35028,NM,0.0,14.15,14.79,Los Alamos County,1,4.5
+35029,NM,0.0,14.69,15.37,Public Service Co of NM,4,4.7
+35031,NM,0.0,15.59,16.34,Public Service Co of NM,5,4.8
+35033,NM,0.0,19.01,21.96,"Springer Electric Coop, Inc",2,15.5
+35035,NM,0.0,14.71,15.43,Public Service Co of NM,5,4.9
+35037,NM,0.0,12.21,13.09,Southwestern Public Service Co,3,7.2
+35039,NM,0.0,15.12,14.62,City of Farmington - (NM),4,-3.3
+35041,NM,0.0,12.06,12.95,Southwestern Public Service Co,3,7.4
+35043,NM,0.0,15.63,16.38,Public Service Co of NM,4,4.8
+35045,NM,0.0,,,Public Service Co of NM,6,
+35047,NM,0.0,15.59,16.36,Public Service Co of NM,5,5.0
+35049,NM,0.0,15.62,16.36,Public Service Co of NM,4,4.8
+35051,NM,0.0,10.16,10.34,El Paso Electric Co,4,1.8
+35053,NM,0.0,15.69,16.49,Public Service Co of NM,5,5.1
+35055,NM,0.0,18.18,15.68,"Kit Carson Electric Coop, Inc",1,-13.8
+35057,NM,0.0,15.63,16.39,Public Service Co of NM,3,4.9
+35059,NM,0.0,15.61,16.41,Public Service Co of NM,4,5.1
+35061,NM,0.0,15.65,16.41,Public Service Co of NM,4,4.9
+36001,NY,0.0,18.41,21.05,Niagara Mohawk Power Corp.,3,14.4
+36003,NY,0.0,17.75,20.96,Niagara Mohawk Power Corp.,6,18.1
+36005,NY,0.0,35.66,36.74,Consolidated Edison Co-NY Inc,1,3.0
+36007,NY,0.0,18.32,22.59,New York State Elec & Gas Corp,3,23.3
+36009,NY,0.0,17.6,20.81,Niagara Mohawk Power Corp.,6,18.2
+36011,NY,0.0,17.6,20.81,Niagara Mohawk Power Corp.,2,18.2
+36013,NY,0.0,17.54,20.72,Niagara Mohawk Power Corp.,7,18.2
+36015,NY,0.004,18.31,22.55,New York State Elec & Gas Corp,2,23.2
+36017,NY,0.0,17.6,20.81,Niagara Mohawk Power Corp.,6,18.2
+36019,NY,0.0,17.55,20.75,Niagara Mohawk Power Corp.,4,18.2
+36021,NY,0.0,18.38,21.52,Niagara Mohawk Power Corp.,3,17.1
+36023,NY,0.0,17.6,20.81,Niagara Mohawk Power Corp.,3,18.2
+36025,NY,0.0,18.32,22.59,New York State Elec & Gas Corp,2,23.3
+36027,NY,0.0,20.06,23.88,New York State Elec & Gas Corp,2,19.1
+36029,NY,0.0,17.6,20.81,Niagara Mohawk Power Corp.,5,18.2
+36031,NY,0.0,17.6,20.81,Niagara Mohawk Power Corp.,3,18.2
+36033,NY,0.0,17.6,20.81,Niagara Mohawk Power Corp.,3,18.2
+36035,NY,0.0,17.22,19.89,Niagara Mohawk Power Corp.,1,15.5
+36037,NY,0.0,17.51,20.28,Niagara Mohawk Power Corp.,3,15.8
+36039,NY,0.0,20.06,23.88,New York State Elec & Gas Corp,2,19.1
+36041,NY,0.0,17.6,20.81,Niagara Mohawk Power Corp.,2,18.2
+36043,NY,0.0,17.6,20.81,Niagara Mohawk Power Corp.,6,18.2
+36045,NY,0.0,17.22,19.89,Niagara Mohawk Power Corp.,3,15.5
+36047,NY,0.0,35.66,36.74,Consolidated Edison Co-NY Inc,1,3.0
+36049,NY,0.0,17.6,20.81,Niagara Mohawk Power Corp.,3,18.2
+36051,NY,0.0,17.75,20.96,Niagara Mohawk Power Corp.,3,18.1
+36053,NY,0.0,17.6,20.81,Niagara Mohawk Power Corp.,6,18.2
+36055,NY,0.0,17.42,20.18,Niagara Mohawk Power Corp.,5,15.8
+36057,NY,0.0,17.22,19.89,Niagara Mohawk Power Corp.,1,15.5
+36059,NY,0.0,24.44,26.01,Long Island Power Authority,3,6.4
+36061,NY,0.0,35.66,36.74,Consolidated Edison Co-NY Inc,1,3.0
+36063,NY,0.0,17.6,20.81,Niagara Mohawk Power Corp.,2,18.2
+36065,NY,0.0,17.6,20.81,Niagara Mohawk Power Corp.,5,18.2
+36067,NY,0.0,17.57,20.78,Niagara Mohawk Power Corp.,4,18.2
+36069,NY,0.0,17.75,20.96,Niagara Mohawk Power Corp.,3,18.1
+36071,NY,0.0,20.6,24.27,New York State Elec & Gas Corp,3,17.8
+36073,NY,0.0,17.6,20.81,Niagara Mohawk Power Corp.,3,18.2
+36075,NY,0.0,17.22,19.89,Niagara Mohawk Power Corp.,1,15.5
+36077,NY,0.0,17.6,20.81,Niagara Mohawk Power Corp.,4,18.2
+36079,NY,0.0,20.06,23.88,New York State Elec & Gas Corp,2,19.1
+36081,NY,0.0,32.88,34.09,Consolidated Edison Co-NY Inc,3,3.7
+36083,NY,0.0,17.6,20.81,Niagara Mohawk Power Corp.,2,18.2
+36085,NY,0.0,35.66,36.74,Consolidated Edison Co-NY Inc,1,3.0
+36087,NY,0.0,23.31,26.21,Orange & Rockland Utils Inc,1,12.5
+36089,NY,0.0,17.16,19.82,Niagara Mohawk Power Corp.,2,15.5
+36091,NY,0.0,17.6,20.81,Niagara Mohawk Power Corp.,2,18.2
+36093,NY,0.0,17.22,19.89,Niagara Mohawk Power Corp.,1,15.5
+36095,NY,0.0,17.6,20.81,Niagara Mohawk Power Corp.,4,18.2
+36097,NY,0.0,18.32,22.59,New York State Elec & Gas Corp,3,23.3
+36099,NY,0.0,18.32,22.59,New York State Elec & Gas Corp,1,23.3
+36101,NY,0.0,18.32,22.59,New York State Elec & Gas Corp,3,23.3
+36103,NY,0.0,24.58,26.18,Long Island Power Authority,3,6.5
+36105,NY,0.0,19.38,23.35,New York State Elec & Gas Corp,2,20.5
+36107,NY,0.004,18.31,22.55,New York State Elec & Gas Corp,2,23.2
+36109,NY,0.0,18.32,22.59,New York State Elec & Gas Corp,2,23.3
+36111,NY,0.0,20.06,23.88,New York State Elec & Gas Corp,2,19.1
+36113,NY,0.0,17.22,19.89,Niagara Mohawk Power Corp.,1,15.5
+36115,NY,0.0,17.6,20.81,Niagara Mohawk Power Corp.,2,18.2
+36117,NY,0.0,18.46,22.41,New York State Elec & Gas Corp,2,21.4
+36119,NY,0.0,32.12,33.84,Consolidated Edison Co-NY Inc,2,5.4
+36121,NY,0.0,17.75,20.96,Niagara Mohawk Power Corp.,6,18.1
+36123,NY,0.0,18.32,22.59,New York State Elec & Gas Corp,2,23.3
+37001,NC,0.0,14.62,14.18,"Duke Energy Carolinas, LLC",4,-3.0
+37003,NC,0.0,13.82,13.36,"Duke Energy Carolinas, LLC",3,-3.3
+37005,NC,0.0,14.59,14.92,Blue Ridge Elec Member Corp - (NC),1,2.3
+37007,NC,0.0,14.6,14.16,"Duke Energy Carolinas, LLC",3,-3.1
+37009,NC,0.0,14.59,14.92,Blue Ridge Elec Member Corp - (NC),1,2.3
+37011,NC,0.0,15.46,15.16,Duke Energy Progress - (NC),3,-2.0
+37013,NC,0.092,15.42,15.03,Duke Energy Progress - (NC),6,-2.6
+37015,NC,1.0,14.77,13.78,Virginia Electric & Power Co,4,-6.7
+37017,NC,0.0,15.32,15.04,Duke Energy Progress - (NC),4,-1.8
+37019,NC,0.068,15.31,14.9,Duke Energy Progress - (NC),4,-2.7
+37021,NC,0.0,14.62,14.19,"Duke Energy Carolinas, LLC",4,-2.9
+37023,NC,0.0,13.89,13.39,"Duke Energy Carolinas, LLC",5,-3.6
+37025,NC,0.047,13.76,13.28,"Duke Energy Carolinas, LLC",5,-3.5
+37027,NC,0.0,13.8,13.35,"Duke Energy Carolinas, LLC",5,-3.3
+37029,NC,0.895,13.99,12.99,Virginia Electric & Power Co,2,-7.1
+37031,NC,0.0,15.45,15.11,Duke Energy Progress - (NC),2,-2.2
+37033,NC,0.0,14.61,14.16,"Duke Energy Carolinas, LLC",3,-3.1
+37035,NC,0.0,13.77,13.3,"Duke Energy Carolinas, LLC",5,-3.5
+37037,NC,0.0,14.62,14.19,"Duke Energy Carolinas, LLC",5,-3.0
+37039,NC,0.0,13.94,13.43,"Duke Energy Carolinas, LLC",4,-3.7
+37041,NC,0.904,14.63,13.69,Virginia Electric & Power Co,4,-6.5
+37043,NC,0.0,13.94,13.41,"Duke Energy Carolinas, LLC",1,-3.8
+37045,NC,0.0,13.91,13.4,"Duke Energy Carolinas, LLC",5,-3.7
+37047,NC,0.0,15.38,15.06,Duke Energy Progress - (NC),3,-2.1
+37049,NC,0.014,15.3,15.04,Duke Energy Progress - (NC),5,-1.7
+37051,NC,0.065,15.12,14.84,Duke Energy Progress - (NC),5,-1.8
+37053,NC,0.895,13.99,12.99,Virginia Electric & Power Co,2,-7.1
+37055,NC,1.0,14.31,13.35,Virginia Electric & Power Co,3,-6.7
+37057,NC,0.0,13.74,13.26,"Duke Energy Carolinas, LLC",4,-3.5
+37059,NC,0.0,13.8,13.31,"Duke Energy Carolinas, LLC",2,-3.6
+37061,NC,0.0,15.34,15.06,Duke Energy Progress - (NC),4,-1.8
+37063,NC,0.0,14.59,14.16,"Duke Energy Carolinas, LLC",4,-2.9
+37065,NC,0.077,15.3,14.94,Duke Energy Progress - (NC),10,-2.3
+37067,NC,0.0,13.79,13.33,"Duke Energy Carolinas, LLC",4,-3.3
+37069,NC,0.0,15.46,15.16,Duke Energy Progress - (NC),3,-2.0
+37071,NC,0.0,13.76,13.28,"Duke Energy Carolinas, LLC",8,-3.4
+37073,NC,1.0,14.65,13.53,Virginia Electric & Power Co,2,-7.6
+37075,NC,0.0,,,"Duke Energy Carolinas, LLC",2,
+37077,NC,0.031,14.57,14.12,"Duke Energy Carolinas, LLC",6,-3.1
+37079,NC,0.0,15.46,15.14,Duke Energy Progress - (NC),6,-2.1
+37081,NC,0.0,14.46,14.03,"Duke Energy Carolinas, LLC",4,-3.0
+37083,NC,0.087,15.47,15.07,Duke Energy Progress - (NC),8,-2.6
+37085,NC,0.0,15.45,15.17,Duke Energy Progress - (NC),3,-1.8
+37087,NC,0.0,15.57,15.23,Duke Energy Progress - (NC),3,-2.2
+37089,NC,0.0,14.6,14.15,"Duke Energy Carolinas, LLC",2,-3.1
+37091,NC,1.0,14.65,13.53,Virginia Electric & Power Co,2,-7.6
+37093,NC,0.0,15.42,15.15,Duke Energy Progress - (NC),2,-1.7
+37095,NC,1.0,14.31,13.35,Virginia Electric & Power Co,2,-6.7
+37097,NC,0.0,13.78,13.3,"Duke Energy Carolinas, LLC",3,-3.5
+37099,NC,0.0,14.62,14.17,"Duke Energy Carolinas, LLC",4,-3.1
+37101,NC,0.0,15.28,15.06,Duke Energy Progress - (NC),9,-1.5
+37103,NC,0.0,15.25,14.99,Duke Energy Progress - (NC),5,-1.7
+37105,NC,0.0,15.52,15.19,Duke Energy Progress - (NC),2,-2.1
+37107,NC,0.0,15.35,15.05,Duke Energy Progress - (NC),6,-2.0
+37109,NC,0.0,13.77,13.3,"Duke Energy Carolinas, LLC",4,-3.5
+37111,NC,0.0,14.57,14.15,"Duke Energy Carolinas, LLC",4,-2.9
+37113,NC,0.0,13.98,13.47,"Duke Energy Carolinas, LLC",3,-3.7
+37115,NC,0.0,15.55,15.25,Duke Energy Progress - (NC),3,-1.9
+37117,NC,0.912,14.03,13.07,Virginia Electric & Power Co,7,-6.8
+37119,NC,0.0,13.77,13.33,"Duke Energy Carolinas, LLC",7,-3.2
+37121,NC,0.0,15.41,15.11,Duke Energy Progress - (NC),3,-1.9
+37123,NC,0.0,15.22,14.93,Duke Energy Progress - (NC),4,-1.9
+37125,NC,0.0,15.41,15.18,Duke Energy Progress - (NC),5,-1.5
+37127,NC,0.074,15.24,14.92,Duke Energy Progress - (NC),8,-2.1
+37129,NC,0.0,15.54,15.19,Duke Energy Progress - (NC),1,-2.3
+37131,NC,1.0,14.65,13.53,Virginia Electric & Power Co,3,-7.6
+37133,NC,0.0,15.29,15.02,Duke Energy Progress - (NC),4,-1.8
+37135,NC,0.0,14.61,14.16,"Duke Energy Carolinas, LLC",3,-3.1
+37137,NC,0.016,15.55,15.21,Duke Energy Progress - (NC),2,-2.2
+37139,NC,0.817,13.8,12.91,Virginia Electric & Power Co,3,-6.4
+37141,NC,0.0,15.38,15.09,Duke Energy Progress - (NC),3,-1.9
+37143,NC,0.904,14.63,13.69,Virginia Electric & Power Co,4,-6.5
+37145,NC,0.031,14.59,14.12,"Duke Energy Carolinas, LLC",5,-3.2
+37147,NC,0.074,15.2,14.87,Duke Energy Progress - (NC),11,-2.2
+37149,NC,0.0,13.91,13.4,"Duke Energy Carolinas, LLC",3,-3.7
+37151,NC,0.0,14.47,14.06,"Duke Energy Carolinas, LLC",6,-2.9
+37153,NC,0.0,15.53,15.2,Duke Energy Progress - (NC),2,-2.2
+37155,NC,0.0,15.29,15.02,Duke Energy Progress - (NC),5,-1.8
+37157,NC,0.0,13.8,13.31,"Duke Energy Carolinas, LLC",2,-3.6
+37159,NC,0.0,13.78,13.33,"Duke Energy Carolinas, LLC",4,-3.3
+37161,NC,0.0,14.57,14.13,"Duke Energy Carolinas, LLC",6,-3.1
+37163,NC,0.0,15.4,15.14,Duke Energy Progress - (NC),4,-1.7
+37165,NC,0.0,15.41,15.16,Duke Energy Progress - (NC),4,-1.6
+37167,NC,0.0,14.56,14.14,"Duke Energy Carolinas, LLC",5,-2.9
+37169,NC,0.0,13.83,13.36,"Duke Energy Carolinas, LLC",3,-3.4
+37171,NC,0.0,13.97,13.47,"Duke Energy Carolinas, LLC",2,-3.6
+37173,NC,0.0,13.94,13.41,"Duke Energy Carolinas, LLC",1,-3.8
+37175,NC,0.0,13.98,13.47,"Duke Energy Carolinas, LLC",2,-3.7
+37177,NC,1.0,13.93,12.74,Virginia Electric & Power Co,1,-8.6
+37179,NC,0.0,13.91,13.45,"Duke Energy Carolinas, LLC",4,-3.4
+37181,NC,0.0,15.46,15.15,Duke Energy Progress - (NC),3,-2.0
+37183,NC,0.0,14.55,14.17,"Duke Energy Carolinas, LLC",6,-2.6
+37185,NC,0.073,15.42,15.01,Duke Energy Progress - (NC),4,-2.7
+37187,NC,1.0,14.31,13.35,Virginia Electric & Power Co,2,-6.7
+37189,NC,0.0,14.08,14.41,Blue Ridge Elec Member Corp - (NC),3,2.3
+37191,NC,0.0,15.42,15.11,Duke Energy Progress - (NC),7,-2.0
+37193,NC,0.0,13.85,13.41,"Duke Energy Carolinas, LLC",4,-3.2
+37195,NC,0.007,15.43,15.12,Duke Energy Progress - (NC),9,-2.0
+37197,NC,0.0,13.83,13.36,"Duke Energy Carolinas, LLC",3,-3.4
+37199,NC,0.0,15.52,15.22,Duke Energy Progress - (NC),2,-2.0
+38001,ND,0.0,,,Montana-Dakota Utilities Co,3,
+38003,ND,0.0,,,Cass County Elec Coop Inc,6,
+38005,ND,0.0,,,Otter Tail Power Co,5,
+38007,ND,0.0,,,Montana-Dakota Utilities Co,5,
+38009,ND,0.0,11.48,11.07,Montana-Dakota Utilities Co,4,-3.5
+38011,ND,0.0,,,Montana-Dakota Utilities Co,3,
+38013,ND,0.0,11.09,10.54,Montana-Dakota Utilities Co,3,-4.9
+38015,ND,0.0,,,Montana-Dakota Utilities Co,5,
+38017,ND,0.0,,,Northern States Power Co - Minnesota,5,
+38019,ND,0.0,11.6,11.58,Otter Tail Power Co,3,-0.2
+38021,ND,0.0,,,Montana-Dakota Utilities Co,5,
+38023,ND,0.0,11.09,10.54,Montana-Dakota Utilities Co,4,-4.9
+38025,ND,0.0,,,Montana-Dakota Utilities Co,4,
+38027,ND,0.0,,,Otter Tail Power Co,4,
+38029,ND,0.0,,,Montana-Dakota Utilities Co,4,
+38031,ND,0.0,,,Otter Tail Power Co,3,
+38033,ND,0.0,,,Montana-Dakota Utilities Co,5,
+38035,ND,0.0,,,Northern States Power Co - Minnesota,5,
+38037,ND,0.0,,,Montana-Dakota Utilities Co,3,
+38039,ND,0.0,,,Otter Tail Power Co,4,
+38041,ND,0.0,11.61,11.14,Montana-Dakota Utilities Co,4,-4.0
+38043,ND,0.0,,,Montana-Dakota Utilities Co,6,
+38045,ND,0.0,,,Montana-Dakota Utilities Co,5,
+38047,ND,0.0,11.61,11.14,Montana-Dakota Utilities Co,4,-4.1
+38049,ND,0.0,,,Northern States Power Co - Minnesota,6,
+38051,ND,0.0,11.74,11.18,Montana-Dakota Utilities Co,3,-4.8
+38053,ND,0.0,,,Montana-Dakota Utilities Co,4,
+38055,ND,0.0,,,Otter Tail Power Co,7,
+38057,ND,0.0,,,Montana-Dakota Utilities Co,7,
+38059,ND,0.0,,,Montana-Dakota Utilities Co,3,
+38061,ND,0.0,,,Montana-Dakota Utilities Co,7,
+38063,ND,0.0,,,Otter Tail Power Co,4,
+38065,ND,0.0,,,Montana-Dakota Utilities Co,4,
+38067,ND,0.0,11.6,11.58,Otter Tail Power Co,3,-0.2
+38069,ND,0.0,,,Otter Tail Power Co,5,
+38071,ND,0.0,,,Otter Tail Power Co,5,
+38073,ND,0.0,,,Cass County Elec Coop Inc,4,
+38075,ND,0.0,11.43,11.04,Montana-Dakota Utilities Co,5,-3.4
+38077,ND,0.0,11.85,11.58,Montana-Dakota Utilities Co,5,-2.3
+38079,ND,0.0,11.21,11.03,Otter Tail Power Co,3,-1.6
+38081,ND,0.0,,,Cass County Elec Coop Inc,4,
+38083,ND,0.0,11.61,11.83,Otter Tail Power Co,4,1.9
+38085,ND,0.0,11.72,11.06,Montana-Dakota Utilities Co,2,-5.6
+38087,ND,0.0,,,Montana-Dakota Utilities Co,5,
+38089,ND,0.0,,,Montana-Dakota Utilities Co,3,
+38091,ND,0.0,,,Otter Tail Power Co,5,
+38093,ND,0.0,,,Otter Tail Power Co,4,
+38095,ND,0.0,,,Otter Tail Power Co,3,
+38097,ND,0.0,,,Northern States Power Co - Minnesota,6,
+38099,ND,0.0,11.6,11.58,Otter Tail Power Co,4,-0.2
+38101,ND,0.0,,,Northern States Power Co - Minnesota,8,
+38103,ND,0.0,,,Otter Tail Power Co,4,
+38105,ND,0.0,,,Montana-Dakota Utilities Co,6,
+39001,OH,1.0,17.69,18.08,Ohio Power Co,4,2.2
+39003,OH,1.0,19.27,18.93,Ohio Power Co,5,-1.8
+39005,OH,1.0,17.99,17.73,Ohio Power Co,6,-1.5
+39007,OH,1.0,16.42,16.09,Ohio Edison Co,2,-2.0
+39009,OH,1.0,19.34,18.99,Ohio Power Co,4,-1.8
+39011,OH,0.996,18.22,18.17,Ohio Power Co,12,-0.3
+39013,OH,1.0,18.97,18.68,Ohio Power Co,3,-1.5
+39015,OH,1.0,15.11,16.44,Duke Energy Ohio Inc,7,8.8
+39017,OH,1.0,15.17,16.54,Duke Energy Ohio Inc,4,9.1
+39019,OH,1.0,17.86,17.62,Ohio Power Co,4,-1.3
+39021,OH,1.0,15.9,16.05,Ohio Edison Co,4,1.0
+39023,OH,1.0,15.61,16.3,Ohio Edison Co,5,4.5
+39025,OH,1.0,14.98,16.62,Duke Energy Ohio Inc,3,10.9
+39027,OH,1.0,15.11,16.44,Duke Energy Ohio Inc,4,8.8
+39029,OH,1.0,18.02,17.74,Ohio Power Co,4,-1.5
+39031,OH,1.0,17.83,18.22,Ohio Power Co,6,2.2
+39033,OH,1.0,18.01,17.74,Ohio Power Co,5,-1.5
+39035,OH,1.0,16.36,16.1,Ohio Edison Co,3,-1.6
+39037,OH,1.0,18.26,18.21,Ohio Power Co,7,-0.3
+39039,OH,1.0,18.86,18.54,Ohio Power Co,4,-1.7
+39041,OH,1.0,17.02,17.32,Ohio Power Co,9,1.8
+39043,OH,1.0,16.2,16.04,Ohio Edison Co,4,-1.0
+39045,OH,1.0,17.69,18.08,Ohio Power Co,3,2.2
+39047,OH,1.0,15.82,15.99,Ohio Edison Co,3,1.1
+39049,OH,1.0,17.17,17.4,Ohio Power Co,9,1.4
+39051,OH,1.0,16.65,16.49,The Toledo Edison Co,4,-0.9
+39053,OH,1.0,19.34,18.99,Ohio Power Co,2,-1.8
+39055,OH,1.0,16.42,16.09,Ohio Edison Co,2,-2.0
+39057,OH,1.0,15.6,16.3,Ohio Edison Co,4,4.5
+39059,OH,1.0,19.31,18.96,Ohio Power Co,4,-1.8
+39061,OH,1.0,15.05,16.85,Duke Energy Ohio Inc,2,12.0
+39063,OH,1.0,19.3,18.95,Ohio Power Co,5,-1.8
+39065,OH,1.0,18.27,18.22,Ohio Power Co,6,-0.3
+39067,OH,1.0,18.96,18.68,Ohio Power Co,4,-1.5
+39069,OH,1.0,18.85,18.54,Ohio Power Co,7,-1.7
+39071,OH,1.0,15.11,16.44,Duke Energy Ohio Inc,4,8.8
+39073,OH,1.0,18.97,18.68,Ohio Power Co,2,-1.5
+39075,OH,1.0,18.01,17.73,Ohio Power Co,4,-1.5
+39077,OH,1.0,18.01,17.74,Ohio Power Co,8,-1.5
+39079,OH,1.0,19.34,18.99,Ohio Power Co,3,-1.8
+39081,OH,1.0,18.97,18.68,Ohio Power Co,3,-1.5
+39083,OH,1.0,17.98,17.72,Ohio Power Co,6,-1.4
+39085,OH,1.0,16.7,16.17,Cleveland Electric Illum Co,2,-3.1
+39087,OH,1.0,19.34,18.99,Ohio Power Co,2,-1.8
+39089,OH,1.0,17.67,18.06,Ohio Power Co,7,2.2
+39091,OH,1.0,18.26,18.21,Ohio Power Co,7,-0.3
+39093,OH,1.0,16.42,16.11,Ohio Edison Co,8,-1.9
+39095,OH,1.0,16.64,16.49,The Toledo Edison Co,2,-0.9
+39097,OH,1.0,15.57,16.25,Ohio Edison Co,5,4.4
+39099,OH,1.0,16.18,16.01,Ohio Edison Co,2,-1.0
+39101,OH,1.0,17.99,17.73,Ohio Power Co,6,-1.5
+39103,OH,1.0,16.39,16.08,Ohio Edison Co,6,-1.9
+39105,OH,1.0,19.34,18.99,Ohio Power Co,2,-1.8
+39107,OH,0.985,15.25,16.03,Dayton Power & Light Co,6,5.1
+39109,OH,1.0,15.88,16.03,Ohio Edison Co,5,1.0
+39111,OH,1.0,18.97,18.68,Ohio Power Co,4,-1.5
+39113,OH,1.0,15.17,16.56,Duke Energy Ohio Inc,4,9.1
+39115,OH,1.0,19.31,18.96,Ohio Power Co,3,-1.8
+39117,OH,1.0,18.0,17.73,Ohio Power Co,5,-1.5
+39119,OH,1.0,17.68,18.07,Ohio Power Co,6,2.2
+39121,OH,1.0,18.96,18.68,Ohio Power Co,4,-1.5
+39123,OH,1.0,16.29,16.12,Ohio Edison Co,6,-1.0
+39125,OH,1.0,19.32,18.96,Ohio Power Co,3,-1.8
+39127,OH,1.0,18.92,18.65,Ohio Power Co,4,-1.4
+39129,OH,1.0,15.11,16.44,Duke Energy Ohio Inc,3,8.8
+39131,OH,1.0,17.7,18.1,Ohio Power Co,6,2.2
+39133,OH,1.0,16.42,16.09,Ohio Edison Co,2,-2.0
+39135,OH,1.0,15.16,16.56,Duke Energy Ohio Inc,5,9.3
+39137,OH,1.0,18.82,18.51,Ohio Power Co,6,-1.6
+39139,OH,1.0,17.99,17.73,Ohio Power Co,11,-1.5
+39141,OH,1.0,15.16,16.49,Duke Energy Ohio Inc,4,8.7
+39143,OH,1.0,17.86,17.6,Ohio Power Co,7,-1.4
+39145,OH,1.0,17.7,18.1,Ohio Power Co,5,2.2
+39147,OH,1.0,17.86,17.6,Ohio Power Co,7,-1.5
+39149,OH,1.0,15.35,16.12,Dayton Power & Light Co,6,5.0
+39151,OH,1.0,17.99,17.72,Ohio Power Co,7,-1.5
+39153,OH,1.0,17.67,17.33,Ohio Power Co,6,-1.9
+39155,OH,1.0,16.37,16.07,Ohio Edison Co,5,-1.8
+39157,OH,1.0,18.0,17.73,Ohio Power Co,8,-1.5
+39159,OH,1.0,15.9,16.07,Ohio Edison Co,6,1.0
+39161,OH,1.0,18.27,18.22,Ohio Power Co,5,-0.3
+39163,OH,1.0,15.47,16.0,South Central Power Company,2,3.4
+39165,OH,1.0,15.1,16.51,Duke Energy Ohio Inc,3,9.3
+39167,OH,1.0,19.33,18.97,Ohio Power Co,2,-1.8
+39169,OH,1.0,17.98,17.72,Ohio Power Co,6,-1.5
+39171,OH,1.0,16.65,16.49,The Toledo Edison Co,7,-0.9
+39173,OH,0.992,18.82,18.51,Ohio Power Co,14,-1.7
+39175,OH,1.0,18.01,17.74,Ohio Power Co,8,-1.5
+40001,OK,0.0,11.93,12.68,Oklahoma Gas & Electric Co,7,6.3
+40003,OK,0.0,11.78,12.49,Oklahoma Gas & Electric Co,4,6.0
+40005,OK,0.0,12.17,13.25,Oklahoma Gas & Electric Co,6,8.9
+40007,OK,0.0,11.91,12.62,Oklahoma Gas & Electric Co,3,5.9
+40009,OK,0.0,12.17,13.21,Oklahoma Gas & Electric Co,4,8.5
+40011,OK,0.0,12.18,13.22,Oklahoma Gas & Electric Co,7,8.5
+40013,OK,0.0,11.77,12.52,Oklahoma Gas & Electric Co,3,6.4
+40015,OK,0.0,12.18,13.2,Oklahoma Gas & Electric Co,6,8.4
+40017,OK,0.0,11.85,12.56,Oklahoma Gas & Electric Co,4,6.0
+40019,OK,0.0,11.78,12.54,Oklahoma Gas & Electric Co,5,6.4
+40021,OK,0.0,12.24,13.28,Oklahoma Gas & Electric Co,7,8.5
+40023,OK,0.0,12.15,13.21,Oklahoma Gas & Electric Co,4,8.7
+40025,OK,0.0,15.87,15.93,"Tri-County Electric Coop, Inc (OK)",2,0.4
+40027,OK,0.0,11.82,12.55,Oklahoma Gas & Electric Co,4,6.1
+40029,OK,0.0,12.14,13.23,Oklahoma Gas & Electric Co,4,9.0
+40031,OK,0.0,12.68,14.13,Public Service Co of Oklahoma,4,11.4
+40033,OK,0.0,12.69,14.18,Public Service Co of Oklahoma,3,11.7
+40035,OK,0.0,12.75,14.21,Public Service Co of Oklahoma,3,11.4
+40037,OK,0.0,12.16,13.22,Oklahoma Gas & Electric Co,7,8.8
+40039,OK,0.0,12.18,13.22,Oklahoma Gas & Electric Co,5,8.5
+40041,OK,0.0,12.75,14.17,Public Service Co of Oklahoma,5,11.2
+40043,OK,0.0,12.2,13.24,Oklahoma Gas & Electric Co,6,8.5
+40045,OK,0.0,11.83,12.55,Oklahoma Gas & Electric Co,2,6.1
+40047,OK,0.0,11.79,12.51,Oklahoma Gas & Electric Co,5,6.2
+40049,OK,0.0,11.79,12.55,Oklahoma Gas & Electric Co,5,6.4
+40051,OK,0.0,12.18,13.19,Oklahoma Gas & Electric Co,7,8.3
+40053,OK,0.0,11.79,12.5,Oklahoma Gas & Electric Co,4,6.0
+40055,OK,0.0,12.73,14.23,Public Service Co of Oklahoma,6,11.8
+40057,OK,0.0,12.73,14.23,Public Service Co of Oklahoma,3,11.8
+40059,OK,0.0,11.83,12.55,Oklahoma Gas & Electric Co,3,6.1
+40061,OK,0.0,12.2,13.25,Oklahoma Gas & Electric Co,3,8.6
+40063,OK,0.0,12.17,13.24,Oklahoma Gas & Electric Co,5,8.8
+40065,OK,0.0,12.73,14.22,Public Service Co of Oklahoma,6,11.7
+40067,OK,0.0,12.16,13.19,Oklahoma Gas & Electric Co,5,8.5
+40069,OK,0.0,12.13,13.21,Oklahoma Gas & Electric Co,5,8.9
+40071,OK,0.0,12.18,13.21,Oklahoma Gas & Electric Co,9,8.5
+40073,OK,0.0,11.78,12.49,Oklahoma Gas & Electric Co,3,6.0
+40075,OK,0.0,12.73,14.22,Public Service Co of Oklahoma,4,11.7
+40077,OK,0.0,12.78,14.27,Public Service Co of Oklahoma,3,11.7
+40079,OK,0.0,12.23,13.27,Oklahoma Gas & Electric Co,8,8.5
+40081,OK,0.0,11.79,12.58,Oklahoma Gas & Electric Co,6,6.7
+40083,OK,0.0,11.78,12.5,Oklahoma Gas & Electric Co,4,6.2
+40085,OK,0.0,11.77,12.48,Oklahoma Gas & Electric Co,2,6.0
+40087,OK,0.0,12.18,13.22,Oklahoma Gas & Electric Co,6,8.5
+40089,OK,0.0,12.75,14.21,Public Service Co of Oklahoma,4,11.5
+40091,OK,0.0,12.16,13.23,Oklahoma Gas & Electric Co,4,8.7
+40093,OK,0.0,11.82,12.54,Oklahoma Gas & Electric Co,5,6.1
+40095,OK,0.0,11.77,12.48,Oklahoma Gas & Electric Co,2,6.0
+40097,OK,0.0,12.7,14.15,Public Service Co of Oklahoma,5,11.4
+40099,OK,0.0,11.8,12.56,Oklahoma Gas & Electric Co,2,6.4
+40101,OK,0.0,11.85,12.63,Oklahoma Gas & Electric Co,4,6.5
+40103,OK,0.0,11.81,12.53,Oklahoma Gas & Electric Co,5,6.2
+40105,OK,0.0,12.69,14.09,Public Service Co of Oklahoma,4,11.1
+40107,OK,0.0,12.16,13.23,Oklahoma Gas & Electric Co,4,8.7
+40109,OK,0.0,11.79,12.47,Oklahoma Gas & Electric Co,6,5.8
+40111,OK,0.0,12.16,13.23,Oklahoma Gas & Electric Co,4,8.7
+40113,OK,0.0,12.18,13.19,Oklahoma Gas & Electric Co,9,8.3
+40115,OK,0.0,12.75,14.21,Public Service Co of Oklahoma,4,11.4
+40117,OK,0.0,11.79,12.52,Oklahoma Gas & Electric Co,4,6.2
+40119,OK,0.0,11.83,12.55,Oklahoma Gas & Electric Co,6,6.1
+40121,OK,0.0,12.22,13.29,Oklahoma Gas & Electric Co,5,8.8
+40123,OK,0.0,12.18,13.24,Oklahoma Gas & Electric Co,3,8.7
+40125,OK,0.0,11.82,12.55,Oklahoma Gas & Electric Co,4,6.1
+40127,OK,0.0,12.75,14.2,Public Service Co of Oklahoma,3,11.4
+40129,OK,0.0,12.17,13.21,Oklahoma Gas & Electric Co,3,8.5
+40131,OK,0.0,12.67,14.04,Public Service Co of Oklahoma,5,10.8
+40133,OK,0.0,11.81,12.62,Oklahoma Gas & Electric Co,4,6.9
+40135,OK,0.0,11.89,12.61,Oklahoma Gas & Electric Co,5,6.1
+40137,OK,0.0,12.16,13.2,Oklahoma Gas & Electric Co,7,8.5
+40139,OK,0.0,15.87,15.93,"Tri-County Electric Coop, Inc (OK)",1,0.4
+40141,OK,0.0,12.69,14.18,Public Service Co of Oklahoma,5,11.7
+40143,OK,0.0,12.17,13.2,Oklahoma Gas & Electric Co,7,8.5
+40145,OK,0.0,12.17,13.22,Oklahoma Gas & Electric Co,5,8.7
+40147,OK,0.0,12.67,14.11,Public Service Co of Oklahoma,3,11.4
+40149,OK,0.0,12.19,13.23,Oklahoma Gas & Electric Co,5,8.5
+40151,OK,0.0,11.82,12.54,Oklahoma Gas & Electric Co,4,6.1
+40153,OK,0.0,11.83,12.55,Oklahoma Gas & Electric Co,4,6.1
+41001,OR,0.0,10.5,11.3,"Oregon Trail El Cons Coop, Inc",3,7.6
+41003,OR,0.0,13.89,15.01,PacifiCorp,3,8.1
+41005,OR,0.0,18.19,18.79,Portland General Electric Co,3,3.3
+41007,OR,0.0,13.9,15.04,PacifiCorp,5,8.2
+41009,OR,0.0,17.97,18.57,Portland General Electric Co,5,3.3
+41011,OR,0.0,13.82,14.92,PacifiCorp,6,8.0
+41013,OR,0.0,13.76,14.89,PacifiCorp,4,8.2
+41015,OR,0.0,13.31,13.97,"Coos-Curry Electric Coop, Inc",3,4.9
+41017,OR,0.0,13.66,14.8,PacifiCorp,5,8.3
+41019,OR,0.0,13.73,14.81,PacifiCorp,8,7.9
+41021,OR,0.0,14.02,15.18,PacifiCorp,4,8.3
+41023,OR,0.0,10.15,10.92,Central Electric Coop Inc - (OR),4,7.6
+41025,OR,0.0,10.5,11.3,"Oregon Trail El Cons Coop, Inc",3,7.6
+41027,OR,0.0,14.02,15.18,PacifiCorp,4,8.3
+41029,OR,0.0,14.02,15.18,PacifiCorp,2,8.3
+41031,OR,0.0,13.76,14.89,PacifiCorp,4,8.2
+41033,OR,0.0,14.02,15.18,PacifiCorp,1,8.3
+41035,OR,0.0,13.9,15.07,PacifiCorp,3,8.4
+41037,OR,0.0,13.9,15.06,PacifiCorp,5,8.4
+41039,OR,0.0,13.33,14.4,PacifiCorp,11,8.0
+41041,OR,0.0,13.8,14.91,PacifiCorp,4,8.0
+41043,OR,0.0,13.65,14.76,PacifiCorp,5,8.1
+41045,OR,0.0,11.29,11.91,Idaho Power Co,2,5.5
+41047,OR,0.0,16.42,17.23,Portland General Electric Co,5,4.9
+41049,OR,0.0,13.93,15.06,PacifiCorp,4,8.2
+41051,OR,0.0,16.45,17.27,Portland General Electric Co,5,5.0
+41053,OR,0.0,16.42,17.23,Portland General Electric Co,6,4.9
+41055,OR,0.0,14.02,15.18,PacifiCorp,4,8.3
+41057,OR,0.0,13.94,15.09,PacifiCorp,4,8.2
+41059,OR,0.0,13.93,15.06,PacifiCorp,8,8.2
+41061,OR,0.0,10.0,10.69,"Oregon Trail El Cons Coop, Inc",3,6.9
+41063,OR,0.0,13.95,15.1,PacifiCorp,3,8.2
+41065,OR,0.0,13.66,14.78,PacifiCorp,5,8.2
+41067,OR,0.0,18.09,18.69,Portland General Electric Co,4,3.4
+41069,OR,,,,,3,
+41071,OR,0.0,17.83,18.43,Portland General Electric Co,5,3.4
+42001,PA,1.0,17.32,18.71,FirstEnergy Pennsylvania Electric Co,2,8.0
+42003,PA,1.0,18.38,19.84,FirstEnergy Pennsylvania Electric Co,5,7.9
+42005,PA,1.0,17.34,18.72,FirstEnergy Pennsylvania Electric Co,4,8.0
+42007,PA,1.0,18.4,19.87,FirstEnergy Pennsylvania Electric Co,3,8.0
+42009,PA,1.0,17.31,18.7,FirstEnergy Pennsylvania Electric Co,5,8.0
+42011,PA,1.0,17.21,18.7,FirstEnergy Pennsylvania Electric Co,3,8.6
+42013,PA,1.0,17.32,18.71,FirstEnergy Pennsylvania Electric Co,3,8.0
+42015,PA,1.0,17.23,18.72,FirstEnergy Pennsylvania Electric Co,5,8.6
+42017,PA,1.0,16.87,18.47,FirstEnergy Pennsylvania Electric Co,5,9.5
+42019,PA,1.0,17.37,18.75,FirstEnergy Pennsylvania Electric Co,3,7.9
+42021,PA,1.0,17.34,18.74,FirstEnergy Pennsylvania Electric Co,5,8.1
+42023,PA,1.0,17.4,18.81,FirstEnergy Pennsylvania Electric Co,2,8.1
+42025,PA,1.0,16.99,18.6,PPL Electric Utilities Corp,3,9.5
+42027,PA,1.0,17.2,18.68,FirstEnergy Pennsylvania Electric Co,4,8.6
+42029,PA,1.0,16.87,18.47,FirstEnergy Pennsylvania Electric Co,3,9.5
+42031,PA,1.0,17.37,18.75,FirstEnergy Pennsylvania Electric Co,3,7.9
+42033,PA,1.0,17.34,18.74,FirstEnergy Pennsylvania Electric Co,3,8.1
+42035,PA,1.0,17.03,18.65,PPL Electric Utilities Corp,3,9.5
+42037,PA,1.0,16.99,18.6,PPL Electric Utilities Corp,2,9.5
+42039,PA,1.0,17.35,18.75,FirstEnergy Pennsylvania Electric Co,3,8.0
+42041,PA,1.0,17.18,18.67,FirstEnergy Pennsylvania Electric Co,3,8.6
+42043,PA,1.0,17.21,18.7,FirstEnergy Pennsylvania Electric Co,4,8.6
+42045,PA,1.0,16.16,18.02,PECO Energy Co,1,11.5
+42047,PA,1.0,17.37,18.77,FirstEnergy Pennsylvania Electric Co,2,8.1
+42049,PA,1.0,17.35,18.75,FirstEnergy Pennsylvania Electric Co,4,8.0
+42051,PA,1.0,17.35,18.74,FirstEnergy Pennsylvania Electric Co,2,8.0
+42053,PA,1.0,17.37,18.75,FirstEnergy Pennsylvania Electric Co,4,7.9
+42055,PA,1.0,17.27,18.64,FirstEnergy Pennsylvania Electric Co,5,8.0
+42057,PA,1.0,17.33,18.73,FirstEnergy Pennsylvania Electric Co,4,8.0
+42059,PA,1.0,17.37,18.77,FirstEnergy Pennsylvania Electric Co,1,8.1
+42061,PA,1.0,17.35,18.74,FirstEnergy Pennsylvania Electric Co,3,8.0
+42063,PA,1.0,17.34,18.74,FirstEnergy Pennsylvania Electric Co,3,8.1
+42065,PA,1.0,17.34,18.74,FirstEnergy Pennsylvania Electric Co,3,8.1
+42067,PA,1.0,17.2,18.68,FirstEnergy Pennsylvania Electric Co,3,8.6
+42069,PA,1.0,17.01,18.6,PPL Electric Utilities Corp,4,9.4
+42071,PA,1.0,17.21,18.7,FirstEnergy Pennsylvania Electric Co,3,8.6
+42073,PA,1.0,17.37,18.77,FirstEnergy Pennsylvania Electric Co,4,8.1
+42075,PA,1.0,17.21,18.7,FirstEnergy Pennsylvania Electric Co,2,8.6
+42077,PA,1.0,17.21,18.7,FirstEnergy Pennsylvania Electric Co,2,8.6
+42079,PA,1.0,17.08,18.65,PPL Electric Utilities Corp,3,9.2
+42081,PA,1.0,17.23,18.72,FirstEnergy Pennsylvania Electric Co,5,8.6
+42083,PA,1.0,17.4,18.81,FirstEnergy Pennsylvania Electric Co,3,8.1
+42085,PA,1.0,17.35,18.72,FirstEnergy Pennsylvania Electric Co,4,7.9
+42087,PA,1.0,17.2,18.68,FirstEnergy Pennsylvania Electric Co,3,8.6
+42089,PA,1.0,17.21,18.7,FirstEnergy Pennsylvania Electric Co,2,8.6
+42091,PA,1.0,16.87,18.47,FirstEnergy Pennsylvania Electric Co,5,9.5
+42093,PA,1.0,16.99,18.6,PPL Electric Utilities Corp,1,9.5
+42095,PA,1.0,17.21,18.7,FirstEnergy Pennsylvania Electric Co,2,8.6
+42097,PA,0.995,16.97,18.58,PPL Electric Utilities Corp,3,9.5
+42099,PA,1.0,17.21,18.7,FirstEnergy Pennsylvania Electric Co,3,8.6
+42101,PA,1.0,16.16,18.02,PECO Energy Co,2,11.5
+42103,PA,0.999,17.22,18.7,FirstEnergy Pennsylvania Electric Co,3,8.6
+42105,PA,1.0,17.4,18.81,FirstEnergy Pennsylvania Electric Co,2,8.1
+42107,PA,1.0,16.99,18.6,PPL Electric Utilities Corp,3,9.5
+42109,PA,1.0,16.99,18.6,PPL Electric Utilities Corp,1,9.5
+42111,PA,1.0,17.34,18.73,FirstEnergy Pennsylvania Electric Co,5,8.1
+42113,PA,1.0,17.22,18.7,FirstEnergy Pennsylvania Electric Co,4,8.6
+42115,PA,1.0,17.22,18.7,FirstEnergy Pennsylvania Electric Co,3,8.6
+42117,PA,1.0,17.4,18.81,FirstEnergy Pennsylvania Electric Co,4,8.1
+42119,PA,0.995,16.97,18.58,PPL Electric Utilities Corp,3,9.5
+42121,PA,1.0,17.35,18.72,FirstEnergy Pennsylvania Electric Co,4,7.9
+42123,PA,1.0,17.35,18.75,FirstEnergy Pennsylvania Electric Co,3,8.0
+42125,PA,1.0,17.37,18.77,FirstEnergy Pennsylvania Electric Co,1,8.1
+42127,PA,1.0,17.21,18.7,FirstEnergy Pennsylvania Electric Co,2,8.6
+42129,PA,1.0,18.34,19.81,FirstEnergy Pennsylvania Electric Co,4,8.0
+42131,PA,1.0,17.25,18.72,FirstEnergy Pennsylvania Electric Co,4,8.5
+42133,PA,1.0,16.85,18.45,FirstEnergy Pennsylvania Electric Co,6,9.5
+44001,RI,0.0,28.26,29.45,The Narragansett Electric Co,1,4.2
+44003,RI,0.0,28.26,29.45,The Narragansett Electric Co,1,4.2
+44005,RI,0.0,28.26,29.45,The Narragansett Electric Co,1,4.2
+44007,RI,0.0,28.15,29.35,The Narragansett Electric Co,2,4.3
+44009,RI,0.0,28.3,29.48,The Narragansett Electric Co,2,4.2
+45001,SC,0.0,14.33,15.11,"Dominion Energy South Carolina, Inc",6,5.4
+45003,SC,0.0,14.67,16.51,"Dominion Energy South Carolina, Inc",3,12.5
+45005,SC,0.0,14.47,16.28,"Dominion Energy South Carolina, Inc",3,12.6
+45007,SC,0.0,14.52,14.26,"Duke Energy Carolinas, LLC",4,-1.8
+45009,SC,0.0,14.63,16.46,"Dominion Energy South Carolina, Inc",4,12.6
+45011,SC,0.0,14.69,16.53,"Dominion Energy South Carolina, Inc",3,12.6
+45013,SC,0.0,14.43,16.23,"Dominion Energy South Carolina, Inc",2,12.5
+45015,SC,0.0,14.07,15.8,"Dominion Energy South Carolina, Inc",4,12.3
+45017,SC,0.0,14.74,16.56,"Dominion Energy South Carolina, Inc",3,12.4
+45019,SC,0.0,14.64,16.4,"Dominion Energy South Carolina, Inc",2,12.0
+45021,SC,0.0,13.91,13.61,"Duke Energy Carolinas, LLC",5,-2.1
+45023,SC,0.0,13.87,13.6,"Duke Energy Carolinas, LLC",4,-2.0
+45025,SC,0.0,14.33,14.28,Duke Energy Progress - (NC),3,-0.3
+45027,SC,0.0,14.65,14.63,Duke Energy Progress - (NC),3,-0.1
+45029,SC,0.0,14.63,16.46,"Dominion Energy South Carolina, Inc",3,12.6
+45031,SC,0.0,14.16,14.03,Duke Energy Progress - (NC),2,-0.9
+45033,SC,0.0,14.16,14.03,Duke Energy Progress - (NC),2,-0.9
+45035,SC,0.0,14.67,16.44,"Dominion Energy South Carolina, Inc",4,12.1
+45037,SC,0.0,14.36,15.18,"Dominion Energy South Carolina, Inc",3,5.7
+45039,SC,0.0,14.34,15.12,"Dominion Energy South Carolina, Inc",5,5.4
+45041,SC,0.0,14.26,14.42,Duke Energy Progress - (NC),3,1.2
+45043,SC,0.0,13.07,13.71,South Carolina Public Service Authority,4,4.9
+45045,SC,0.0,14.44,14.22,"Duke Energy Carolinas, LLC",4,-1.5
+45047,SC,0.0,14.32,15.13,"Dominion Energy South Carolina, Inc",5,5.7
+45049,SC,0.0,14.47,16.28,"Dominion Energy South Carolina, Inc",3,12.6
+45051,SC,0.0,12.97,13.51,South Carolina Public Service Authority,3,4.2
+45053,SC,0.0,14.43,16.23,"Dominion Energy South Carolina, Inc",2,12.5
+45055,SC,0.0,14.28,13.94,"Duke Energy Carolinas, LLC",7,-2.4
+45057,SC,0.0,13.91,13.58,"Duke Energy Carolinas, LLC",3,-2.4
+45059,SC,0.0,14.09,13.74,"Duke Energy Carolinas, LLC",5,-2.5
+45061,SC,0.0,14.06,14.19,Duke Energy Progress - (NC),4,1.0
+45063,SC,0.0,14.77,16.59,"Dominion Energy South Carolina, Inc",5,12.3
+45065,SC,0.0,14.36,15.18,"Dominion Energy South Carolina, Inc",5,5.7
+45067,SC,0.0,14.16,14.03,Duke Energy Progress - (NC),2,-0.9
+45069,SC,0.0,14.16,14.03,Duke Energy Progress - (NC),3,-0.9
+45071,SC,0.0,14.4,15.23,"Dominion Energy South Carolina, Inc",8,5.8
+45073,SC,0.0,14.51,14.14,"Duke Energy Carolinas, LLC",5,-2.6
+45075,SC,0.0,14.79,16.57,"Dominion Energy South Carolina, Inc",5,12.1
+45077,SC,0.0,14.47,14.11,"Duke Energy Carolinas, LLC",3,-2.5
+45079,SC,0.0,14.68,16.48,"Dominion Energy South Carolina, Inc",4,12.2
+45081,SC,0.0,14.38,15.25,"Dominion Energy South Carolina, Inc",4,6.0
+45083,SC,0.0,14.47,14.31,"Duke Energy Carolinas, LLC",6,-1.1
+45085,SC,0.0,14.98,14.8,Duke Energy Progress - (NC),4,-1.2
+45087,SC,0.0,14.36,15.14,"Dominion Energy South Carolina, Inc",6,5.5
+45089,SC,0.0,14.85,14.55,Duke Energy Progress - (NC),2,-2.1
+45091,SC,0.0,13.87,13.65,"Duke Energy Carolinas, LLC",6,-1.6
+46003,SD,0.0,,,NorthWestern Energy - (SD),5,
+46005,SD,0.0,,,NorthWestern Energy - (SD),6,
+46007,SD,,,,WAPA-- Western Area Power Administration,2,
+46009,SD,0.0,,,NorthWestern Energy - (SD),6,
+46011,SD,0.0,,,Sioux Valley SW Elec Coop,10,
+46013,SD,0.0,,,NorthWestern Energy - (SD),7,
+46015,SD,0.0,,,NorthWestern Energy - (SD),4,
+46017,SD,0.0,,,"Central Electric Coop, Inc - (SD)",3,
+46019,SD,0.0,,,"Black Hills Power, Inc.",4,
+46021,SD,0.0,,,Montana-Dakota Utilities Co,3,
+46023,SD,0.0,,,NorthWestern Energy - (SD),5,
+46025,SD,0.0,,,NorthWestern Energy - (SD),6,
+46027,SD,0.0,,,Southeastern Electric Coop Inc - (SD),4,
+46029,SD,0.0,,,NorthWestern Energy - (SD),7,
+46031,SD,0.0,14.59,12.99,Montana-Dakota Utilities Co,4,-11.0
+46033,SD,0.0,,,"Black Hills Power, Inc.",3,
+46035,SD,0.0,,,NorthWestern Energy - (SD),4,
+46037,SD,0.0,,,NorthWestern Energy - (SD),7,
+46039,SD,0.0,,,NorthWestern Energy - (SD),7,
+46041,SD,,,,WAPA-- Western Area Power Administration,2,
+46043,SD,0.0,,,NorthWestern Energy - (SD),5,
+46045,SD,0.0,,,NorthWestern Energy - (SD),5,
+46047,SD,0.0,,,"Black Hills Power, Inc.",4,
+46049,SD,0.0,12.77,13.29,NorthWestern Energy - (SD),5,4.1
+46051,SD,0.0,,,Otter Tail Power Co,7,
+46053,SD,0.0,,,Rosebud Electric Coop Inc,3,
+46055,SD,0.0,,,West River Electric Assn Inc,3,
+46057,SD,0.0,,,NorthWestern Energy - (SD),9,
+46059,SD,0.0,,,NorthWestern Energy - (SD),5,
+46061,SD,0.0,,,Northern States Power Co - Minnesota,5,
+46063,SD,0.0,14.59,12.99,Montana-Dakota Utilities Co,3,-11.0
+46065,SD,0.0,,,NorthWestern Energy - (SD),4,
+46067,SD,0.0,,,Northern States Power Co - Minnesota,5,
+46069,SD,0.0,,,NorthWestern Energy - (SD),3,
+46071,SD,0.0,,,West River Electric Assn Inc,4,
+46073,SD,0.0,,,NorthWestern Energy - (SD),5,
+46075,SD,,,,WAPA-- Western Area Power Administration,2,
+46077,SD,0.0,,,NorthWestern Energy - (SD),9,
+46079,SD,0.0,,,Northern States Power Co - Minnesota,6,
+46081,SD,0.0,14.42,15.08,"Black Hills Power, Inc.",3,4.6
+46083,SD,0.035,,,Northern States Power Co - Minnesota,6,
+46085,SD,0.0,,,Rosebud Electric Coop Inc,3,
+46087,SD,0.0,,,Northern States Power Co - Minnesota,4,
+46089,SD,0.0,,,Montana-Dakota Utilities Co,4,
+46091,SD,0.0,,,NorthWestern Energy - (SD),7,
+46093,SD,0.0,,,"Black Hills Power, Inc.",7,
+46095,SD,0.0,10.63,11.88,Rosebud Electric Coop Inc,4,11.7
+46097,SD,0.0,,,Northern States Power Co - Minnesota,7,
+46099,SD,0.0,,,Northern States Power Co - Minnesota,5,
+46101,SD,0.0,,,Northern States Power Co - Minnesota,6,
+46102,SD,0.0,14.26,14.86,West River Electric Assn Inc,4,4.2
+46103,SD,0.0,,,"Black Hills Power, Inc.",4,
+46105,SD,0.0,,,Montana-Dakota Utilities Co,3,
+46107,SD,0.0,,,Montana-Dakota Utilities Co,3,
+46109,SD,0.0,,,Otter Tail Power Co,7,
+46111,SD,0.0,,,Northern States Power Co - Minnesota,5,
+46115,SD,0.0,,,NorthWestern Energy - (SD),6,
+46117,SD,,,,WAPA-- Western Area Power Administration,3,
+46119,SD,0.0,,,Dakota Energy Coop Inc,4,
+46121,SD,,,,WAPA-- Western Area Power Administration,3,
+46123,SD,0.0,,,Rosebud Electric Coop Inc,3,
+46125,SD,0.0,,,Northern States Power Co - Minnesota,7,
+46127,SD,0.168,,,Southeastern Electric Coop Inc - (SD),7,
+46129,SD,0.0,,,Montana-Dakota Utilities Co,3,
+46135,SD,0.0,,,NorthWestern Energy - (SD),5,
+46137,SD,0.0,,,West River Electric Assn Inc,4,
+47001,TN,0.0,12.59,13.78,Knoxville Utilities Board,3,9.5
+47003,TN,0.0,12.36,13.38,Duck River Elec Member Corp,2,8.3
+47005,TN,0.0,13.88,15.11,Benton County,1,8.9
+47007,TN,0.0,12.33,13.04,City of Chattanooga - (TN),4,5.7
+47009,TN,0.0,12.25,13.34,Knoxville Utilities Board,5,8.9
+47011,TN,0.0,12.29,13.0,City of Chattanooga - (TN),3,5.7
+47013,TN,0.002,13.21,13.96,City of Clinton - (TN),4,5.7
+47015,TN,0.0,11.86,12.57,Middle Tennessee E M C,2,6.0
+47017,TN,0.0,12.01,12.8,City of Lexington - (TN),3,6.6
+47019,TN,0.0,12.27,13.01,Johnson City - (TN),4,6.0
+47021,TN,0.0,13.28,13.93,Nashville Electric Service,3,4.9
+47023,TN,0.0,12.84,13.64,Southwest Tennessee E M C,2,6.2
+47025,TN,0.002,12.48,13.25,Powell Valley Electric Coop,3,6.2
+47027,TN,0.0,12.62,13.43,Upper Cumberland E M C,2,6.5
+47029,TN,0.0,13.88,15.11,City of Newport - (TN),2,8.9
+47031,TN,0.0,12.6,13.51,Duck River Elec Member Corp,4,7.2
+47033,TN,0.0,13.09,13.85,Southwest Tennessee E M C,3,5.8
+47035,TN,0.0,12.19,13.08,Volunteer Electric Coop,1,7.3
+47037,TN,0.0,13.47,14.04,Nashville Electric Service,1,4.2
+47039,TN,0.0,12.04,12.8,City of Lexington - (TN),1,6.4
+47041,TN,0.0,11.97,12.71,Middle Tennessee E M C,4,6.2
+47043,TN,0.0,12.68,13.58,Cumberland Elec Member Corp,2,7.1
+47045,TN,0.0,12.79,13.45,Gibson Electric Members Corp,4,5.2
+47047,TN,0.0,12.46,13.25,Southwest Tennessee E M C,3,6.4
+47049,TN,0.0,12.19,13.08,Volunteer Electric Coop,1,7.3
+47051,TN,0.0,12.25,13.19,Duck River Elec Member Corp,4,7.6
+47053,TN,0.0,12.33,13.15,Gibson Electric Members Corp,5,6.7
+47055,TN,0.0,12.5,13.47,Duck River Elec Member Corp,3,7.8
+47057,TN,0.0,12.52,13.66,Knoxville Utilities Board,3,9.1
+47059,TN,0.0,12.25,13.05,Johnson City - (TN),2,6.5
+47061,TN,0.0,12.7,13.64,Duck River Elec Member Corp,3,7.4
+47063,TN,0.0,12.94,13.67,Appalachian Electric Coop,3,5.7
+47065,TN,0.0,12.35,13.05,City of Chattanooga - (TN),3,5.7
+47067,TN,0.0,11.49,12.22,Powell Valley Electric Coop,1,6.4
+47069,TN,0.0,12.5,13.28,Southwest Tennessee E M C,4,6.3
+47071,TN,0.0,12.36,13.08,City of Lexington - (TN),3,5.8
+47073,TN,0.479,12.58,12.75,Kingsport Power Co,3,1.3
+47075,TN,0.0,12.63,13.4,Southwest Tennessee E M C,5,6.1
+47077,TN,0.0,12.53,13.32,Southwest Tennessee E M C,3,6.3
+47079,TN,0.0,11.55,12.29,City of Paris - (TN),1,6.4
+47081,TN,0.0,12.66,13.61,City of Dickson,2,7.5
+47083,TN,0.0,12.66,13.61,City of Dickson,2,7.5
+47085,TN,0.0,13.68,14.24,Meriwether Lewis Electric Coop,1,4.0
+47087,TN,0.0,12.62,13.43,Upper Cumberland E M C,2,6.5
+47089,TN,0.0,12.71,13.88,Knoxville Utilities Board,3,9.3
+47091,TN,0.0,12.34,13.09,"Mountain Electric Coop, Inc",1,6.0
+47093,TN,0.0,12.45,13.59,Knoxville Utilities Board,3,9.2
+47095,TN,0.0,13.0,13.72,Gibson Electric Members Corp,1,5.5
+47097,TN,0.0,13.04,13.81,Southwest Tennessee E M C,4,5.9
+47099,TN,0.0,12.47,13.48,Duck River Elec Member Corp,3,8.2
+47101,TN,0.0,12.85,13.78,Duck River Elec Member Corp,2,7.3
+47103,TN,0.0,12.5,13.47,Duck River Elec Member Corp,3,7.8
+47105,TN,0.0,11.94,12.75,City of Lenoir - (TN),3,6.8
+47107,TN,0.0,12.21,13.06,Volunteer Electric Coop,3,7.0
+47109,TN,0.0,12.67,13.42,Pickwick Electric Coop,1,5.9
+47111,TN,0.0,12.62,13.43,Upper Cumberland E M C,2,6.5
+47113,TN,0.0,12.61,13.35,Southwest Tennessee E M C,4,5.8
+47115,TN,0.0,12.45,13.18,City of Chattanooga - (TN),3,5.9
+47117,TN,0.0,12.33,13.3,Duck River Elec Member Corp,3,7.9
+47119,TN,0.0,11.92,12.7,Middle Tennessee E M C,4,6.5
+47121,TN,0.0,12.19,13.08,Volunteer Electric Coop,1,7.3
+47123,TN,0.0,12.01,12.72,Fort Loudoun Electric Coop,2,5.9
+47125,TN,0.0,12.71,13.61,Cumberland Elec Member Corp,3,7.1
+47127,TN,0.0,12.35,13.38,Duck River Elec Member Corp,2,8.3
+47129,TN,0.0,13.14,13.84,City of Clinton - (TN),3,5.4
+47131,TN,0.0,12.3,13.09,Gibson Electric Members Corp,3,6.4
+47133,TN,0.0,12.36,13.22,Volunteer Electric Coop,3,7.0
+47135,TN,0.0,13.68,14.24,Meriwether Lewis Electric Coop,1,4.0
+47137,TN,0.001,12.37,13.27,Volunteer Electric Coop,3,7.3
+47139,TN,0.0,12.24,13.13,Volunteer Electric Coop,2,7.3
+47141,TN,0.0,12.36,13.21,Volunteer Electric Coop,4,6.9
+47143,TN,0.0,12.33,13.04,City of Chattanooga - (TN),4,5.7
+47145,TN,0.0,12.3,13.13,Volunteer Electric Coop,5,6.7
+47147,TN,0.0,13.35,13.96,Nashville Electric Service,3,4.6
+47149,TN,0.0,12.73,13.4,Nashville Electric Service,3,5.3
+47151,TN,0.001,12.32,13.2,Volunteer Electric Coop,3,7.1
+47153,TN,0.0,12.43,13.03,City of Chattanooga - (TN),2,4.9
+47155,TN,0.0,12.54,13.66,Knoxville Utilities Board,4,9.0
+47157,TN,0.0,12.16,13.24,City of Memphis - (TN),1,8.9
+47159,TN,0.0,11.92,12.65,Middle Tennessee E M C,3,6.1
+47161,TN,0.0,12.99,13.76,Cumberland Elec Member Corp,1,5.9
+47163,TN,0.256,12.15,12.55,Johnson City - (TN),4,3.3
+47165,TN,0.0,13.27,13.89,Nashville Electric Service,4,4.7
+47167,TN,0.0,12.76,13.56,Southwest Tennessee E M C,3,6.3
+47169,TN,0.0,11.81,12.51,Middle Tennessee E M C,2,5.9
+47171,TN,0.0,12.11,12.76,City of Elizabethton - (TN),4,5.4
+47173,TN,0.0,12.57,13.72,Knoxville Utilities Board,4,9.1
+47175,TN,0.0,12.93,13.69,Sequachee Valley Electric Coop,2,5.9
+47177,TN,0.0,12.69,13.48,"Caney Fork Electric Coop, Inc",2,6.2
+47179,TN,0.295,12.43,12.79,Johnson City - (TN),4,2.9
+47181,TN,0.0,12.41,13.03,Tennessee Valley Electric Coop,1,5.0
+47183,TN,0.0,12.31,13.11,Gibson Electric Members Corp,3,6.5
+47185,TN,0.0,12.45,13.32,Volunteer Electric Coop,4,7.0
+47187,TN,0.0,12.7,13.37,Nashville Electric Service,4,5.3
+47189,TN,0.0,12.75,13.38,Nashville Electric Service,2,4.9
+48001,TX,0.0,12.38,12.88,Trinity Valley Elec Coop Inc,3,4.1
+48003,TX,0.0,13.18,13.8,Southwestern Public Service Co,3,4.7
+48005,TX,0.0,13.33,14.35,Sam Houston Electric Coop Inc,4,7.6
+48007,TX,0.0,13.99,14.16,San Patricio Electric Coop Inc,2,1.2
+48009,TX,0.0,12.65,15.07,"Tri-County Electric Coop, Inc (TX)",7,19.1
+48011,TX,0.0,13.43,14.01,Southwestern Public Service Co,3,4.3
+48013,TX,0.0,12.39,12.38,City of San Antonio - (TX),4,-0.1
+48015,TX,0.0,12.05,12.16,"Bluebonnet Electric Coop, Inc",5,0.9
+48017,TX,0.0,13.24,13.83,Southwestern Public Service Co,3,4.4
+48019,TX,0.0,12.43,12.42,City of San Antonio - (TX),2,-0.1
+48021,TX,0.0,11.54,11.69,"Bluebonnet Electric Coop, Inc",5,1.3
+48023,TX,0.0,12.65,15.07,"Tri-County Electric Coop, Inc (TX)",6,19.1
+48025,TX,0.0,11.64,11.92,Karnes Electric Coop Inc,3,2.3
+48027,TX,0.0,12.34,12.78,"Pedernales Electric Coop, Inc",5,3.6
+48029,TX,0.0,12.35,12.46,City of San Antonio - (TX),5,0.9
+48031,TX,0.0,12.11,12.7,"Pedernales Electric Coop, Inc",2,4.8
+48033,TX,0.0,13.2,13.78,Southwestern Public Service Co,4,4.4
+48035,TX,0.0,12.94,13.57,United Electric Coop Service Inc - (TX),4,4.9
+48037,TX,0.0,12.12,12.74,Southwestern Electric Power Co,3,5.1
+48039,TX,0.0,13.42,14.55,"Jackson Electric Coop, Inc - (TX)",3,8.4
+48041,TX,0.0,13.59,13.8,Entergy Texas Inc.,6,1.6
+48043,TX,0.0,18.51,18.29,"Rio Grande Electric Coop, Inc",2,-1.2
+48045,TX,0.0,13.37,13.98,Southwestern Public Service Co,4,4.5
+48047,TX,0.0,10.89,11.27,Magic Valley Electric Coop Inc,4,3.5
+48049,TX,0.0,15.52,15.65,Comanche County Elec Coop Assn,4,0.9
+48051,TX,0.0,13.09,13.22,Entergy Texas Inc.,5,1.0
+48053,TX,0.0,12.22,12.75,"Pedernales Electric Coop, Inc",3,4.4
+48055,TX,0.0,12.11,12.39,"Pedernales Electric Coop, Inc",6,2.4
+48057,TX,0.0,12.67,13.3,"Victoria Electric Coop, Inc",3,5.0
+48059,TX,0.0,15.41,16.0,Taylor Electric Coop Inc - (TX),4,3.8
+48061,TX,0.0,10.88,10.7,Magic Valley Electric Coop Inc,3,-1.6
+48063,TX,0.0,12.22,12.66,Southwestern Electric Power Co,3,3.6
+48065,TX,0.0,13.35,13.94,Southwestern Public Service Co,1,4.4
+48067,TX,0.0,12.18,12.74,Southwestern Electric Power Co,4,4.6
+48069,TX,0.0,13.18,13.76,Southwestern Public Service Co,5,4.4
+48071,TX,0.0,13.66,13.89,Entergy Texas Inc.,2,1.7
+48073,TX,0.0,15.74,15.02,Cherokee County Elec Coop Assn - (TX),3,-4.6
+48075,TX,0.0,11.73,12.34,Southwestern Electric Power Co,6,5.2
+48077,TX,0.0,15.56,15.33,Wise Electric Coop Inc,4,-1.5
+48079,TX,0.0,13.2,13.8,Southwestern Public Service Co,4,4.5
+48081,TX,0.0,14.34,15.11,Taylor Electric Coop Inc - (TX),5,5.4
+48083,TX,0.0,15.37,16.14,Taylor Electric Coop Inc - (TX),5,5.0
+48085,TX,0.0,13.93,13.78,"Denton County Elec Coop, Inc",7,-1.1
+48087,TX,0.0,12.23,12.81,Southwestern Electric Power Co,3,4.8
+48089,TX,0.0,12.1,12.23,"Bluebonnet Electric Coop, Inc",7,1.1
+48091,TX,0.0,12.4,12.47,City of San Antonio - (TX),4,0.5
+48093,TX,0.0,13.27,13.81,United Electric Coop Service Inc - (TX),5,4.0
+48095,TX,0.0,12.99,13.87,Concho Valley Elec Coop Inc,5,6.8
+48097,TX,0.0,14.44,14.21,"Denton County Elec Coop, Inc",6,-1.6
+48099,TX,0.0,13.05,13.43,United Electric Coop Service Inc - (TX),5,2.9
+48101,TX,0.0,12.75,13.37,Southwestern Public Service Co,4,4.8
+48103,TX,,,,,2,
+48105,TX,0.0,16.59,16.88,"Rio Grande Electric Coop, Inc",4,1.8
+48107,TX,0.0,12.75,13.37,Southwestern Public Service Co,3,4.8
+48109,TX,0.0,13.61,13.99,El Paso Electric Co,3,2.8
+48111,TX,0.0,13.33,13.91,Southwestern Public Service Co,4,4.4
+48113,TX,0.0,12.3,12.79,"Farmers Electric Coop, Inc - (TX)",6,4.0
+48115,TX,0.0,13.18,13.8,Southwestern Public Service Co,3,4.7
+48117,TX,0.0,13.29,13.87,Southwestern Public Service Co,2,4.3
+48119,TX,0.0,11.8,12.14,"Farmers Electric Coop, Inc - (TX)",3,2.9
+48121,TX,0.0,13.49,13.8,"Denton County Elec Coop, Inc",8,2.4
+48123,TX,0.0,12.16,11.76,Guadalupe Valley Elec Coop Inc,6,-3.3
+48125,TX,0.0,10.61,11.34,South Plains Electric Coop Inc,3,6.8
+48127,TX,0.0,13.59,13.88,"Medina Electric Coop, Inc",3,2.1
+48129,TX,0.0,12.88,13.46,Southwestern Public Service Co,4,4.5
+48131,TX,0.0,12.69,13.26,"Medina Electric Coop, Inc",3,4.4
+48133,TX,0.0,13.54,14.38,United Electric Coop Service Inc - (TX),6,6.2
+48135,TX,0.0,13.35,13.94,Southwestern Public Service Co,3,4.4
+48137,TX,0.0,12.35,12.87,"Pedernales Electric Coop, Inc",6,4.2
+48139,TX,0.0,13.56,13.96,United Electric Coop Service Inc - (TX),4,3.0
+48141,TX,0.0,13.61,13.99,El Paso Electric Co,2,2.8
+48143,TX,0.0,13.0,13.91,United Electric Coop Service Inc - (TX),3,7.0
+48145,TX,0.0,13.71,13.91,Entergy Texas Inc.,4,1.5
+48147,TX,0.0,14.15,14.65,"Grayson-Collin Elec Coop, Inc",6,3.5
+48149,TX,0.0,12.21,12.04,"Bluebonnet Electric Coop, Inc",7,-1.4
+48151,TX,0.0,14.83,15.21,Taylor Electric Coop Inc - (TX),4,2.6
+48153,TX,0.0,12.75,13.37,Southwestern Public Service Co,4,4.8
+48155,TX,0.0,12.71,13.84,Southwestern Public Service Co,5,8.9
+48157,TX,,,,,1,
+48159,TX,0.0,12.03,12.53,Southwestern Electric Power Co,5,4.1
+48161,TX,0.0,15.59,14.86,Houston County Elec Coop Inc,4,-4.7
+48163,TX,0.0,11.42,11.84,"Medina Electric Coop, Inc",3,3.6
+48165,TX,0.0,13.15,13.77,Southwestern Public Service Co,4,4.7
+48167,TX,0.0,13.66,13.89,Entergy Texas Inc.,3,1.7
+48169,TX,0.0,12.65,13.24,Southwestern Public Service Co,4,4.7
+48171,TX,0.0,12.11,12.7,"Pedernales Electric Coop, Inc",4,4.8
+48173,TX,0.0,12.73,13.5,Concho Valley Elec Coop Inc,2,6.1
+48175,TX,0.0,12.29,11.93,Guadalupe Valley Elec Coop Inc,5,-2.9
+48177,TX,0.0,11.93,11.75,"Bluebonnet Electric Coop, Inc",7,-1.6
+48179,TX,0.0,12.86,13.43,Southwestern Public Service Co,3,4.5
+48181,TX,0.0,14.42,14.21,"Denton County Elec Coop, Inc",7,-1.5
+48183,TX,0.0,12.17,12.68,Southwestern Electric Power Co,3,4.2
+48185,TX,0.0,13.72,14.01,Entergy Texas Inc.,3,2.1
+48187,TX,0.0,12.32,12.39,City of San Antonio - (TX),7,0.6
+48189,TX,0.0,12.72,13.33,Southwestern Public Service Co,5,4.8
+48191,TX,0.0,11.62,12.24,Southwestern Electric Power Co,4,5.3
+48193,TX,0.0,13.05,13.43,United Electric Coop Service Inc - (TX),4,2.9
+48195,TX,0.0,13.29,13.88,Southwestern Public Service Co,4,4.5
+48197,TX,0.0,10.35,11.02,South Plains Electric Coop Inc,4,6.4
+48199,TX,0.0,13.5,13.94,Entergy Texas Inc.,2,3.3
+48201,TX,0.0,13.7,13.91,Entergy Texas Inc.,3,1.5
+48203,TX,0.0,11.99,12.54,Southwestern Electric Power Co,3,4.6
+48205,TX,0.0,13.33,13.91,Southwestern Public Service Co,3,4.4
+48207,TX,0.0,12.73,14.94,"Tri-County Electric Coop, Inc (TX)",3,17.3
+48209,TX,0.0,12.04,12.5,"Pedernales Electric Coop, Inc",3,3.8
+48211,TX,0.0,13.39,13.97,Southwestern Public Service Co,3,4.4
+48213,TX,0.0,11.26,12.24,Trinity Valley Elec Coop Inc,2,8.8
+48215,TX,0.0,10.2,10.51,Magic Valley Electric Coop Inc,3,3.0
+48217,TX,0.0,14.97,14.71,"HILCO Electric Cooperative, Inc.",5,-1.8
+48219,TX,0.0,12.58,13.2,Southwestern Public Service Co,4,5.0
+48221,TX,0.0,12.8,14.56,"Tri-County Electric Coop, Inc (TX)",5,13.8
+48223,TX,0.0,11.97,12.43,Southwestern Electric Power Co,4,3.8
+48225,TX,0.0,13.79,13.96,Entergy Texas Inc.,3,1.2
+48227,TX,0.0,8.99,10.35,"Lyntegar Electric Coop, Inc",2,15.1
+48229,TX,0.0,13.61,13.99,El Paso Electric Co,2,2.8
+48231,TX,0.0,11.94,12.71,"Farmers Electric Coop, Inc - (TX)",6,6.5
+48233,TX,0.0,13.28,13.88,Southwestern Public Service Co,3,4.5
+48235,TX,0.0,12.99,13.87,Concho Valley Elec Coop Inc,4,6.8
+48237,TX,0.0,13.09,15.11,"Tri-County Electric Coop, Inc (TX)",6,15.5
+48239,TX,0.0,12.57,12.32,Guadalupe Valley Elec Coop Inc,5,-2.0
+48241,TX,0.0,13.45,13.95,Entergy Texas Inc.,6,3.7
+48243,TX,0.0,18.51,18.29,"Rio Grande Electric Coop, Inc",2,-1.2
+48245,TX,0.0,13.66,13.89,Entergy Texas Inc.,1,1.7
+48247,TX,0.0,12.1,12.54,"Medina Electric Coop, Inc",2,3.6
+48249,TX,0.0,13.79,14.35,Nueces Electric Cooperative,3,4.0
+48251,TX,0.0,13.45,14.12,United Electric Coop Service Inc - (TX),4,5.1
+48253,TX,0.0,14.83,15.21,Taylor Electric Coop Inc - (TX),3,2.6
+48255,TX,0.0,12.19,11.71,Guadalupe Valley Elec Coop Inc,4,-4.0
+48257,TX,0.0,11.39,12.09,"Farmers Electric Coop, Inc - (TX)",3,6.2
+48259,TX,0.0,12.33,12.51,City of San Antonio - (TX),5,1.5
+48261,TX,0.0,10.64,11.0,Magic Valley Electric Coop Inc,3,3.5
+48263,TX,0.0,10.82,11.34,South Plains Electric Coop Inc,4,4.8
+48265,TX,0.0,12.0,12.58,"Pedernales Electric Coop, Inc",4,4.8
+48267,TX,0.0,12.11,12.7,"Pedernales Electric Coop, Inc",3,4.8
+48269,TX,0.0,11.89,13.72,"Tri-County Electric Coop, Inc (TX)",3,15.4
+48271,TX,0.0,12.34,12.85,"Pedernales Electric Coop, Inc",4,4.1
+48273,TX,0.0,13.69,14.46,Nueces Electric Cooperative,2,5.6
+48275,TX,0.0,12.65,15.07,"Tri-County Electric Coop, Inc (TX)",2,19.1
+48277,TX,0.0,14.64,14.77,Lamar County Elec Coop Assn,4,0.9
+48279,TX,0.0,12.65,13.25,Southwestern Public Service Co,4,4.8
+48281,TX,0.0,12.28,12.75,"Pedernales Electric Coop, Inc",4,3.8
+48283,TX,0.0,11.42,11.84,"Medina Electric Coop, Inc",3,3.6
+48285,TX,0.0,12.93,12.63,Guadalupe Valley Elec Coop Inc,9,-2.3
+48287,TX,0.0,11.92,11.99,"Bluebonnet Electric Coop, Inc",5,0.5
+48289,TX,0.0,13.87,14.05,Entergy Texas Inc.,4,1.3
+48291,TX,0.0,13.5,13.94,Entergy Texas Inc.,4,3.3
+48293,TX,0.0,13.77,13.95,Entergy Texas Inc.,4,1.3
+48295,TX,0.0,13.31,13.91,Southwestern Public Service Co,2,4.5
+48297,TX,0.0,12.54,13.03,Nueces Electric Cooperative,4,3.9
+48299,TX,0.0,12.18,12.7,"Pedernales Electric Coop, Inc",4,4.3
+48301,TX,,,,,1,
+48303,TX,0.0,12.61,,Southwestern Public Service Co,4,
+48305,TX,0.0,12.61,13.24,Southwestern Public Service Co,4,5.0
+48307,TX,0.0,11.03,12.17,"Central Texas Elec Coop, Inc",4,10.3
+48309,TX,0.0,14.53,14.44,"HILCO Electric Cooperative, Inc.",5,-0.6
+48311,TX,0.0,12.35,12.82,"Medina Electric Coop, Inc",5,3.8
+48313,TX,0.0,13.89,14.14,Entergy Texas Inc.,4,1.8
+48315,TX,0.0,12.11,12.63,Southwestern Electric Power Co,2,4.3
+48317,TX,0.0,8.99,10.35,"Lyntegar Electric Coop, Inc",2,15.1
+48319,TX,0.0,12.11,12.7,"Pedernales Electric Coop, Inc",5,4.8
+48321,TX,0.0,13.4,14.45,"Jackson Electric Coop, Inc - (TX)",5,7.8
+48323,TX,0.0,18.51,18.29,"Rio Grande Electric Coop, Inc",2,-1.2
+48325,TX,0.0,12.39,12.39,City of San Antonio - (TX),7,0.0
+48327,TX,0.0,12.13,12.73,"Pedernales Electric Coop, Inc",5,4.9
+48329,TX,0.0,13.35,13.94,Southwestern Public Service Co,2,4.4
+48331,TX,0.0,13.25,13.42,Entergy Texas Inc.,5,1.3
+48333,TX,0.0,14.19,13.47,Hamilton County Elec Coop Assn,4,-5.1
+48335,TX,0.0,14.2,14.7,Taylor Electric Coop Inc - (TX),4,3.5
+48337,TX,0.0,14.88,15.39,Wise Electric Coop Inc,6,3.4
+48339,TX,0.0,13.57,14.03,Entergy Texas Inc.,5,3.4
+48341,TX,0.0,13.33,13.91,Southwestern Public Service Co,2,4.4
+48343,TX,0.0,12.17,12.73,Southwestern Electric Power Co,3,4.6
+48345,TX,0.0,12.75,13.37,Southwestern Public Service Co,4,4.8
+48347,TX,0.0,13.56,14.08,Deep East Texas Elec Coop Inc,4,3.8
+48349,TX,0.0,14.25,12.92,"Navarro County Elec Coop, Inc",2,-9.3
+48351,TX,0.0,13.59,13.91,Entergy Texas Inc.,4,2.4
+48353,TX,0.0,14.2,14.7,Taylor Electric Coop Inc - (TX),5,3.5
+48355,TX,0.0,13.79,14.35,Nueces Electric Cooperative,4,4.0
+48357,TX,0.0,13.31,13.91,Southwestern Public Service Co,2,4.5
+48359,TX,0.0,13.27,13.84,Southwestern Public Service Co,3,4.3
+48361,TX,0.0,13.63,13.9,Entergy Texas Inc.,2,2.0
+48363,TX,0.0,12.8,14.56,"Tri-County Electric Coop, Inc (TX)",5,13.8
+48365,TX,0.0,12.18,12.84,Southwestern Electric Power Co,4,5.4
+48367,TX,0.0,13.05,14.89,"Tri-County Electric Coop, Inc (TX)",4,14.1
+48369,TX,0.0,13.22,13.81,Southwestern Public Service Co,3,4.4
+48371,TX,0.0,16.59,16.88,"Rio Grande Electric Coop, Inc",5,1.8
+48373,TX,0.0,13.5,13.94,Entergy Texas Inc.,3,3.3
+48375,TX,0.0,13.33,13.91,Southwestern Public Service Co,2,4.4
+48377,TX,0.0,18.51,18.29,"Rio Grande Electric Coop, Inc",2,-1.2
+48379,TX,0.0,11.97,12.43,Southwestern Electric Power Co,4,3.8
+48381,TX,0.0,13.43,14.01,Southwestern Public Service Co,3,4.3
+48383,TX,0.0,12.99,13.87,Concho Valley Elec Coop Inc,4,6.8
+48385,TX,0.0,12.13,12.7,"Pedernales Electric Coop, Inc",5,4.6
+48387,TX,0.0,12.22,12.78,Southwestern Electric Power Co,5,4.6
+48389,TX,0.0,18.51,18.29,"Rio Grande Electric Coop, Inc",4,-1.2
+48391,TX,0.0,12.72,12.96,"Victoria Electric Coop, Inc",3,1.9
+48393,TX,0.0,13.39,13.97,Southwestern Public Service Co,3,4.4
+48395,TX,0.0,13.48,13.64,Entergy Texas Inc.,5,1.2
+48397,TX,0.0,11.51,11.95,"Farmers Electric Coop, Inc - (TX)",2,3.8
+48399,TX,0.0,14.34,15.11,Taylor Electric Coop Inc - (TX),4,5.4
+48401,TX,0.0,12.52,13.04,Southwestern Electric Power Co,6,4.2
+48403,TX,0.0,13.05,14.07,Deep East Texas Elec Coop Inc,3,7.8
+48405,TX,0.0,13.1,14.05,Deep East Texas Elec Coop Inc,2,7.3
+48407,TX,0.0,13.5,13.94,Entergy Texas Inc.,2,3.3
+48409,TX,0.0,13.99,14.16,San Patricio Electric Coop Inc,2,1.2
+48411,TX,0.0,12.18,12.7,"Pedernales Electric Coop, Inc",5,4.3
+48413,TX,0.0,12.24,12.78,"Pedernales Electric Coop, Inc",3,4.4
+48415,TX,0.0,13.72,13.33,"Big Country Electric Coop, Inc",2,-2.9
+48417,TX,0.0,14.97,15.3,Taylor Electric Coop Inc - (TX),6,2.2
+48419,TX,0.0,12.3,12.93,Southwestern Electric Power Co,4,5.1
+48421,TX,0.0,13.33,13.91,Southwestern Public Service Co,3,4.4
+48423,TX,0.0,12.45,12.84,Southwestern Electric Power Co,5,3.1
+48425,TX,0.0,13.0,13.91,United Electric Coop Service Inc - (TX),3,7.0
+48427,TX,0.0,10.57,10.9,Magic Valley Electric Coop Inc,3,3.2
+48429,TX,0.0,13.19,14.04,United Electric Coop Service Inc - (TX),6,6.5
+48431,TX,0.0,12.73,13.5,Concho Valley Elec Coop Inc,3,6.1
+48433,TX,0.0,11.98,13.7,"Tri-County Electric Coop, Inc (TX)",4,14.4
+48435,TX,0.0,12.24,12.78,"Pedernales Electric Coop, Inc",3,4.4
+48437,TX,0.0,13.37,13.98,Southwestern Public Service Co,4,4.5
+48439,TX,0.0,13.38,13.74,"Denton County Elec Coop, Inc",4,2.6
+48441,TX,0.0,15.37,16.14,Taylor Electric Coop Inc - (TX),3,5.0
+48443,TX,0.0,18.51,18.29,"Rio Grande Electric Coop, Inc",2,-1.2
+48445,TX,0.0,13.18,13.8,Southwestern Public Service Co,4,4.7
+48447,TX,0.0,12.73,14.94,"Tri-County Electric Coop, Inc (TX)",4,17.3
+48449,TX,0.0,12.23,12.75,Southwestern Electric Power Co,4,4.2
+48451,TX,0.0,12.99,13.87,Concho Valley Elec Coop Inc,5,6.8
+48453,TX,0.0,12.31,12.81,Austin Energy,4,4.1
+48455,TX,0.0,13.62,13.99,Entergy Texas Inc.,4,2.7
+48457,TX,0.0,13.5,13.94,Entergy Texas Inc.,2,3.3
+48459,TX,0.0,12.22,12.66,Southwestern Electric Power Co,3,3.6
+48461,TX,0.0,13.55,14.65,"Southwest Texas Elec Coop, Inc",3,8.1
+48463,TX,0.0,13.03,13.35,"Bandera Electric Coop, Inc",4,2.5
+48465,TX,0.0,16.59,16.88,"Rio Grande Electric Coop, Inc",3,1.8
+48467,TX,0.0,11.81,12.39,Southwestern Electric Power Co,6,4.9
+48469,TX,0.0,12.42,11.93,Guadalupe Valley Elec Coop Inc,3,-3.9
+48471,TX,0.0,13.64,14.07,Entergy Texas Inc.,4,3.1
+48473,TX,0.0,13.72,14.01,Entergy Texas Inc.,5,2.1
+48475,TX,,,,,2,
+48477,TX,0.0,13.17,13.38,Entergy Texas Inc.,4,1.6
+48479,TX,0.0,13.59,13.88,"Medina Electric Coop, Inc",3,2.1
+48481,TX,0.0,13.4,14.45,"Jackson Electric Coop, Inc - (TX)",4,7.8
+48483,TX,0.0,12.84,13.42,Southwestern Public Service Co,4,4.5
+48485,TX,,,,,4,
+48487,TX,0.0,13.11,14.33,Southwestern Public Service Co,5,9.3
+48489,TX,0.0,10.2,10.51,Magic Valley Electric Coop Inc,2,3.0
+48491,TX,0.0,12.39,12.87,Austin Energy,7,3.8
+48493,TX,0.0,12.4,12.32,City of San Antonio - (TX),5,-0.7
+48495,TX,,,,,2,
+48497,TX,0.0,13.58,13.83,"Denton County Elec Coop, Inc",6,1.9
+48499,TX,0.0,12.03,12.47,Southwestern Electric Power Co,5,3.7
+48501,TX,0.0,13.15,13.77,Southwestern Public Service Co,3,4.7
+48503,TX,0.0,13.0,13.91,United Electric Coop Service Inc - (TX),4,7.0
+48505,TX,0.0,12.1,12.54,"Medina Electric Coop, Inc",2,3.6
+48507,TX,0.0,13.59,13.88,"Medina Electric Coop, Inc",3,2.1
+49001,UT,0.0,12.52,13.52,PacifiCorp,2,8.0
+49003,UT,0.0,12.52,13.52,PacifiCorp,3,8.0
+49005,UT,0.0,12.53,13.51,PacifiCorp,3,7.9
+49007,UT,0.0,12.52,13.52,PacifiCorp,3,8.0
+49009,UT,0.0,,,Moon Lake Electric Assn Inc,3,
+49011,UT,0.0,12.53,13.52,PacifiCorp,3,7.9
+49013,UT,0.0,12.47,13.47,PacifiCorp,2,8.0
+49015,UT,0.0,12.52,13.52,PacifiCorp,1,8.0
+49017,UT,0.0,12.51,13.5,PacifiCorp,3,7.9
+49019,UT,0.0,12.52,13.52,PacifiCorp,1,8.0
+49021,UT,0.0,12.41,13.38,PacifiCorp,5,7.8
+49023,UT,0.0,12.52,13.52,PacifiCorp,4,8.0
+49025,UT,0.0,11.45,11.62,"Garkane Energy Coop, Inc",1,1.5
+49027,UT,0.0,12.42,13.4,PacifiCorp,8,7.9
+49029,UT,0.0,12.52,13.52,PacifiCorp,2,8.0
+49031,UT,0.0,12.51,13.5,PacifiCorp,2,7.9
+49033,UT,0.0,12.52,13.52,PacifiCorp,1,8.0
+49035,UT,0.0,,,PacifiCorp,3,
+49037,UT,0.0,,,PacifiCorp,5,
+49039,UT,0.0,12.52,13.52,PacifiCorp,6,8.0
+49041,UT,0.0,12.51,13.5,PacifiCorp,3,7.9
+49043,UT,0.0,12.52,13.52,PacifiCorp,2,8.0
+49045,UT,0.0,12.52,13.52,PacifiCorp,3,8.0
+49047,UT,0.0,,,PacifiCorp,3,
+49049,UT,0.0,12.41,13.31,PacifiCorp,8,7.2
+49051,UT,0.0,12.47,13.47,PacifiCorp,3,8.0
+49053,UT,0.0,12.38,13.33,PacifiCorp,8,7.7
+49055,UT,0.0,11.45,11.62,"Garkane Energy Coop, Inc",1,1.5
+49057,UT,0.0,12.52,13.52,PacifiCorp,1,8.0
+50001,VT,0.0,22.25,23.43,Green Mountain Power Corp,2,5.3
+50003,VT,0.0,22.09,23.29,Green Mountain Power Corp,1,5.4
+50005,VT,0.0,22.25,23.43,Green Mountain Power Corp,5,5.3
+50007,VT,0.0,22.04,23.2,Green Mountain Power Corp,3,5.3
+50009,VT,0.0,22.25,23.43,Green Mountain Power Corp,3,5.3
+50011,VT,0.0,22.25,23.43,Green Mountain Power Corp,4,5.3
+50013,VT,0.0,23.26,24.33,"Vermont Electric Cooperative, Inc",1,4.6
+50015,VT,0.0,22.25,23.43,Green Mountain Power Corp,7,5.3
+50017,VT,0.0,22.09,23.29,Green Mountain Power Corp,2,5.4
+50019,VT,0.0,22.25,23.43,Green Mountain Power Corp,7,5.3
+50021,VT,0.0,22.09,23.29,Green Mountain Power Corp,1,5.4
+50023,VT,0.0,22.09,23.29,Green Mountain Power Corp,4,5.4
+50025,VT,0.0,22.09,23.29,Green Mountain Power Corp,2,5.4
+50027,VT,0.0,22.09,23.29,Green Mountain Power Corp,2,5.4
+51001,VA,1.0,14.08,15.19,Virginia Electric & Power Co,2,7.9
+51003,VA,1.0,14.61,15.52,Virginia Electric & Power Co,4,6.3
+51005,VA,1.0,14.09,15.2,Virginia Electric & Power Co,3,7.8
+51007,VA,1.0,14.13,15.2,Virginia Electric & Power Co,2,7.6
+51009,VA,1.0,14.59,15.52,Virginia Electric & Power Co,3,6.4
+51011,VA,1.0,14.61,15.52,Virginia Electric & Power Co,4,6.3
+51013,VA,1.0,14.09,15.2,Virginia Electric & Power Co,1,7.8
+51015,VA,1.0,14.11,15.19,Virginia Electric & Power Co,4,7.6
+51017,VA,1.0,14.09,15.2,Virginia Electric & Power Co,2,7.8
+51019,VA,1.0,14.59,15.52,Virginia Electric & Power Co,4,6.4
+51021,VA,1.0,17.02,17.16,Appalachian Power Co,1,0.9
+51023,VA,1.0,14.57,15.52,Virginia Electric & Power Co,3,6.5
+51025,VA,1.0,14.13,15.19,Virginia Electric & Power Co,3,7.5
+51027,VA,1.0,14.57,15.52,Virginia Electric & Power Co,2,6.5
+51029,VA,1.0,14.61,15.52,Virginia Electric & Power Co,4,6.3
+51031,VA,1.0,14.61,15.52,Virginia Electric & Power Co,4,6.3
+51033,VA,1.0,14.15,15.22,Virginia Electric & Power Co,2,7.6
+51035,VA,1.0,14.57,15.52,Virginia Electric & Power Co,2,6.5
+51036,VA,1.0,14.09,15.2,Virginia Electric & Power Co,1,7.8
+51037,VA,1.0,14.13,15.19,Virginia Electric & Power Co,3,7.5
+51041,VA,1.0,14.13,15.2,Virginia Electric & Power Co,2,7.6
+51043,VA,1.0,13.98,15.04,Virginia Electric & Power Co,4,7.5
+51045,VA,1.0,17.02,17.16,Appalachian Power Co,2,0.9
+51047,VA,1.0,14.15,15.22,Virginia Electric & Power Co,3,7.6
+51049,VA,1.0,14.15,15.22,Virginia Electric & Power Co,3,7.5
+51051,VA,0.954,16.89,17.08,Appalachian Power Co,2,1.1
+51053,VA,1.0,14.12,15.2,Virginia Electric & Power Co,3,7.6
+51057,VA,1.0,14.15,15.22,Virginia Electric & Power Co,2,7.6
+51061,VA,1.0,13.99,15.06,Virginia Electric & Power Co,3,7.6
+51063,VA,1.0,17.02,17.16,Appalachian Power Co,1,0.9
+51065,VA,1.0,14.59,15.52,Virginia Electric & Power Co,3,6.4
+51069,VA,1.0,14.53,15.16,Rappahannock Electric Coop,2,4.4
+51071,VA,1.0,17.02,17.16,Appalachian Power Co,2,0.9
+51073,VA,1.0,14.09,15.2,Virginia Electric & Power Co,1,7.8
+51075,VA,1.0,14.17,15.23,Virginia Electric & Power Co,3,7.4
+51077,VA,1.0,17.02,17.16,Appalachian Power Co,1,0.9
+51079,VA,1.0,14.16,15.21,Virginia Electric & Power Co,4,7.4
+51081,VA,1.0,14.1,15.19,Virginia Electric & Power Co,2,7.7
+51083,VA,1.0,14.11,15.2,Virginia Electric & Power Co,3,7.7
+51085,VA,1.0,14.15,15.22,Virginia Electric & Power Co,2,7.6
+51087,VA,1.0,14.09,15.2,Virginia Electric & Power Co,1,7.8
+51089,VA,1.0,14.58,15.52,Virginia Electric & Power Co,4,6.5
+51091,VA,1.0,13.81,14.49,Shenandoah Valley Elec Coop,2,5.0
+51093,VA,1.0,14.09,15.19,Virginia Electric & Power Co,4,7.8
+51095,VA,1.0,14.09,15.2,Virginia Electric & Power Co,1,7.8
+51097,VA,1.0,14.15,15.22,Virginia Electric & Power Co,2,7.6
+51099,VA,1.0,14.11,15.2,Virginia Electric & Power Co,2,7.7
+51101,VA,1.0,14.15,15.22,Virginia Electric & Power Co,2,7.6
+51103,VA,1.0,14.11,15.2,Virginia Electric & Power Co,2,7.7
+51105,VA,0.0,13.64,14.6,Kentucky Utilities Co,2,7.1
+51107,VA,1.0,13.93,15.03,Virginia Electric & Power Co,2,7.9
+51109,VA,1.0,14.17,15.23,Virginia Electric & Power Co,3,7.4
+51111,VA,1.0,14.13,15.19,Virginia Electric & Power Co,3,7.5
+51113,VA,1.0,14.15,15.22,Virginia Electric & Power Co,2,7.6
+51115,VA,1.0,14.09,15.2,Virginia Electric & Power Co,1,7.8
+51117,VA,1.0,14.13,15.19,Virginia Electric & Power Co,3,7.5
+51119,VA,1.0,14.09,15.2,Virginia Electric & Power Co,1,7.8
+51121,VA,1.0,17.02,17.18,Appalachian Power Co,4,0.9
+51125,VA,1.0,14.57,15.49,Virginia Electric & Power Co,4,6.4
+51127,VA,1.0,14.09,15.2,Virginia Electric & Power Co,1,7.8
+51131,VA,1.0,13.02,14.4,A & N Electric Coop,1,10.6
+51133,VA,1.0,14.11,15.2,Virginia Electric & Power Co,2,7.7
+51135,VA,1.0,14.13,15.2,Virginia Electric & Power Co,3,7.6
+51137,VA,1.0,14.17,15.23,Virginia Electric & Power Co,3,7.4
+51139,VA,1.0,14.14,15.19,Virginia Electric & Power Co,3,7.5
+51141,VA,1.0,16.86,17.06,Appalachian Power Co,2,1.2
+51143,VA,1.0,14.59,15.51,Virginia Electric & Power Co,5,6.3
+51145,VA,1.0,14.13,15.2,Virginia Electric & Power Co,2,7.6
+51147,VA,1.0,14.15,15.22,Virginia Electric & Power Co,3,7.5
+51149,VA,1.0,14.12,15.2,Virginia Electric & Power Co,3,7.6
+51153,VA,1.0,13.93,15.03,Virginia Electric & Power Co,2,7.9
+51155,VA,1.0,17.02,17.16,Appalachian Power Co,2,0.9
+51157,VA,1.0,14.15,15.22,Virginia Electric & Power Co,2,7.6
+51163,VA,1.0,14.08,15.17,Virginia Electric & Power Co,3,7.7
+51165,VA,1.0,14.12,15.17,Virginia Electric & Power Co,5,7.4
+51167,VA,0.954,16.89,17.08,Appalachian Power Co,2,1.1
+51169,VA,0.916,16.66,16.87,Appalachian Power Co,4,1.2
+51171,VA,1.0,14.14,15.19,Virginia Electric & Power Co,3,7.5
+51173,VA,1.0,17.02,17.16,Appalachian Power Co,1,0.9
+51175,VA,1.0,14.09,15.18,Virginia Electric & Power Co,5,7.7
+51177,VA,1.0,14.15,15.22,Virginia Electric & Power Co,2,7.6
+51179,VA,1.0,14.0,15.06,Virginia Electric & Power Co,4,7.6
+51181,VA,1.0,14.09,15.19,Virginia Electric & Power Co,3,7.8
+51183,VA,1.0,14.13,15.19,Virginia Electric & Power Co,6,7.5
+51185,VA,1.0,14.57,15.52,Virginia Electric & Power Co,3,6.5
+51187,VA,1.0,14.14,15.19,Virginia Electric & Power Co,4,7.5
+51191,VA,0.972,16.85,17.01,Appalachian Power Co,2,1.0
+51193,VA,1.0,14.11,15.2,Virginia Electric & Power Co,2,7.7
+51195,VA,0.941,16.82,17.01,Appalachian Power Co,3,1.2
+51197,VA,1.0,17.02,17.16,Appalachian Power Co,1,0.9
+51199,VA,1.0,14.09,15.2,Virginia Electric & Power Co,1,7.8
+51510,VA,1.0,14.09,15.2,Virginia Electric & Power Co,1,7.8
+51515,VA,1.0,14.09,15.2,Virginia Electric & Power Co,1,7.8
+51520,VA,0.994,14.08,15.18,Virginia Electric & Power Co,2,7.8
+51530,VA,1.0,14.09,15.2,Virginia Electric & Power Co,1,7.8
+51540,VA,1.0,14.09,15.2,Virginia Electric & Power Co,1,7.8
+51550,VA,1.0,14.09,15.2,Virginia Electric & Power Co,1,7.8
+51570,VA,1.0,14.09,15.2,Virginia Electric & Power Co,1,7.8
+51580,VA,1.0,14.09,15.2,Virginia Electric & Power Co,1,7.8
+51590,VA,1.0,15.01,15.81,City of Danville - (VA),1,5.3
+51595,VA,1.0,14.09,15.2,Virginia Electric & Power Co,1,7.8
+51600,VA,1.0,13.93,15.03,Virginia Electric & Power Co,2,7.9
+51610,VA,1.0,14.09,15.2,Virginia Electric & Power Co,1,7.8
+51620,VA,1.0,14.57,15.52,Virginia Electric & Power Co,3,6.5
+51630,VA,1.0,14.09,15.2,Virginia Electric & Power Co,1,7.8
+51650,VA,1.0,14.09,15.2,Virginia Electric & Power Co,1,7.8
+51660,VA,1.0,14.09,15.2,Virginia Electric & Power Co,1,7.8
+51670,VA,1.0,14.09,15.2,Virginia Electric & Power Co,1,7.8
+51678,VA,1.0,14.09,15.2,Virginia Electric & Power Co,1,7.8
+51683,VA,1.0,14.08,15.18,Virginia Electric & Power Co,2,7.8
+51685,VA,1.0,13.93,15.03,Virginia Electric & Power Co,2,7.9
+51690,VA,,,,,1,
+51700,VA,1.0,14.09,15.2,Virginia Electric & Power Co,1,7.8
+51710,VA,1.0,14.09,15.2,Virginia Electric & Power Co,1,7.8
+51720,VA,0.0,14.28,15.32,Kentucky Utilities Co,1,7.2
+51730,VA,1.0,14.09,15.2,Virginia Electric & Power Co,1,7.8
+51735,VA,1.0,14.09,15.2,Virginia Electric & Power Co,1,7.8
+51740,VA,1.0,14.09,15.2,Virginia Electric & Power Co,1,7.8
+51750,VA,,,,,1,
+51760,VA,1.0,14.11,15.2,Virginia Electric & Power Co,2,7.7
+51770,VA,1.0,16.97,17.12,Appalachian Power Co,3,0.9
+51775,VA,1.0,15.11,15.51,City of Salem - (VA),1,2.6
+51790,VA,1.0,14.09,15.2,Virginia Electric & Power Co,1,7.8
+51800,VA,1.0,14.09,15.2,Virginia Electric & Power Co,3,7.8
+51810,VA,1.0,14.09,15.2,Virginia Electric & Power Co,1,7.8
+51820,VA,1.0,14.09,15.2,Virginia Electric & Power Co,1,7.8
+51830,VA,1.0,14.09,15.2,Virginia Electric & Power Co,1,7.8
+51840,VA,1.0,13.81,14.49,Shenandoah Valley Elec Coop,1,5.0
+53001,WA,0.0,10.71,12.48,Avista Corp,5,16.6
+53003,WA,0.0,11.44,13.49,Avista Corp,4,17.9
+53005,WA,0.0,10.34,12.2,PacifiCorp,6,18.0
+53007,WA,0.0,3.67,3.78,PUD No 1 of Chelan County,2,3.0
+53009,WA,0.0,11.22,11.69,PUD No 1 of Clallam County,3,4.2
+53011,WA,0.0,10.41,10.63,PUD No 1 of Clark County - (WA),2,2.1
+53013,WA,0.0,10.62,13.12,PacifiCorp,3,23.6
+53015,WA,0.0,10.26,12.39,PacifiCorp,4,20.8
+53017,WA,0.0,5.2,5.32,PUD No 2 of Grant County,5,2.3
+53019,WA,0.0,11.87,14.16,Avista Corp,4,19.3
+53021,WA,0.0,9.24,9.72,Inland Power & Light Company,4,5.2
+53023,WA,0.0,10.51,13.05,PacifiCorp,3,24.1
+53025,WA,0.0,10.96,12.9,Avista Corp,5,17.7
+53027,WA,0.0,11.67,12.09,PUD No 1 of Grays Harbor County,6,3.6
+53029,WA,0.0,13.88,15.82,Puget Sound Energy Inc,2,14.0
+53031,WA,0.0,12.39,12.75,PUD No 1 of Grays Harbor County,5,2.9
+53033,WA,0.0,13.85,15.55,Puget Sound Energy Inc,7,12.2
+53035,WA,0.0,14.49,16.76,Puget Sound Energy Inc,4,15.7
+53037,WA,0.0,13.9,16.1,Puget Sound Energy Inc,6,15.8
+53039,WA,0.0,12.05,12.55,PUD No 1 of Klickitat County,3,4.1
+53041,WA,0.0,10.81,11.34,City of Tacoma - (WA),6,4.9
+53043,WA,0.0,10.71,12.48,Avista Corp,5,16.6
+53045,WA,0.0,11.3,11.93,City of Tacoma - (WA),3,5.6
+53047,WA,0.0,5.64,5.77,PUD No 1 of Chelan County,7,2.4
+53049,WA,0.0,10.83,11.16,PUD No 1 of Grays Harbor County,4,3.0
+53051,WA,0.0,11.75,13.97,Avista Corp,4,18.9
+53053,WA,0.0,13.82,15.82,Puget Sound Energy Inc,15,14.5
+53055,WA,0.0,18.38,19.01,Orcas Power & Light Coop,1,3.4
+53057,WA,0.0,14.63,17.01,Puget Sound Energy Inc,2,16.2
+53059,WA,0.0,12.05,12.55,PUD No 1 of Klickitat County,2,4.1
+53061,WA,0.0,11.51,12.08,PUD No 1 of Snohomish County,2,5.0
+53063,WA,0.0,11.23,13.16,Avista Corp,7,17.1
+53065,WA,0.0,11.44,13.49,Avista Corp,4,17.9
+53067,WA,0.0,14.4,16.63,Puget Sound Energy Inc,6,15.5
+53069,WA,0.0,9.17,9.36,PUD No 2 of Pacific County,2,2.0
+53071,WA,0.0,10.62,13.12,PacifiCorp,4,23.6
+53073,WA,0.0,14.63,17.01,Puget Sound Energy Inc,5,16.2
+53075,WA,0.0,11.39,13.4,Avista Corp,4,17.6
+53077,WA,0.0,10.99,13.72,PacifiCorp,5,24.9
+54001,WV,1.0,13.97,14.31,Monongahela Power Co,3,2.4
+54003,WV,1.0,12.59,13.1,The Potomac Edison Company,1,4.0
+54005,WV,1.0,16.77,16.97,Appalachian Power Co,1,1.2
+54007,WV,1.0,13.97,14.31,Monongahela Power Co,1,2.4
+54009,WV,1.0,14.29,14.61,Monongahela Power Co,2,2.3
+54011,WV,1.0,16.77,16.97,Appalachian Power Co,1,1.2
+54013,WV,1.0,13.97,14.31,Monongahela Power Co,1,2.4
+54015,WV,0.995,15.4,15.68,Appalachian Power Co,3,1.9
+54017,WV,1.0,13.97,14.31,Monongahela Power Co,2,2.4
+54019,WV,1.0,16.77,16.97,Appalachian Power Co,1,1.2
+54021,WV,1.0,13.97,14.31,Monongahela Power Co,1,2.4
+54023,WV,1.0,13.57,13.95,Monongahela Power Co,2,2.8
+54025,WV,1.0,15.4,15.66,Appalachian Power Co,2,1.7
+54027,WV,1.0,12.59,13.1,The Potomac Edison Company,1,4.0
+54029,WV,1.0,13.97,14.31,Monongahela Power Co,1,2.4
+54031,WV,1.0,12.59,13.1,The Potomac Edison Company,1,4.0
+54033,WV,1.0,13.97,14.31,Monongahela Power Co,2,2.4
+54035,WV,1.0,15.4,15.66,Appalachian Power Co,2,1.7
+54037,WV,1.0,12.59,13.1,The Potomac Edison Company,1,4.0
+54039,WV,0.991,16.75,17.0,Appalachian Power Co,2,1.5
+54041,WV,1.0,13.97,14.31,Monongahela Power Co,2,2.4
+54043,WV,1.0,16.77,16.97,Appalachian Power Co,1,1.2
+54045,WV,1.0,16.77,16.97,Appalachian Power Co,1,1.2
+54047,WV,1.0,16.77,16.97,Appalachian Power Co,1,1.2
+54049,WV,1.0,13.97,14.31,Monongahela Power Co,2,2.4
+54051,WV,1.0,17.41,17.61,Wheeling Power Co,1,1.2
+54053,WV,1.0,16.77,16.97,Appalachian Power Co,1,1.2
+54055,WV,1.0,16.77,16.97,Appalachian Power Co,1,1.2
+54057,WV,1.0,13.57,13.95,Monongahela Power Co,2,2.8
+54059,WV,1.0,16.77,16.97,Appalachian Power Co,1,1.2
+54061,WV,1.0,13.97,14.31,Monongahela Power Co,1,2.4
+54063,WV,1.0,15.4,15.66,Appalachian Power Co,3,1.7
+54065,WV,1.0,12.59,13.1,The Potomac Edison Company,1,4.0
+54067,WV,1.0,15.4,15.66,Appalachian Power Co,2,1.7
+54069,WV,1.0,17.41,17.61,Wheeling Power Co,1,1.2
+54071,WV,1.0,13.57,13.95,Monongahela Power Co,2,2.8
+54073,WV,1.0,13.97,14.31,Monongahela Power Co,1,2.4
+54075,WV,1.0,13.97,14.31,Monongahela Power Co,1,2.4
+54077,WV,1.0,13.97,14.31,Monongahela Power Co,1,2.4
+54079,WV,1.0,16.77,16.97,Appalachian Power Co,1,1.2
+54081,WV,0.991,16.75,17.0,Appalachian Power Co,2,1.5
+54083,WV,1.0,13.97,14.31,Monongahela Power Co,1,2.4
+54085,WV,1.0,13.97,14.31,Monongahela Power Co,1,2.4
+54087,WV,1.0,15.4,15.66,Appalachian Power Co,2,1.7
+54089,WV,1.0,15.4,15.66,Appalachian Power Co,2,1.7
+54091,WV,1.0,13.97,14.31,Monongahela Power Co,2,2.4
+54093,WV,1.0,13.97,14.31,Monongahela Power Co,1,2.4
+54095,WV,1.0,13.97,14.31,Monongahela Power Co,1,2.4
+54097,WV,1.0,13.97,14.31,Monongahela Power Co,2,2.4
+54099,WV,1.0,16.77,16.97,Appalachian Power Co,1,1.2
+54101,WV,1.0,13.97,14.31,Monongahela Power Co,1,2.4
+54103,WV,1.0,14.29,14.61,Monongahela Power Co,3,2.3
+54105,WV,1.0,13.97,14.31,Monongahela Power Co,1,2.4
+54107,WV,1.0,13.97,14.31,Monongahela Power Co,1,2.4
+54109,WV,0.991,16.75,17.0,Appalachian Power Co,2,1.5
+55001,WI,0.0,16.95,18.5,Wisconsin Power & Light Co,4,9.2
+55003,WI,0.0,15.83,15.57,Northern States Power Co,4,-1.6
+55005,WI,0.0,15.81,15.65,Northern States Power Co,10,-1.0
+55007,WI,0.0,15.68,15.44,Northern States Power Co,3,-1.5
+55009,WI,0.0,18.39,19.59,Wisconsin Electric Power Co,2,6.6
+55011,WI,0.0,15.87,15.61,Northern States Power Co,4,-1.6
+55013,WI,0.0,15.45,15.8,Polk-Burnett Electric Coop,4,2.3
+55015,WI,0.0,18.01,19.3,Wisconsin Electric Power Co,5,7.2
+55017,WI,0.0,15.81,15.61,Northern States Power Co,10,-1.2
+55019,WI,0.0,15.54,15.29,Northern States Power Co,6,-1.6
+55021,WI,0.0,18.51,19.89,Wisconsin Electric Power Co,7,7.4
+55023,WI,0.0,16.51,17.45,Wisconsin Power & Light Co,5,5.7
+55025,WI,0.0,18.53,19.83,Wisconsin Electric Power Co,11,7.0
+55027,WI,0.0,18.46,19.83,Wisconsin Electric Power Co,8,7.4
+55029,WI,0.0,16.16,17.12,Wisconsin Public Service Corp,3,5.9
+55031,WI,0.0,14.6,15.06,Superior Water and Light Co,4,3.1
+55033,WI,0.0,15.81,15.64,Northern States Power Co,7,-1.1
+55035,WI,0.0,15.87,15.61,Northern States Power Co,4,-1.6
+55037,WI,0.0,18.38,19.59,Wisconsin Electric Power Co,3,6.6
+55039,WI,0.0,18.01,19.29,Wisconsin Electric Power Co,5,7.1
+55041,WI,0.0,18.39,19.59,Wisconsin Electric Power Co,2,6.6
+55043,WI,0.0,18.5,19.87,Wisconsin Electric Power Co,8,7.4
+55045,WI,0.0,16.78,18.25,Wisconsin Power & Light Co,6,8.8
+55047,WI,0.0,16.95,18.51,Wisconsin Power & Light Co,3,9.2
+55049,WI,0.0,16.83,18.37,Wisconsin Power & Light Co,4,9.1
+55051,WI,0.0,16.09,16.63,Wisconsin Public Service Corp,4,3.3
+55053,WI,0.0,16.51,17.41,Wisconsin Power & Light Co,9,5.5
+55055,WI,0.0,18.49,19.87,Wisconsin Electric Power Co,6,7.4
+55057,WI,0.0,16.86,18.38,Wisconsin Power & Light Co,6,9.0
+55059,WI,0.0,18.55,19.93,Wisconsin Electric Power Co,2,7.4
+55061,WI,0.0,16.22,17.19,Wisconsin Public Service Corp,2,6.0
+55063,WI,0.0,15.87,15.61,Northern States Power Co,5,-1.6
+55065,WI,0.0,16.83,18.37,Wisconsin Power & Light Co,8,9.1
+55067,WI,0.0,16.57,17.85,Wisconsin Power & Light Co,2,7.7
+55069,WI,0.0,16.09,16.63,Wisconsin Public Service Corp,4,3.3
+55071,WI,0.0,17.97,19.25,Wisconsin Electric Power Co,6,7.1
+55073,WI,0.0,16.35,17.3,Wisconsin Power & Light Co,8,5.8
+55075,WI,0.0,18.39,19.59,Wisconsin Electric Power Co,3,6.6
+55077,WI,0.0,16.95,18.5,Wisconsin Power & Light Co,4,9.1
+55078,WI,0.0,16.89,18.47,Wisconsin Power & Light Co,2,9.3
+55079,WI,0.0,19.23,20.53,Wisconsin Electric Power Co,1,6.8
+55081,WI,0.0,16.52,17.45,Wisconsin Power & Light Co,7,5.7
+55083,WI,0.0,18.04,19.33,Wisconsin Electric Power Co,5,7.2
+55085,WI,0.0,16.09,16.63,Wisconsin Public Service Corp,3,3.3
+55087,WI,0.0,18.31,19.51,Wisconsin Electric Power Co,4,6.5
+55089,WI,0.0,19.2,20.49,Wisconsin Electric Power Co,2,6.8
+55091,WI,0.0,15.85,15.63,Northern States Power Co,5,-1.4
+55093,WI,0.0,15.74,15.54,Northern States Power Co,5,-1.3
+55095,WI,0.0,15.73,15.58,Northern States Power Co,5,-1.0
+55097,WI,0.0,16.57,17.84,Wisconsin Power & Light Co,6,7.7
+55099,WI,0.0,15.83,15.56,Northern States Power Co,3,-1.7
+55101,WI,0.0,19.23,20.53,Wisconsin Electric Power Co,1,6.8
+55103,WI,0.0,16.81,18.34,Wisconsin Power & Light Co,7,9.1
+55105,WI,0.0,18.48,19.84,Wisconsin Electric Power Co,6,7.3
+55107,WI,0.0,15.82,15.61,Northern States Power Co,6,-1.3
+55109,WI,0.0,15.67,15.51,Northern States Power Co,7,-1.1
+55111,WI,0.0,16.84,18.34,Wisconsin Power & Light Co,9,8.9
+55113,WI,0.0,15.82,15.61,Northern States Power Co,6,-1.3
+55115,WI,0.0,18.03,19.32,Wisconsin Electric Power Co,8,7.2
+55117,WI,0.0,18.51,19.89,Wisconsin Electric Power Co,4,7.4
+55119,WI,0.0,15.83,15.56,Northern States Power Co,7,-1.7
+55121,WI,0.0,15.86,15.6,Northern States Power Co,7,-1.6
+55123,WI,0.0,16.5,17.44,Wisconsin Power & Light Co,8,5.7
+55125,WI,0.0,18.05,19.06,Wisconsin Electric Power Co,6,5.6
+55127,WI,0.0,18.53,19.9,Wisconsin Electric Power Co,4,7.4
+55129,WI,0.0,15.72,15.57,Northern States Power Co,7,-0.9
+55131,WI,0.0,19.17,20.46,Wisconsin Electric Power Co,3,6.7
+55133,WI,0.0,19.18,20.47,Wisconsin Electric Power Co,2,6.7
+55135,WI,0.0,18.02,19.32,Wisconsin Electric Power Co,7,7.2
+55137,WI,0.0,18.03,19.32,Wisconsin Electric Power Co,5,7.2
+55139,WI,0.0,18.02,19.31,Wisconsin Electric Power Co,4,7.2
+55141,WI,0.0,16.67,18.12,Wisconsin Power & Light Co,7,8.7
+56001,WY,0.0,,,PacifiCorp,6,
+56003,WY,0.0,,,PacifiCorp,7,
+56005,WY,0.0,12.22,12.62,Powder River Energy Corp,3,3.3
+56007,WY,0.0,,,PacifiCorp,5,
+56009,WY,0.0,,,PacifiCorp,3,
+56011,WY,0.0,12.22,12.62,Powder River Energy Corp,4,3.3
+56013,WY,0.0,,,PacifiCorp,4,
+56015,WY,,,,WAPA-- Western Area Power Administration,7,
+56017,WY,0.0,,,PacifiCorp,3,
+56019,WY,0.0,13.15,14.48,PacifiCorp,5,10.2
+56021,WY,0.0,,,Cheyenne Light Fuel & Power,6,
+56023,WY,0.0,,,PacifiCorp,4,
+56025,WY,0.0,,,PacifiCorp,3,
+56027,WY,,,,WAPA-- Western Area Power Administration,3,
+56029,WY,0.0,,,PacifiCorp,10,
+56031,WY,0.0,,,PacifiCorp,7,
+56033,WY,0.0,11.75,12.08,Powder River Energy Corp,4,2.8
+56035,WY,0.0,12.3,13.8,PacifiCorp,2,12.2
+56037,WY,0.0,,,PacifiCorp,3,
+56039,WY,0.0,9.08,9.62,Lower Valley Energy Inc,4,5.9
+56041,WY,0.0,13.44,15.13,PacifiCorp,2,12.5
+56043,WY,0.0,,,PacifiCorp,4,
+56045,WY,0.0,11.9,12.39,Powder River Energy Corp,3,4.2
