@@ -4,6 +4,10 @@
 # The app only filters and draws. Every join and calculation happens ahead of
 # time in data-raw/ (see the repo README), which writes data/panel.rds,
 # data/counties.rds, data/states.rds and data/build_info.csv.
+#
+# Layout: four chapters in reading order (The swing, Map, then the county
+# charts, Alaska) plus About. Only State and Compare with are global; every
+# other control sits on the chart it changes.
 
 suppressPackageStartupMessages({
   library(shiny); library(bslib); library(leaflet); library(plotly)
@@ -37,16 +41,21 @@ state_bbox <- lapply(split(counties, counties$state), function(s) as.numeric(st_
 has_demo <- !all(is.na(panel$hisp_cvap))
 
 state_choices <- c("All states" = "ALL", setNames(race_states, STATE_NAMES[race_states]))
-demo_choices <- c("Urban-rural class (USDA)" = "rucc",
+demo_choices <- c("Urban-rural class" = "rucc",
                   "Hispanic share of eligible voters" = "hisp_cvap",
                   "Black share of eligible voters" = "black_cvap",
                   "White share of eligible voters" = "white_cvap",
                   "College degree share" = "college",
                   "Median household income" = "income")
-DEMO_AXIS <- c(rucc = "urban-rural class, 1 = big metro to 9 = most rural", hisp_cvap = "Hispanic share of eligible voters", black_cvap = "Black share of eligible voters",
-               white_cvap = "White share of eligible voters", college = "college degree share",
-               income = "median household income")
+DEMO_AXIS <- c(rucc = "urban-rural class", hisp_cvap = "Hispanic share of eligible voters",
+               black_cvap = "Black share of eligible voters", white_cvap = "White share of eligible voters",
+               college = "college degree share", income = "median household income")
 demo_choices <- demo_choices[vapply(demo_choices, function(v) any(!is.na(panel[[v]])), logical(1)) | !has_demo]
+
+MEASURES <- c("Shift" = "shift", "Shift vs. state" = "relshift",
+              "R share change" = "rshare", "Turnout change" = "turnout")
+BASE_CHOICES <- c("Last race for this seat" = "sen", "2024 president" = "pres")
+BASEMAP <- "light_nolabels"   # the basemap menu is gone; set_basemap() still takes any BASEMAPS id
 
 # --- UI ------------------------------------------------------------------------
 theme <- bs_theme(
@@ -59,155 +68,179 @@ theme <- bs_theme(
 
 APP_TITLE <- "County shifts in the 2026 Senate races"
 APP_DESC <- "How every county moved in the 2026 U.S. Senate races, compared with the last race for each seat and with the 2024 presidential vote."
-# useBusyIndicators() is a shiny export (shiny >= 1.8.1); skip it on older shiny
-busy <- if ("useBusyIndicators" %in% getNamespaceExports("shiny")) shiny::useBusyIndicators() else NULL
+busy <- if (exists("useBusyIndicators", asNamespace("shiny"))) shiny::useBusyIndicators() else NULL
 
-ui <- page_sidebar(
-  title = tags$h1(class = "app-title", APP_TITLE),
+# Global controls: the only two every chapter shares, plus a Filters popover
+filters_ui <- tagList(
+  selectInput("min_votes", "Counties with at least",
+              c("Any number of votes" = 0, "1,000 votes" = 1000, "5,000 votes" = 5000,
+                "25,000 votes" = 25000, "100,000 votes" = 1e5)),
+  checkboxInput("firm_only", "Certified and official results only", FALSE),
+  selectInput("seats", "Seats", c("All seats" = "all", "Open seats" = "open",
+                                   "Incumbent ran (incl. appointed)" = "inc")),
+  checkboxInput("include_ind", "Include the independent races (ID MT NE SD)", FALSE)
+)
+topbar <- div(
+  class = "topbar",
+  div(class = "topbar-controls",
+      selectInput("state", NULL, state_choices, selected = "ALL", width = "190px"),
+      div(class = "seg-input",
+          span(class = "seg-label", "Compare with"),
+          radioButtons("baseline", NULL, BASE_CHOICES, inline = TRUE)),
+      popover(
+        tags$button(type = "button", class = "btn-filters", uiOutput("filter_label", inline = TRUE)),
+        filters_ui, title = "Filters", placement = "bottom")),
+  uiOutput("strip", class = "strip")
+)
+
+chart_card <- function(..., controls = NULL, footer = NULL) {
+  card(full_screen = TRUE, class = "chart-card",
+       if (!is.null(controls)) card_header(class = "chart-controls", controls),
+       card_body(class = "chart-body", fillable = TRUE, gap = 0, ...),
+       if (!is.null(footer)) card_footer(class = "plot-caption", footer))
+}
+
+ui <- page_navbar(
+  id = "tabs",
+  title = tags$span(class = "app-title", APP_TITLE),
   window_title = APP_TITLE,
   lang = "en",
   theme = theme,
   fillable = TRUE,
-  tags$head(
-    tags$meta(name = "description", content = APP_DESC),
-    tags$meta(property = "og:title", content = APP_TITLE),
-    tags$meta(property = "og:description", content = APP_DESC),
-    tags$meta(property = "og:type", content = "website"),
-    tags$link(rel = "stylesheet", href = FONT_LINK),
-    tags$link(rel = "stylesheet", href = "app.css"),
-    tags$script(src = "restyle.js")
+  header = tagList(
+    tags$head(
+      tags$meta(name = "description", content = APP_DESC),
+      tags$meta(property = "og:title", content = APP_TITLE),
+      tags$meta(property = "og:description", content = APP_DESC),
+      tags$meta(property = "og:type", content = "website"),
+      tags$link(rel = "stylesheet", href = FONT_LINK),
+      tags$link(rel = "stylesheet", href = "app.css"),
+      tags$script(src = "restyle.js")),
+    busy,
+    conditionalPanel("input.tabs !== 'about' && input.tabs !== 'alaska'", topbar)
   ),
-  busy,
-  sidebar = sidebar(
-    width = 290, bg = RWB$paper,
-    selectInput("state", "State", state_choices, selected = "ALL"),
-    radioButtons("baseline", "Compare with",
-                 c("Last race for this seat" = "sen", "2024 president" = "pres")),
-    radioButtons("measure", "Measure",
-                 c("Margin shift" = "shift", "Shift against the state" = "relshift",
-                   "Republican share change" = "rshare", "Turnout change" = "turnout", "2026 margin" = "m26")),
-    selectInput("min_votes", "Counties with at least",
-                c("Any number of votes" = 0, "1,000 votes" = 1000, "5,000 votes" = 5000,
-                  "25,000 votes" = 25000, "100,000 votes" = 1e5)),
-    checkboxInput("firm_only", "Certified and official results only", FALSE),
-    selectInput("seats", "Seats", c("All seats" = "all", "Open seats" = "open",
-                                     "Incumbent ran (incl. appointed)" = "inc")),
-    conditionalPanel(
-      "input.state === 'ALL'",
-      checkboxInput("include_ind", "Include the independent races (ID MT NE SD)", FALSE)
-    ),
-    conditionalPanel(
-      "input.tabs === 'Map'",
-      radioButtons("map_style", "Map style",
-                   c("Shaded counties" = "fill", "Shift arrows" = "arrows")),
-      selectInput("basemap", "Basemap", basemap_choices, selected = "light_nolabels")
-    ),
-    conditionalPanel(
-      "input.tabs === 'Demographics'",
-      selectInput("demo", "Demographic", demo_choices),
-      checkboxInput("homog", "Highlight counties where one group is 85% or more", FALSE)
-    ),
-    accordion(
-      open = FALSE,
-      accordion_panel(
-        "About",
-        p("Each county's margin is the main challenger minus the Republican, in points of all votes cast.",
-          "The shift is the 2026 margin minus the baseline margin. Positive numbers moved toward the challenger."),
-        p("2026 results are a mix of certified, official uncertified and backup sources while states finish certifying.",
-          "The Sources tab lists each state."),
-        p("County data show how places moved, not how groups of voters moved.")
-      )
-    )
+
+  nav_panel(
+    "The swing", value = "swing",
+    uiOutput("headline"),
+    chart_card(uiOutput("states_head"), plotlyOutput("states_plot", height = "100%"))
   ),
-  uiOutput("headline"),
-  navset_card_tab(
-    id = "tabs", full_screen = TRUE,
-    nav_panel(
-      "Map",
+
+  nav_panel(
+    "Map", value = "map",
+    chart_card(
+      controls = tagList(
+        radioButtons("map_style", NULL, c("Arrows" = "arrows", "Shaded" = "fill"), inline = TRUE),
+        conditionalPanel("input.map_style === 'fill'", class = "inline-panel",
+                         radioButtons("measure", NULL, MEASURES, inline = TRUE))),
+      footer = SOURCE_LINE,
       uiOutput("map_head"),
-      leafletOutput("map", height = "100%"),
-      uiOutput("map_caption")
-    ),
-    nav_panel(
-      "States",
-      uiOutput("states_head"),
-      plotlyOutput("states_plot", height = "100%")
-    ),
-    nav_panel(
-      "Then vs. now",
-      div(class = "movers-dir",
-          radioButtons("scatter_kind", NULL, inline = TRUE,
-                       c("2026 against the baseline" = "then", "Shift against turnout change" = "turnout"))),
-      uiOutput("scatter_head"),
-      plotlyOutput("scatter", height = "100%")
-    ),
-    nav_panel(
-      "Demographics",
-      uiOutput("demo_head"),
-      plotlyOutput("demo_plot", height = "100%")
-    ),
-    nav_panel(
-      "Biggest movers",
-      uiOutput("movers_head"),
-      div(class = "movers-dir",
-          radioButtons("movers_dir", NULL, inline = TRUE,
-                       c("Toward the challenger" = "pos", "Toward Republicans" = "neg"))),
-      DTOutput("movers")
-    ),
-    if (!is.null(ak_cvr)) nav_panel(
-      "Alaska ballots",
-      div(class = "movers-dir",
-          radioButtons("ak_view", NULL, inline = TRUE,
-                       c("Ranked-choice count" = "rcv", "Senate vs. governor by district" = "split"))),
-      uiOutput("ak_head"),
-      plotlyOutput("ak_plot", height = "100%")
-    ),
-    nav_panel(
-      "Sources",
-      div(class = "plot-head",
-          h3(class = "plot-title", "Where each state's numbers come from"),
-          div(class = "plot-sub", paste("Data built", build_info$built[1]))),
-      DTOutput("sources")
-    )
-  )
+      leafletOutput("map", height = "100%"))
+  ),
+
+  nav_panel(
+    "Then vs. now", value = "then",
+    chart_card(
+      controls = radioButtons("scatter_kind", NULL, inline = TRUE,
+                              c("2026 against the baseline" = "then", "Shift against turnout change" = "turnout")),
+      uiOutput("scatter_head"), plotlyOutput("scatter", height = "100%"))
+  ),
+
+  nav_panel(
+    "Demographics", value = "demo",
+    chart_card(
+      controls = tagList(
+        selectInput("demo", NULL, demo_choices, width = "260px"),
+        checkboxInput("homog", "Highlight counties where one group is 85% or more", FALSE)),
+      uiOutput("demo_head"), plotlyOutput("demo_plot", height = "100%"))
+  ),
+
+  nav_panel(
+    "Biggest movers", value = "movers",
+    chart_card(
+      controls = radioButtons("movers_dir", NULL, inline = TRUE,
+                              c("Toward the challenger" = "pos", "Toward Republicans" = "neg")),
+      DTOutput("movers"))
+  ),
+
+  if (!is.null(ak_cvr)) nav_panel(
+    "Alaska", value = "alaska",
+    chart_card(
+      controls = radioButtons("ak_view", NULL, inline = TRUE,
+                              c("Ranked-choice count" = "rcv", "Senate vs. governor" = "split")),
+      uiOutput("ak_head"), plotlyOutput("ak_plot", height = "100%"))
+  ),
+
+  nav_spacer(),
+  nav_panel(
+    "About", value = "about",
+    div(class = "about-page",
+        about_text(),
+        h3(class = "plot-title", "Where each state's numbers come from"),
+        div(class = "plot-sub", paste("Data built", build_info$built[1])),
+        DTOutput("sources")))
 )
 
 # --- Server ----------------------------------------------------------------------
 server <- function(input, output, session) {
 
-  # The one reactive every output uses
-  filtered <- reactive({
-    d <- with_baseline(panel, input$baseline)
-    if (input$state != "ALL") d <- d[d$state == input$state, ]
-    else if (!isTRUE(input$include_ind) && input$measure != "rshare") d <- d[!d$state %in% IND_STATES, ]
-    d <- d[d$tot26 >= as.numeric(input$min_votes), ]
-    if (isTRUE(input$firm_only)) d <- d[d$tier != "backup", ]
-    if (input$seats == "open") d <- d[d$seat_status == "open", ]
-    if (input$seats == "inc") d <- d[d$seat_status != "open", ]
+  # Filters live in a popover, so their inputs only exist once it has opened
+  opt <- function(x, default) if (is.null(x)) default else x
+  min_votes <- reactive(as.numeric(opt(input$min_votes, 0)))
+  firm_only <- reactive(isTRUE(input$firm_only))
+  seats <- reactive(opt(input$seats, "all"))
+  include_ind <- reactive(isTRUE(input$include_ind))
+  # The R share measure works for any challenger, so it brings the independent races in
+  rshare_on <- reactive(identical(input$tabs, "map") && identical(input$map_style, "fill") &&
+                          identical(input$measure, "rshare"))
+
+  apply_filters <- function(d, state) {
+    if (state != "ALL") d <- d[d$state == state, ]
+    else if (!include_ind() && !rshare_on()) d <- d[!d$state %in% IND_STATES, ]
+    d <- d[d$tot26 >= min_votes(), ]
+    if (firm_only()) d <- d[d$tier != "backup", ]
+    if (seats() == "open") d <- d[d$seat_status == "open", ]
+    if (seats() == "inc") d <- d[d$seat_status != "open", ]
     d
-  }) |> bindCache(input$state, input$baseline, input$min_votes, input$firm_only, input$include_ind,
-                  input$measure == "rshare", input$seats)
+  }
+
+  # The one reactive every county chart uses
+  filtered <- reactive({
+    apply_filters(with_baseline(panel, input$baseline), input$state)
+  }) |> bindCache(input$state, input$baseline, min_votes(), firm_only(), include_ind(), rshare_on(), seats())
+
+  # The States chart always shows every state, with the picked one in front
+  all_states <- reactive({
+    apply_filters(with_baseline(panel, input$baseline), "ALL")
+  }) |> bindCache(input$baseline, min_votes(), firm_only(), include_ind(), rshare_on(), seats())
 
   ind_view <- reactive(is_ind(input$state))
+  measure <- reactive(if (identical(input$map_style, "arrows")) "shift" else opt(input$measure, "shift"))
 
   measure_values <- reactive({
     d <- filtered()
-    switch(input$measure, shift = d$shift, turnout = d$turnout, m26 = d$m26,
-           rshare = d$rshare, relshift = d$relshift)
+    switch(measure(), shift = d$shift, turnout = d$turnout, rshare = d$rshare, relshift = d$relshift)
   })
 
   scale <- reactive({
-    kind <- switch(input$measure, shift = "shift", turnout = "change", m26 = "margin",
-                   rshare = "rshare", relshift = "shift")
-    v <- measure_values()
-    make_scale(v, kind)
+    kind <- switch(measure(), shift = "shift", turnout = "change", rshare = "rshare", relshift = "shift")
+    make_scale(measure_values(), kind)
   })
 
-  # --- Headline card -------------------------------------------------------------
+  output$filter_label <- renderUI({
+    n <- sum(min_votes() > 0, firm_only(), seats() != "all", include_ind())
+    if (n == 0) "Filters" else tagList("Filters ", span(class = "filter-count", n))
+  })
+
+  # --- Headline: the full card on The swing, one line everywhere else ----------
   output$headline <- renderUI({
-    if (input$measure == "rshare") return(rshare_headline(filtered(), input$state, input$baseline, build_info))
-    headline_card(filtered(), input$state, input$baseline, as.numeric(input$min_votes), input$firm_only,
-                  isTRUE(input$include_ind), build_info)
+    headline_card(filtered(), input$state, input$baseline, min_votes(), firm_only(),
+                  include_ind(), build_info)
+  })
+  output$strip <- renderUI({
+    if (identical(input$tabs, "swing")) return(NULL)
+    if (rshare_on()) return(rshare_strip(filtered(), input$state))
+    headline_strip(filtered(), input$state, include_ind())
   })
 
   # --- Map ---------------------------------------------------------------------
@@ -215,7 +248,7 @@ server <- function(input, output, session) {
     leaflet(counties, options = leafletOptions(zoomSnap = 0.25, zoomDelta = 0.5,
                                                minZoom = 3, attributionControl = TRUE)) |>
       addMapPane("cartoLabels", zIndex = 450) |>   # labels sit above the county fills
-      set_basemap(isolate(input$basemap)) |>
+      set_basemap(BASEMAP) |>
       addPolygons(layerId = ~fips, fillColor = RWB$nodata, fillOpacity = 0.8,
                   color = "#FFFFFF", weight = 0.3, opacity = 1, smoothFactor = 0.5,
                   highlightOptions = highlightOptions(weight = 1.5, color = RWB$ink,
@@ -233,23 +266,18 @@ server <- function(input, output, session) {
 
   observe({
     d <- filtered(); sc <- scale(); v <- measure_values()
-    msg <- map_style(counties, panel, d, v, sc, input$state, input$baseline, input$measure,
+    msg <- map_style(counties, panel, d, v, sc, input$state, input$baseline, measure(),
                      arrows = if (identical(input$map_style, "arrows")) county_pts)
     session$sendCustomMessage("rwb-restyle", msg)
   })
 
-  observeEvent(input$basemap, {
-    leafletProxy("map") |> set_basemap(input$basemap)
-  }, ignoreInit = TRUE)
-
   # Nebraska gets a third baseline: Osborn's own 2024 race
-  BASE_CHOICES <- c("Last race for this seat" = "sen", "2024 president" = "pres")
   observeEvent(input$state, {
     if (input$state == "NE")
-      updateRadioButtons(session, "baseline", selected = input$baseline,
-                         choices = c(BASE_CHOICES, "Osborn's 2024 race (same independent)" = "osborn"))
+      updateRadioButtons(session, "baseline", selected = input$baseline, inline = TRUE,
+                         choices = c(BASE_CHOICES, "Osborn's 2024 race" = "osborn"))
     else
-      updateRadioButtons(session, "baseline", choices = BASE_CHOICES,
+      updateRadioButtons(session, "baseline", choices = BASE_CHOICES, inline = TRUE,
                          selected = if (input$baseline == "osborn") "sen" else input$baseline)
   }, ignoreInit = TRUE)
 
@@ -262,67 +290,44 @@ server <- function(input, output, session) {
     }
   }, ignoreInit = TRUE)
 
-  observeEvent(input$state, {
+  # Zoom to the picked state, also when it was picked before the map was first shown
+  observeEvent(list(input$state, input$tabs), {
+    req(identical(input$tabs, "map"))
     b <- if (input$state == "ALL") c(-124.8, 24.5, -66.9, 49.4) else state_bbox[[input$state]]
     if (input$state == "AK") b <- c(-170, 52, -130, 71.5)
     leafletProxy("map") |> fitBounds(b[1], b[2], b[3], b[4])
-  }, ignoreInit = TRUE)
+  })
 
   pending_any <- reactive({
     st <- if (input$state == "ALL") unique(filtered()$state) else input$state
     any(build_info$units[build_info$state %in% st] < build_info$expected_units[build_info$state %in% st])
   })
   output$map_head <- renderUI({
-    if (identical(input$map_style, "arrows")) {
-      d <- filtered()
-      return(plot_head(paste(if (input$state == "ALL") "Shift arrows by county" else paste(STATE_NAMES[[input$state]], "shift arrows")),
-                       paste(measure_subtitle("shift", input$baseline, d), "\u00b7 arrows always show the margin shift"),
-                       arrow_key(sc_arrow_max(d$shift), ind = ind_view())))
-    }
-    plot_head(measure_title(input$measure, input$state),
-              measure_subtitle(input$measure, input$baseline, filtered()),
-              legend_strip(scale(), legend_title(input$measure),
-                           ind = ind_view() && input$measure != "turnout",
+    if (identical(input$map_style, "arrows"))
+      return(plot_head(arrow_title(filtered(), input$state), NULL,
+                       arrow_key(sc_arrow_max(filtered()$shift), ind = ind_view())))
+    plot_head(measure_title(measure(), input$state),
+              measure_subtitle(measure(), input$baseline, filtered()),
+              legend_strip(scale(), legend_title(measure()),
+                           ind = ind_view() && measure() != "turnout",
                            pending = pending_any(),
                            has_data = any(is.finite(measure_values()))))
   })
-  output$map_caption <- renderUI({
-    div(class = "plot-caption", map_caption(input$state, input$baseline))
+
+  # --- States --------------------------------------------------------------------
+  output$states_head <- renderUI({
+    s <- state_summary(all_states())
+    title <- if (is.null(s)) "How each state swung"
+             else sprintf("%d of %d states swung toward the challenger", sum(s$swing > 0), nrow(s))
+    plot_head(title, NULL, states_key(baseline_label(input$baseline, all_states())))
+  })
+  output$states_plot <- renderPlotly({
+    s <- state_summary(all_states())
+    validate(need(!is.null(s), "No states match the filters."))
+    states_plot(s, focus = input$state)
   })
 
   # --- Then vs. now scatter --------------------------------------------------
-  output$states_head <- renderUI({
-    d <- filtered(); s <- state_summary(d)
-    sub <- paste("Statewide margin,", baseline_label(input$baseline, d), "(hollow) to 2026 (solid), sorted by swing.")
-    if (!is.null(s)) sub <- paste(sub, sprintf("%d of %d states swung toward the challenger.", sum(s$swing > 0), nrow(s)))
-    plot_head("How each state swung", sub, states_key())
-  })
-  # --- Alaska ballots (cast vote records) ------------------------------------
-  output$ak_head <- renderUI({
-    req(ak_cvr)
-    if (input$ak_view == "rcv")
-      plot_head("How Alaska's ranked-choice count played out",
-                tagList(ak_rcv_text(ak_cvr), tags$br(),
-                        span(class = "tt-soft", paste("Where the other candidates' ballots ended up.", ak_transfer_text(ak_cvr)))),
-                div(class = "rwb-legend", span(class = "tt-soft",
-                    "Left: each ballot's first choice. Right: where it counted in the final round. Built from the state's cast vote records, one per ballot.")))
-    else
-      plot_head("Who split their ticket between Senate and governor",
-                tagList("Share of ballots that backed one party for Senate and the other for governor (first choices, up), by the Senate's final-round margin (across). Dot size is ballots cast.",
-                        tags$br(), span(class = "tt-soft", ak_split_text(ak_cvr))),
-                legend_strip(make_scale(ak_split_data(ak_cvr)$margin, "margin"), "Final-round margin"))
-  })
-  output$ak_plot <- renderPlotly({
-    req(ak_cvr)
-    if (input$ak_view == "rcv") ak_sankey(ak_cvr) else ak_split_plot(ak_cvr)
-  })
-
-  output$states_plot <- renderPlotly({
-    s <- state_summary(filtered())
-    validate(need(!is.null(s), "No states match the filters."))
-    states_plot(s)
-  })
-
   output$scatter_head <- renderUI({
     d <- filtered()
     if (input$scatter_kind == "turnout") {
@@ -333,8 +338,7 @@ server <- function(input, output, session) {
                        legend_strip(make_scale(d$shift, "shift"), "Shift", ind = ind_view())))
     }
     plot_head("2026 against the baseline",
-              paste("2026 margin (up) by", baseline_label(input$baseline, d), "margin (across).",
-                    "Dots above the dotted line moved toward the challenger."),
+              paste("2026 margin (up) by", baseline_label(input$baseline, d), "margin (across)."),
               legend_strip(make_scale(d$shift, "shift"), "Shift", ind = ind_view()))
   })
   output$scatter <- renderPlotly({
@@ -350,12 +354,12 @@ server <- function(input, output, session) {
 
   # --- Demographics ------------------------------------------------------------
   output$demo_head <- renderUI({
-    fit <- demo_fit_text(filtered(), input$demo)
-    plot_head("Shift by county makeup",
+    d <- filtered()
+    plot_head(demo_title(d, input$demo),
               tagList(paste("Margin shift (up) by", DEMO_AXIS[[input$demo]], "(across)."),
-                      if (!is.null(fit)) tags$br(), fit),
+                      tags$br(), demo_fit_text(d, input$demo)),
               if (isTRUE(input$homog)) highlight_key() else
-                legend_strip(make_scale(filtered()$shift, "shift"), "Shift", ind = ind_view()))
+                legend_strip(make_scale(d$shift, "shift"), "Shift", ind = ind_view()))
   })
   output$demo_plot <- renderPlotly({
     validate(need(has_demo, paste(
@@ -368,11 +372,23 @@ server <- function(input, output, session) {
   })
 
   # --- Movers table -------------------------------------------------------------
-  output$movers_head <- renderUI({
-    plot_head("Biggest movers",
-              paste("Sorted by margin shift since", baseline_label(input$baseline, filtered())), NULL)
-  })
   output$movers <- renderDT(movers_table(filtered(), input$movers_dir), server = FALSE)
+
+  # --- Alaska ballots (cast vote records) ------------------------------------
+  output$ak_head <- renderUI({
+    req(ak_cvr)
+    if (input$ak_view == "rcv")
+      plot_head(ak_rcv_title(ak_cvr), ak_rcv_text(ak_cvr), NULL)
+    else
+      plot_head("Who split their ticket between Senate and governor",
+                tagList("Share of ballots that split Senate and governor (up) by the Senate's final-round margin (across).",
+                        tags$br(), ak_split_text(ak_cvr)),
+                legend_strip(make_scale(ak_split_data(ak_cvr)$margin, "margin"), "Final round"))
+  })
+  output$ak_plot <- renderPlotly({
+    req(ak_cvr)
+    if (input$ak_view == "rcv") ak_sankey(ak_cvr) else ak_split_plot(ak_cvr)
+  })
 
   output$sources <- renderDT(sources_table(build_info, panel), server = FALSE)
 }
