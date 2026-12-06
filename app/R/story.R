@@ -69,7 +69,7 @@ explain_plot <- function(e) {
     list(type = "line", x0 = min(r), x1 = max(r), y0 = l, y1 = l, layer = "below",
          line = list(color = RWB$rule, width = 3))
   })
-  rx <- c(0, max(5, max(e$r2) * 1.12))
+  rx <- c(-0.025, 1.12) * max(5, max(e$r2))
   plot_ly(source = "explain") |>
     add_trace(data = s, x = ~r2, y = ~y, customdata = paste(s$var, "sen"), type = "scatter", mode = "markers",
               text = txt(s), hoverinfo = "text",
