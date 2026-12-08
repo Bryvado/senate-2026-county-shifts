@@ -5,10 +5,10 @@
 # time in data-raw/ (see the repo README), which writes data/panel.rds,
 # data/counties.rds, data/states.rds and data/build_info.csv.
 #
-# Layout: the story in reading order (The wave, What explains it, The 2024
-# reversal), then two places to explore (Map, Who moved), plus About. Alaska's ballot charts take the states chart's place on
-# The swing when Alaska is picked. Only State and Compare with are global; every
-# other control sits on the chart it changes.
+# Layout: one screen, no tabs and no explanatory text. The states chart on the
+# left; on the right the county map, then What explains it and The 2024
+# reversal side by side. State, Compare with and Filters drive every chart.
+# Alaska's ballot charts take the states chart's place when Alaska is picked.
 
 suppressPackageStartupMessages({
   library(shiny); library(bslib); library(leaflet); library(plotly)
@@ -76,7 +76,8 @@ APP_TITLE <- "County shifts in the 2026 Senate races"
 APP_DESC <- "How every county moved in the 2026 U.S. Senate races, compared with the last race for each seat and with the 2024 presidential vote."
 busy <- if (exists("useBusyIndicators", asNamespace("shiny"))) shiny::useBusyIndicators() else NULL
 
-# Global controls: the only two every chapter shares, plus a Filters popover
+# The whole app is one screen: four charts and the controls that drive them.
+# No chart carries prose about what it shows; the talk does that.
 filters_ui <- tagList(
   selectInput("min_votes", "Counties with at least",
               c("Any number of votes" = 0, "1,000 votes" = 1000, "5,000 votes" = 5000,
@@ -88,15 +89,16 @@ filters_ui <- tagList(
 )
 topbar <- div(
   class = "topbar",
+  h1(class = "app-title", APP_TITLE),
   div(class = "topbar-controls",
       selectInput("state", NULL, state_choices, selected = "ALL", width = "190px"),
-      conditionalPanel("!['explain', 'reversal'].includes(input.tabs)", class = "seg-input",
+      div(class = "seg-input",
           span(class = "seg-label", "Compare with"),
-          radioButtons("baseline", NULL, BASE_CHOICES, inline = TRUE)),
+          radioButtons("baseline", NULL, BASE_CHOICES, selected = "pres", inline = TRUE)),
       popover(
         tags$button(type = "button", class = "btn-filters", uiOutput("filter_label", inline = TRUE)),
-        filters_ui, title = "Filters", placement = "bottom")),
-  uiOutput("strip", class = "strip")
+        filters_ui, title = "Filters", placement = "bottom"),
+      actionLink("about", "Sources", class = "about-link"))
 )
 
 # A conditionalPanel that holds a chart has to pass the card's height down to it
@@ -104,97 +106,52 @@ fill_panel <- function(condition, ...) {
   htmltools::bindFillRole(conditionalPanel(condition, class = "fill-panel", ...), container = TRUE, item = TRUE)
 }
 
-chart_card <- function(..., controls = NULL, footer = NULL) {
-  card(full_screen = TRUE, class = "chart-card",
+chart_card <- function(..., controls = NULL, class = NULL) {
+  card(full_screen = TRUE, class = paste("chart-card", class),
        if (!is.null(controls)) card_header(class = "chart-controls", controls),
-       card_body(class = "chart-body", fillable = TRUE, gap = 0, ...),
-       if (!is.null(footer)) card_footer(class = "plot-caption", footer))
+       card_body(class = "chart-body", fillable = TRUE, gap = 0, ...))
 }
 
-ui <- function(request) page_navbar(
-  id = "tabs",
-  title = tags$span(class = "app-title", APP_TITLE),
-  window_title = APP_TITLE,
+wave_card <- tagList(
+  fill_panel(if (is.null(ak_cvr)) "true" else "input.state !== 'AK'",
+             chart_card(uiOutput("states_head"), plotlyOutput("states_plot", height = "100%"))),
+  if (!is.null(ak_cvr)) fill_panel("input.state === 'AK'", chart_card(
+    controls = radioButtons("ak_view", NULL, inline = TRUE,
+                            c("Ranked-choice count" = "rcv", "Senate vs. governor" = "split")),
+    uiOutput("ak_head"),
+    plotlyOutput("ak_plot", height = "100%"))))
+
+map_card <- chart_card(
+  controls = radioButtons("map_style", NULL, c("Shift" = "arrows", "Shift vs. state" = "fill"), inline = TRUE),
+  uiOutput("map_head"),
+  leafletOutput("map", height = "100%"))
+
+ui <- function(request) page_fillable(
+  title = APP_TITLE,
   lang = "en",
   theme = theme,
-  fillable = TRUE,
-  header = tagList(
-    tags$head(
-      tags$meta(name = "description", content = APP_DESC),
-      tags$meta(property = "og:title", content = APP_TITLE),
-      tags$meta(property = "og:description", content = APP_DESC),
-      tags$meta(property = "og:type", content = "website"),
-      tags$link(rel = "stylesheet", href = FONT_LINK),
-      tags$link(rel = "stylesheet", href = "app.css"),
-      tags$script(src = "restyle.js")),
-    busy,
-    conditionalPanel("input.tabs !== 'about'", topbar),
-    uiOutput("tour_card")
-  ),
-
-  nav_panel(
-    "The wave", value = "swing",
-    uiOutput("headline"),
-    fill_panel(if (is.null(ak_cvr)) "true" else "input.state !== 'AK'",
-               chart_card(uiOutput("states_head"), plotlyOutput("states_plot", height = "100%"))),
-    if (!is.null(ak_cvr)) fill_panel("input.state === 'AK'", chart_card(
-      controls = radioButtons("ak_view", NULL, inline = TRUE,
-                              c("Ranked-choice count" = "rcv", "Senate vs. governor" = "split")),
-      uiOutput("ak_head"),
-      plotlyOutput("ak_plot", height = "100%")))
-  ),
-
-  nav_panel(
-    "What explains it", value = "explain",
-    chart_card(footer = SOURCE_LINE, uiOutput("explain_head"), plotlyOutput("explain_plot", height = "100%"))
-  ),
-
-  nav_panel(
-    "The 2024 reversal", value = "reversal",
-    chart_card(footer = SOURCE_LINE, uiOutput("reversal_head"), plotlyOutput("reversal_plot", height = "100%"))
-  ),
-
-  nav_panel(
-    "Map", value = "map",
-    chart_card(
-      controls = tagList(
-        radioButtons("map_style", NULL, c("Arrows" = "arrows", "Shaded" = "fill"), inline = TRUE),
-        conditionalPanel("input.map_style === 'fill'", class = "inline-panel",
-                         radioButtons("measure", NULL, MEASURES, inline = TRUE))),
-      footer = SOURCE_LINE,
-      uiOutput("map_head"),
-      leafletOutput("map", height = "100%"))
-  ),
-
-  nav_panel(
-    "Who moved", value = "who",
-    chart_card(
-      controls = tagList(
-        radioButtons("who_view", NULL, c("Chart" = "chart", "Table" = "table"), inline = TRUE),
-        conditionalPanel("input.who_view === 'chart'", class = "inline-panel",
-          div(class = "seg-input", span(class = "seg-label", "Across"),
-              selectInput("across", NULL, ACROSS_CHOICES, width = "270px"))),
-        conditionalPanel("input.who_view === 'chart' && !['m_base', 'turnout', 'rucc', 'bills'].includes(input.across)",
-                         class = "inline-panel",
-                         checkboxInput("homog", "Highlight counties where one group is 85% or more", FALSE)),
-        conditionalPanel("input.who_view === 'table'", class = "inline-panel",
-                         radioButtons("movers_dir", NULL, inline = TRUE,
-                                      c("Toward the challenger" = "pos", "Toward Republicans" = "neg")))),
-      fill_panel("input.who_view === 'chart'",
-                       uiOutput("who_head"), plotlyOutput("who_plot", height = "100%")),
-      fill_panel("input.who_view === 'table'",
-                       uiOutput("movers_head"), DTOutput("movers")))
-  ),
-
-  nav_spacer(),
-  nav_item(actionButton("tour_start", "Take the tour", class = "btn-tour")),
-  nav_panel(
-    "About", value = "about",
-    div(class = "about-page",
-        about_text(),
-        h3(class = "plot-title", "Where each state's numbers come from"),
-        div(class = "plot-sub", paste("Data built", build_info$built[1])),
-        DTOutput("sources")))
+  padding = c(0, 12, 10, 12),
+  gap = 10,
+  tags$head(
+    tags$meta(name = "description", content = APP_DESC),
+    tags$meta(property = "og:title", content = APP_TITLE),
+    tags$meta(property = "og:description", content = APP_DESC),
+    tags$meta(property = "og:type", content = "website"),
+    tags$link(rel = "stylesheet", href = FONT_LINK),
+    tags$link(rel = "stylesheet", href = "app.css"),
+    tags$script(src = "restyle.js")),
+  busy,
+  topbar,
+  layout_columns(
+    class = "board", col_widths = breakpoints(sm = 12, lg = c(4, 8)), gap = "10px",
+    htmltools::bindFillRole(div(class = "board-col", wave_card), container = TRUE, item = TRUE),
+    layout_columns(
+      col_widths = 12, row_heights = c(11, 9), gap = "10px",
+      map_card,
+      layout_columns(
+        col_widths = breakpoints(sm = 12, md = c(6, 6)), gap = "10px",
+        chart_card(uiOutput("explain_head"), plotlyOutput("explain_plot", height = "100%")),
+        chart_card(uiOutput("reversal_head"), plotlyOutput("reversal_plot", height = "100%")))))
 )
 
 # --- Server ----------------------------------------------------------------------
@@ -206,15 +163,13 @@ server <- function(input, output, session) {
   firm_only <- reactive(isTRUE(input$firm_only))
   seats <- reactive(opt(input$seats, "all"))
   include_ind <- reactive(isTRUE(input$include_ind))
-  # R share and Shift vs. state work for any challenger (vs. state compares each county
-  # with its own state's race), so they bring the independent races in
-  rshare_on <- reactive((identical(input$tabs, "map") && identical(input$map_style, "fill") &&
-                           isTRUE(input$measure %in% c("rshare", "relshift"))) ||
-                          (identical(input$tabs, "who") && identical(input$across, "bills")))
+  # Shift vs. state compares each county with its own state's race, so it works for
+  # the independent races too: the shaded map brings them in
+  rel_on <- reactive(identical(input$map_style, "fill"))
 
-  apply_filters <- function(d, state) {
+  apply_filters <- function(d, state, ind = include_ind()) {
     if (state != "ALL") d <- d[d$state == state, ]
-    else if (!include_ind() && !rshare_on()) d <- d[!d$state %in% IND_STATES, ]
+    else if (!ind) d <- d[!d$state %in% IND_STATES, ]
     d <- d[d$tot26 >= min_votes(), ]
     if (firm_only()) d <- d[d$tier != "backup", ]
     if (seats() == "open") d <- d[d$seat_status == "open", ]
@@ -222,18 +177,18 @@ server <- function(input, output, session) {
     d
   }
 
-  # The one reactive every county chart uses
+  # The counties on the map
   filtered <- reactive({
-    apply_filters(with_baseline(panel, input$baseline), input$state)
-  }) |> bindCache(input$state, input$baseline, min_votes(), firm_only(), include_ind(), rshare_on(), seats())
+    apply_filters(with_baseline(panel, input$baseline), input$state, include_ind() || rel_on())
+  }) |> bindCache(input$state, input$baseline, min_votes(), firm_only(), include_ind(), rel_on(), seats())
 
   # The States chart always shows every state, with the picked one in front
   all_states <- reactive({
     apply_filters(with_baseline(panel, input$baseline), "ALL")
-  }) |> bindCache(input$baseline, min_votes(), firm_only(), include_ind(), rshare_on(), seats())
+  }) |> bindCache(input$baseline, min_votes(), firm_only(), include_ind(), seats())
 
   ind_view <- reactive(is_ind(input$state))
-  measure <- reactive(if (identical(input$map_style, "arrows")) "shift" else opt(input$measure, "shift"))
+  measure <- reactive(if (rel_on()) "relshift" else "shift")
 
   measure_values <- reactive({
     d <- filtered()
@@ -248,21 +203,6 @@ server <- function(input, output, session) {
   output$filter_label <- renderUI({
     n <- sum(min_votes() > 0, firm_only(), seats() != "all", include_ind())
     if (n == 0) "Filters" else tagList("Filters ", span(class = "filter-count", n))
-  })
-
-  # --- Headline: the full card on The swing, one line everywhere else ----------
-  output$headline <- renderUI({
-    headline_card(filtered(), input$state, input$baseline, min_votes(), firm_only(),
-                  include_ind(), build_info)
-  })
-  output$strip <- renderUI({
-    if (identical(input$tabs, "swing")) return(NULL)
-    if (identical(input$tabs, "who") && identical(input$across, "bills"))
-      return(if (input$state == "ALL") rel_strip(filtered()) else headline_strip(filtered(), input$state))
-    if (rshare_on() && identical(input$measure, "relshift"))
-      return(if (input$state == "ALL") rel_strip(filtered()) else headline_strip(filtered(), input$state))
-    if (rshare_on()) return(rshare_strip(filtered(), input$state))
-    headline_strip(filtered(), input$state, include_ind())
   })
 
   # --- Map ---------------------------------------------------------------------
@@ -295,7 +235,6 @@ server <- function(input, output, session) {
 
   # Name the biggest mover in view, so the map has one thing to point at
   observe({
-    req(identical(input$tabs, "map"))
     d <- filtered(); v <- measure_values()
     p <- leafletProxy("map") |> clearGroup("annot")
     ok <- which(is.finite(v))
@@ -333,9 +272,8 @@ server <- function(input, output, session) {
     }
   }, ignoreInit = TRUE)
 
-  # Zoom to the picked state, also when it was picked before the map was first shown
-  observeEvent(list(input$state, input$tabs), {
-    req(identical(input$tabs, "map"))
+  # Zoom to the picked state
+  observeEvent(input$state, {
     b <- if (input$state == "ALL") c(-124.8, 24.5, -66.9, 49.4) else state_bbox[[input$state]]
     if (input$state == "AK") b <- c(-170, 52, -130, 71.5)
     leafletProxy("map") |> fitBounds(b[1], b[2], b[3], b[4])
@@ -346,24 +284,18 @@ server <- function(input, output, session) {
     any(build_info$units[build_info$state %in% st] < build_info$expected_units[build_info$state %in% st])
   })
   output$map_head <- renderUI({
-    if (identical(input$map_style, "arrows"))
-      return(plot_head(arrow_title(filtered(), input$state), NULL,
-                       arrow_key(sc_arrow_max(filtered()$shift), ind = ind_view())))
-    plot_head(measure_title(measure(), input$state),
-              measure_subtitle(measure(), input$baseline, filtered()),
-              legend_strip(scale(), legend_title(measure()),
-                           ind = ind_view() && measure() %in% c("shift"),
-                           chal = chal_letter(filtered()),
-                           pending = pending_any(),
-                           has_data = any(is.finite(measure_values()))))
+    if (!rel_on())
+      return(plot_head(if (input$state == "ALL") "Shift by county" else paste(STATE_NAMES[[input$state]], "shift by county"),
+                       NULL, arrow_key(sc_arrow_max(filtered()$shift), ind = ind_view())))
+    plot_head(measure_title(measure(), input$state), NULL,
+              legend_strip(scale(), legend_title(measure()), chal = chal_letter(filtered()),
+                           pending = pending_any(), has_data = any(is.finite(measure_values()))))
   })
 
   # --- States --------------------------------------------------------------------
   output$states_head <- renderUI({
     s <- state_summary(all_states())
-    title <- if (is.null(s)) "How each state swung"
-             else sprintf("%d of %d states swung toward the challenger", sum(s$swing > 0), nrow(s))
-    plot_head(title, NULL, states_key(baseline_label(input$baseline, all_states())))
+    plot_head("Senate margin by state", NULL, states_key(baseline_label(input$baseline, all_states())))
   })
   output$states_plot <- renderPlotly({
     s <- state_summary(all_states())
@@ -377,95 +309,56 @@ server <- function(input, output, session) {
   })
 
   # --- What explains it: every trait, both baselines -------------------------------
-  explain_res <- reactive({
+  # A state too small to fit on its own keeps the national view, so the panel never goes blank
+  explain_for <- function(st) {
     keep <- function(d) {
       k <- d$tot26 >= min_votes() & (!firm_only() | d$tier != "backup")
-      if (input$state != "ALL") k <- k & d$state == input$state
+      if (st != "ALL") k <- k & d$state == st
       if (seats() == "open") k <- k & d$seat_status == "open"
       if (seats() == "inc") k <- k & d$seat_status != "open"
       k
     }
     explain_data(panel, keep)
+  }
+  explain_res <- reactive({
+    e <- if (input$state != "ALL") explain_for(input$state)
+    if (is.null(e)) list(e = explain_for("ALL"), st = "ALL") else list(e = e, st = input$state)
   }) |> bindCache(input$state, min_votes(), firm_only(), seats())
-  output$explain_head <- renderUI(plot_head(explain_title(explain_res()), NULL, explain_key()))
+  output$explain_head <- renderUI(plot_head(
+    paste0(if (explain_res()$st == "ALL") "" else paste0(STATE_NAMES[[explain_res()$st]], ": "),
+           "Share of the county-vs-state gap explained"), NULL, explain_key()))
   output$explain_plot <- renderPlotly({
-    e <- explain_res()
-    validate(need(!is.null(e), "Too few counties match. Pick all states or loosen the filters."))
+    e <- explain_res()$e
+    validate(need(!is.null(e), "Too few counties match the filters."))
     explain_plot(e) |> event_register("plotly_click")
   })
-  # Click a dot to open that trait on Who moved, against that dot's baseline
-  observeEvent(event_data("plotly_click", source = "explain"), {
-    k <- strsplit(event_data("plotly_click", source = "explain")$customdata, " ")[[1]]
-    v <- if (k[1] == "rate_change") "bills" else k[1]
-    if (!v %in% ACROSS_CHOICES) return()
-    updateRadioButtons(session, "baseline", selected = k[2])
-    updateRadioButtons(session, "who_view", selected = "chart")
-    updateSelectizeInput(session, "across", selected = v)
-    nav_select("tabs", "who")
-  })
-
   # --- The 2024 reversal ---------------------------------------------------------
-  reversal_res <- reactive({
+  reversal_for <- function(st) {
     d <- panel[panel$tot26 >= min_votes(), ]
     if (firm_only()) d <- d[d$tier != "backup", ]
-    if (input$state != "ALL") d <- d[d$state == input$state, ]
+    if (st != "ALL") d <- d[d$state == st, ]
     reversal_data(d)
+  }
+  reversal_res <- reactive({
+    r <- if (input$state != "ALL") reversal_for(input$state)
+    if (is.null(r)) list(r = reversal_for("ALL"), st = "ALL") else list(r = r, st = input$state)
   })
-  output$reversal_head <- renderUI(plot_head(reversal_title(reversal_res(), input$state), NULL, NULL))
+  output$reversal_head <- renderUI(plot_head(
+    paste0(if (reversal_res()$st == "ALL") "" else paste0(STATE_NAMES[[reversal_res()$st]], ": "),
+           "Margin by Hispanic share of eligible voters"), NULL, NULL))
   output$reversal_plot <- renderPlotly({
-    r <- reversal_res()
-    validate(need(!is.null(r), "Too few counties with all three elections here. Pick all states or another state."))
+    r <- reversal_res()$r
+    validate(need(!is.null(r), "Too few counties match the filters."))
     reversal_plot(r)
   })
-
-  # --- Who moved: one scatter, the shift always up, the x variable picked ----
-  who_data <- reactive({
-    d <- filtered(); v <- input$across
-    if (v == "bills") return(d[is.finite(d$relshift) & is.finite(d$rate_change), ])
-    d[is.finite(d$shift) & is.finite(d[[v]]), ]
-  })
-  output$who_head <- renderUI({
-    d <- who_data(); v <- input$across
-    if (v == "bills")
-      return(plot_head(dc_title(d),
-                       tagList("Shift vs. state (up) by residential power price change, 2024 to 2025 (across).",
-                               tags$br(), dc_fit_text(d)),
-                       legend_strip(make_scale(d$relshift, "relative"), "Vs. state", chal = chal_letter(d))))
-    homog <- isTRUE(input$homog) && !v %in% c("m_base", "turnout", "rucc")
-    plot_head(demo_title(d, v),
-              tagList(paste0("Margin shift (up) by ", if (v == "m_base") baseline_label(input$baseline, d) else DEMO_AXIS[[v]],
-                             if (v == "m_base") " margin" else "", " (across)."),
-                      tags$br(), demo_fit_text(d, v)),
-              if (homog) highlight_key() else
-                legend_strip(make_scale(d$shift, "shift"), "Shift", ind = ind_view()))
-  })
-  output$who_plot <- renderPlotly({
-    v <- input$across
-    validate(need(has_demo || v %in% c("m_base", "turnout", "bills"), paste(
-      "Demographics are not built yet. Run data-raw/04_demographics.R on a computer that can reach census.gov,",
-      "then data-raw/02_build_panel.R.")))
-    d <- who_data()
-    if (v == "bills") {
-      validate(need(nrow(d) > 9, "Too few counties match. Loosen the filters."))
-      return(dc_plot(d))
-    }
-    validate(need(nrow(d) > 2, "Too few counties match. Loosen the filters or pick the 2024 baseline."))
-    demo_plot(d, v, names(ACROSS_CHOICES)[ACROSS_CHOICES == v],
-              isTRUE(input$homog) && !v %in% c("m_base", "turnout", "rucc"), ind = ind_view())
-  })
-  output$movers_head <- renderUI(plot_head(
-    if (input$movers_dir == "pos") "Biggest moves toward the challenger" else "Biggest moves toward Republicans", NULL, NULL))
-  output$movers <- renderDT(movers_table(filtered(), input$movers_dir), server = FALSE)
 
   # --- Alaska ballots (cast vote records) ------------------------------------
   output$ak_head <- renderUI({
     req(ak_cvr)
     if (input$ak_view == "rcv")
-      plot_head(ak_rcv_title(ak_cvr), ak_rcv_text(ak_cvr), NULL)
+      plot_head("Alaska ranked-choice count", NULL, NULL)
     else
-      plot_head("Who split their ticket between Senate and governor",
-                tagList("Share of ballots that split Senate and governor (up) by the Senate's final-round margin (across).",
-                        tags$br(), ak_split_text(ak_cvr)),
+      plot_head("Alaska Senate-governor ticket splitting", NULL,
                 legend_strip(make_scale(ak_split_data(ak_cvr)$margin, "margin"), "Final round"))
   })
   output$ak_plot <- renderPlotly({
@@ -474,53 +367,15 @@ server <- function(input, output, session) {
   })
 
   output$sources <- renderDT(sources_table(build_info, panel), server = FALSE)
-
-  # --- Guided tour: five steps that set the view and say what it shows ----------
-  tour <- reactiveVal(0)
-  TOUR <- list(
-    list(tab = "swing", state = "ALL", baseline = "pres"),
-    list(tab = "swing", state = "ME", baseline = "pres"),
-    list(tab = "map", state = "ALL", baseline = "pres", map_style = "arrows"),
-    list(tab = "explain", state = "ALL"),
-    list(tab = "reversal", state = "ALL"),
-    list(tab = "map", state = "TX", baseline = "pres", map_style = "fill", measure = "relshift"))
-  go_step <- function(i) {
-    st <- TOUR[[i]]; tour(i)
-    if (!is.null(st$state)) updateSelectizeInput(session, "state", selected = st$state)
-    if (!is.null(st$baseline)) updateRadioButtons(session, "baseline", selected = st$baseline)
-    if (!is.null(st$map_style)) updateRadioButtons(session, "map_style", selected = st$map_style)
-    if (!is.null(st$measure)) updateRadioButtons(session, "measure", selected = st$measure)
-    if (!is.null(st$who_view)) updateRadioButtons(session, "who_view", selected = st$who_view)
-    if (!is.null(st$across)) updateSelectizeInput(session, "across", selected = st$across)
-    if (!is.null(st$ak_view)) updateRadioButtons(session, "ak_view", selected = st$ak_view)
-    nav_select("tabs", st$tab)
-  }
-  observeEvent(input$tour_start, go_step(1))
-  observeEvent(input$tour_next, if (tour() < length(TOUR)) go_step(tour() + 1) else tour(0))
-  observeEvent(input$tour_back, if (tour() > 1) go_step(tour() - 1))
-  observeEvent(input$tour_close, tour(0))
-  output$tour_card <- renderUI({
-    i <- tour(); if (i == 0) return(NULL)
-    # Each step says where to look, and leaves the numbers to the chart on screen
-    txt <- switch(i,
-      "Each row is a Senate race. Hollow dot is 2024, solid dot is 2026. Almost every one moved left.",
-      "The one that didn't: Maine. Collins lost, but she ran ahead of Trump.",
-      "Same thing county by county. Each arrow is a county, and nearly all of them point left.",
-      "So why did some counties move more than their state? Against 2020, rural counties lagged. Against 2024, Hispanic counties led. Turnout and income barely register. Click a dot to see the counties.",
-      "These counties moved right in 2024. In 2026 they came back harder than anywhere else.",
-      "In Texas you can see it on the map. The border counties beat the state's swing by the widest margin.")
-    div(class = "tour-card", role = "region", `aria-label` = "Guided tour",
-        div(class = "tour-step", sprintf("%d of %d", i, length(TOUR))),
-        p(txt),
-        div(class = "tour-buttons",
-            if (i > 1) actionButton("tour_back", "Back", class = "btn-tour-sec"),
-            actionButton("tour_next", if (i < length(TOUR)) "Next" else "Done", class = "btn-tour"),
-            actionLink("tour_close", "Close")))
-  })
+  observeEvent(input$about, showModal(modalDialog(
+    title = NULL, size = "xl", easyClose = TRUE, footer = modalButton("Close"),
+    div(class = "about-page", about_text(),
+        h3(class = "plot-title", "Where each state's numbers come from"),
+        div(class = "plot-sub", paste("Data built", build_info$built[1])),
+        DTOutput("sources")))))
 
   # Every view has its own link: the address bar keeps the current settings
-  BOOKMARKED <- c("tabs", "state", "baseline", "map_style", "measure", "across", "who_view",
-                  "movers_dir", "homog", "ak_view", "min_votes", "firm_only", "seats", "include_ind")
+  BOOKMARKED <- c("state", "baseline", "map_style", "ak_view", "min_votes", "firm_only", "seats", "include_ind")
   observe({
     for (k in BOOKMARKED) input[[k]]
     setBookmarkExclude(setdiff(names(input), BOOKMARKED))

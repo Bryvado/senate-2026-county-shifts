@@ -78,7 +78,7 @@ explain_plot <- function(e) {
     add_trace(data = p, x = ~r2, y = ~y, customdata = paste(p$var, "pres"), type = "scatter", mode = "markers",
               text = txt(p), hoverinfo = "text",
               marker = list(color = RWB$accent[1], size = 12, line = list(color = RWB$ink, width = 0.6))) |>
-    rwb_plotly_layout(xaxis = c(list(range = rx, title = list(text = "How much of the county-vs-state gap it explains (R\u00b2)",
+    rwb_plotly_layout(xaxis = c(list(range = rx, title = list(text = "R\u00b2",
                                                               font = list(family = SANS, size = 12, color = RWB$soft))),
                                 axis_ticks(rx, function(t) paste0(t, "%"))),
                       yaxis = list(tickfont = list(family = SANS, size = 13, color = RWB$ink), gridcolor = RWB$mid)) |>
@@ -88,6 +88,7 @@ explain_plot <- function(e) {
 
 # --- The 2024 reversal ------------------------------------------------------------
 HISP_GROUPS <- c("Under 5% Hispanic", "5-20% Hispanic", "20-50% Hispanic", "Majority Hispanic")
+HISP_SHORT <- setNames(c("Under 5%", "5-20%", "20-50%", "Over 50%"), HISP_GROUPS)
 
 reversal_data <- function(d) {
   d <- d[d$challenger_type == "DEM" & is.finite(d$m_sen) & is.finite(d$m_pres24) & is.finite(d$m26) &
@@ -130,21 +131,13 @@ reversal_plot <- function(r) {
   ry <- range(c(r$sen, r$pres, r$now)); ry <- ry + c(-0.08, 0.08) * diff(ry)
   ann <- lapply(seq_len(hi), function(i) list(
     x = xs[3], y = r$now[i], xanchor = "left", xshift = 10, showarrow = FALSE,
-    text = sprintf("%s <b>%s</b>", r$grp[i], rwb_lab(r$now[i])),
+    text = sprintf("%s <b>%s</b>", HISP_SHORT[as.character(r$grp[i])], rwb_lab(r$now[i])),
     font = list(family = SANS, size = 12, color = if (i == hi) RWB$ink else RWB$soft)))
-  # The title's two numbers, written on the two legs of the line they describe
-  h <- r[hi, ]; dip <- h$sen - h$pres; back <- h$now - h$pres
-  leg <- function(x, y, t, ya) list(x = x, y = y, text = t, showarrow = FALSE, xanchor = "center", yanchor = ya,
-                                   font = list(family = SANS, size = 13, color = RWB$accent[1]))
-  if (dip > 0) ann <- c(ann, list(leg(0.5, (h$sen + h$pres) / 2, sprintf("<b>%.0f pts right</b>", dip), "top")))
-  b2 <- leg(1.5, (h$now + h$pres) / 2, sprintf("<b>%.0f pts back</b>", back), "middle")
-  b2$xanchor <- "left"; b2$xshift <- 14
-  ann <- c(ann, list(b2))
   p |>
     rwb_plotly_layout(xaxis = list(type = "category", categoryorder = "array", categoryarray = xs,
                                    tickfont = list(family = SANS, size = 13, color = RWB$ink)),
                       yaxis = c(list(range = ry), axis_ticks(ry, rwb_lab))) |>
-    plotly::layout(annotations = ann, margin = list(l = 48, r = 190, t = 8, b = 36),
+    plotly::layout(annotations = ann, margin = list(l = 48, r = 110, t = 8, b = 36),
                    shapes = list(list(type = "line", x0 = 0, x1 = 1, xref = "paper", y0 = 0, y1 = 0, layer = "below",
                                       line = list(color = RWB$soft, width = 1, dash = "dot")))) |>
     plotly::config(displaylogo = FALSE, modeBarButtonsToRemove = list("lasso2d", "select2d"))
