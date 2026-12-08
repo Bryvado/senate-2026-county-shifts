@@ -509,7 +509,7 @@ server <- function(input, output, session) {
       "So why did some counties move more than their state? Against 2020, rural counties lagged. Against 2024, Hispanic counties led. Turnout and income barely register. Click a dot to see the counties.",
       "These counties moved right in 2024. In 2026 they came back harder than anywhere else.",
       "In Texas you can see it on the map. The border counties beat the state's swing by the widest margin.")
-    div(class = "tour-card", role = "dialog", `aria-label` = "Guided tour",
+    div(class = "tour-card", role = "region", `aria-label` = "Guided tour",
         div(class = "tour-step", sprintf("%d of %d", i, length(TOUR))),
         p(txt),
         div(class = "tour-buttons",
