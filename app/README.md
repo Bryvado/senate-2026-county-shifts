@@ -1,8 +1,9 @@
 # Shiny app
 
-`app.R` is the whole app. It has four chapters in reading order, The swing
-(headline and the States chart), Map, Who moved and Alaska, plus an About page
-and a five-step guided tour. Only State and Compare with are global; every other
+`app.R` is the whole app. It tells the story in three chapters, The wave
+(headline and the States chart), What explains it and The 2024 reversal (both
+in `R/story.R`), then leaves two places to explore, Map and Who moved, plus an
+About page and a six-step guided tour that follows the story. Only State and Compare with are global; every other
 control sits on the chart it changes, and the address bar keeps the current view
 so any view can be linked.
 

@@ -98,3 +98,12 @@
     });
   });
 })();
+
+// A plotly chart redrawn while its tab was hidden keeps a tiny size: resize on show
+$(document).on("shown.bs.tab shiny:value", function() {
+  setTimeout(function() {
+    document.querySelectorAll(".tab-pane.active .js-plotly-plot").forEach(function(el) {
+      if (window.Plotly && el.offsetWidth) window.Plotly.Plots.resize(el);
+    });
+  }, 60);
+});

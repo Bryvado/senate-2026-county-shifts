@@ -2644,6 +2644,9 @@
     "R/datacenters.R": {
       "checksum": "0a403fda1ae0d09d2730d9f0b043d8c6"
     },
+    "R/story.R": {
+      "checksum": "e17f844cbcaf4c55a0db1f97457dc54b"
+    },
     "data/ak_hd_cvr.csv": {
       "checksum": "5ad11163fc10f042c06a4009ad94f76c"
     },
@@ -2654,7 +2657,7 @@
       "checksum": "53024df74031d1c7b21ef37354209af7"
     },
     "app.R": {
-      "checksum": "15372e0012b7104d7010af57616bafd0"
+      "checksum": "5f10fe8ad06194349b0dab1317aba586"
     },
     "data/build_info.csv": {
       "checksum": "514130435fcb4a818aeff3600dec2563"
@@ -2684,7 +2687,7 @@
       "checksum": "bebde941310ff7adc921bddec4004151"
     },
     "www/restyle.js": {
-      "checksum": "1a60a5d37e1a3cb5054d1a75a6096b55"
+      "checksum": "63024b052ae8efa72cf5d821a7dbc9ee"
     }
   },
   "users": null

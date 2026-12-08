@@ -5,8 +5,8 @@
 # time in data-raw/ (see the repo README), which writes data/panel.rds,
 # data/counties.rds, data/states.rds and data/build_info.csv.
 #
-# Layout: three chapters in reading order (The swing, Map, then the county
-# charts) plus About. Alaska's ballot charts take the states chart's place on
+# Layout: the story in reading order (The wave, What explains it, The 2024
+# reversal), then two places to explore (Map, Who moved), plus About. Alaska's ballot charts take the states chart's place on
 # The swing when Alaska is picked. Only State and Compare with are global; every
 # other control sits on the chart it changes.
 
@@ -18,6 +18,7 @@ source("R/theme_rwb.R", local = TRUE)
 source("R/helpers.R", local = TRUE)
 source("R/alaska.R", local = TRUE)
 source("R/datacenters.R", local = TRUE)
+source("R/story.R", local = TRUE)
 
 # --- Data: read once per process, shared by every viewer ---------------------
 panel <- readRDS("data/panel.rds")
@@ -89,7 +90,7 @@ topbar <- div(
   class = "topbar",
   div(class = "topbar-controls",
       selectInput("state", NULL, state_choices, selected = "ALL", width = "190px"),
-      div(class = "seg-input",
+      conditionalPanel("!['explain', 'reversal'].includes(input.tabs)", class = "seg-input",
           span(class = "seg-label", "Compare with"),
           radioButtons("baseline", NULL, BASE_CHOICES, inline = TRUE)),
       popover(
@@ -132,7 +133,7 @@ ui <- function(request) page_navbar(
   ),
 
   nav_panel(
-    "The swing", value = "swing",
+    "The wave", value = "swing",
     uiOutput("headline"),
     fill_panel(if (is.null(ak_cvr)) "true" else "input.state !== 'AK'",
                chart_card(uiOutput("states_head"), plotlyOutput("states_plot", height = "100%"))),
@@ -141,6 +142,16 @@ ui <- function(request) page_navbar(
                               c("Ranked-choice count" = "rcv", "Senate vs. governor" = "split")),
       uiOutput("ak_head"),
       plotlyOutput("ak_plot", height = "100%")))
+  ),
+
+  nav_panel(
+    "What explains it", value = "explain",
+    chart_card(footer = SOURCE_LINE, uiOutput("explain_head"), plotlyOutput("explain_plot", height = "100%"))
+  ),
+
+  nav_panel(
+    "The 2024 reversal", value = "reversal",
+    chart_card(footer = SOURCE_LINE, uiOutput("reversal_head"), plotlyOutput("reversal_plot", height = "100%"))
   ),
 
   nav_panel(
@@ -365,6 +376,48 @@ server <- function(input, output, session) {
       updateSelectizeInput(session, "state", selected = if (identical(st, input$state)) "ALL" else st)
   })
 
+  # --- What explains it: every trait, both baselines -------------------------------
+  explain_res <- reactive({
+    keep <- function(d) {
+      k <- d$tot26 >= min_votes() & (!firm_only() | d$tier != "backup")
+      if (input$state != "ALL") k <- k & d$state == input$state
+      if (seats() == "open") k <- k & d$seat_status == "open"
+      if (seats() == "inc") k <- k & d$seat_status != "open"
+      k
+    }
+    explain_data(panel, keep)
+  }) |> bindCache(input$state, min_votes(), firm_only(), seats())
+  output$explain_head <- renderUI(plot_head(explain_title(explain_res()), NULL, explain_key()))
+  output$explain_plot <- renderPlotly({
+    e <- explain_res()
+    validate(need(!is.null(e), "Too few counties match. Pick all states or loosen the filters."))
+    explain_plot(e) |> event_register("plotly_click")
+  })
+  # Click a dot to open that trait on Who moved, against that dot's baseline
+  observeEvent(event_data("plotly_click", source = "explain"), {
+    k <- strsplit(event_data("plotly_click", source = "explain")$customdata, " ")[[1]]
+    v <- if (k[1] == "rate_change") "bills" else k[1]
+    if (!v %in% ACROSS_CHOICES) return()
+    updateRadioButtons(session, "baseline", selected = k[2])
+    updateRadioButtons(session, "who_view", selected = "chart")
+    updateSelectizeInput(session, "across", selected = v)
+    nav_select("tabs", "who")
+  })
+
+  # --- The 2024 reversal ---------------------------------------------------------
+  reversal_res <- reactive({
+    d <- panel[panel$tot26 >= min_votes(), ]
+    if (firm_only()) d <- d[d$tier != "backup", ]
+    if (input$state != "ALL") d <- d[d$state == input$state, ]
+    reversal_data(d)
+  })
+  output$reversal_head <- renderUI(plot_head(reversal_title(reversal_res(), input$state), NULL, NULL))
+  output$reversal_plot <- renderPlotly({
+    r <- reversal_res()
+    validate(need(!is.null(r), "Too few counties with all three elections here. Pick all states or another state."))
+    reversal_plot(r)
+  })
+
   # --- Who moved: one scatter, the shift always up, the x variable picked ----
   who_data <- reactive({
     d <- filtered(); v <- input$across
@@ -425,10 +478,12 @@ server <- function(input, output, session) {
   # --- Guided tour: five steps that set the view and say what it shows ----------
   tour <- reactiveVal(0)
   TOUR <- list(
-    list(tab = "swing", state = "ALL", baseline = "sen"),
-    list(tab = "map", state = "ALL", baseline = "sen", map_style = "arrows"),
-    list(tab = "map", state = "TX", baseline = "sen", map_style = "fill", measure = "relshift"),
-    list(tab = "who", state = "ALL", baseline = "sen", who_view = "chart", across = "rucc"))
+    list(tab = "swing", state = "ALL", baseline = "pres"),
+    list(tab = "swing", state = "ME", baseline = "pres"),
+    list(tab = "map", state = "ALL", baseline = "pres", map_style = "arrows"),
+    list(tab = "explain", state = "ALL"),
+    list(tab = "reversal", state = "ALL"),
+    list(tab = "map", state = "TX", baseline = "pres", map_style = "fill", measure = "relshift"))
   go_step <- function(i) {
     st <- TOUR[[i]]; tour(i)
     if (!is.null(st$state)) updateSelectizeInput(session, "state", selected = st$state)
@@ -448,10 +503,12 @@ server <- function(input, output, session) {
     i <- tour(); if (i == 0) return(NULL)
     # Each step says where to look, and leaves the numbers to the chart on screen
     txt <- switch(i,
-      "Start with the states: each row is one race, sorted by how far it swung. Click a state to open it.",
-      "Each arrow is a county. Arrows lean left and blue toward the challenger, right and red toward the Republican.",
-      "Texas moved toward the challenger everywhere, so this view takes out the state's own swing to show which counties beat it.",
-      "Up is the shift, across is how rural a county is. The three biggest counties are labeled.")
+      "Each row is one race, from the 2024 president to 2026. Almost every state moved toward the challenger.",
+      "Maine is the exception. Collins lost, but ran ahead of Trump, so it is the one state that moved right.",
+      "Each arrow is a county. Nearly all of them lean left and blue, toward the challenger.",
+      "Each row is a county trait. What explains the gaps depends on the comparison. Click a dot to see the counties.",
+      "Against 2024 the trait that stands out is Hispanic share. These counties swung right in 2024 and came back hardest.",
+      "In Texas that rebound runs along the border. Teal counties beat the state's own swing.")
     div(class = "tour-card", role = "dialog", `aria-label` = "Guided tour",
         div(class = "tour-step", sprintf("%d of %d", i, length(TOUR))),
         p(txt),
