@@ -1,11 +1,12 @@
 # Shiny app
 
-`app.R` is the whole app. It tells the story in three chapters, The wave
-(headline and the States chart), What explains it and The 2024 reversal (both
-in `R/story.R`), then leaves two places to explore, Map and Who moved, plus an
-About page and a six-step guided tour that follows the story. Only State and Compare with are global; every other
-control sits on the chart it changes, and the address bar keeps the current view
-so any view can be linked.
+`app.R` is the whole app, on one screen with no tabs and no explanatory
+text (the talk carries the story): the states chart on the left, the county map
+on the right (Shift arrows or Shift vs. state), and under it What explains it and
+The 2024 reversal (both in `R/story.R`). State, Compare with and Filters drive
+every chart; a state too small for the two lower charts keeps them national.
+Sources opens the notes and per-state source table. The address bar keeps the
+current settings, so any view can be linked.
 
 The app reads four prebuilt files from `data/` and only
 filters and draws:
@@ -14,7 +15,7 @@ filters and draws:
 | --- | --- | --- |
 | `data/panel.rds` | `data-raw/02_build_panel.R` | One row per county (Alaska: per house district) in a 2026 Senate race, with both baselines side by side |
 | `data/counties.rds`, `data/states.rds` | `data-raw/03_shapes.R` | Simplified county polygons and state outlines |
-| `data/build_info.csv` | `data-raw/02_build_panel.R` | Per-state units, votes, source and status for the About page |
+| `data/build_info.csv` | `data-raw/02_build_panel.R` | Per-state units, votes, source and status for the Sources window |
 
 `R/theme_rwb.R` carries the Election Plot Theme design system (palette, shift,
 margin and metric ramps, 98th-percentile clipping, `R+20 / D+20` labels) into

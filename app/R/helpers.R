@@ -364,7 +364,7 @@ states_plot <- function(s, focus = "ALL") {
     x = max(s$base[i], s$now[i]), y = as.character(s$name[i]), xanchor = "left", xshift = 10, showarrow = FALSE,
     text = if (on[i] && focus != "ALL") paste0("<b>", lab(s$swing[i], s$ind[i]), "</b>") else lab(s$swing[i], s$ind[i]),
     font = list(family = SANS, size = 12, color = if (on[i]) RWB$ink else RWB$soft)))
-  rx <- range(c(s$base, s$now)); rx <- rx + c(-0.04, 0.10) * diff(rx)
+  rx <- range(c(s$base, s$now)); rx <- rx + c(-0.04, 0.16) * diff(rx)
   plot_ly(s, source = "states", customdata = ~state) |>
     add_trace(x = ~base, y = ~name, type = "scatter", mode = "markers", hoverinfo = "text", text = txt,
               marker = list(color = RWB$paper, size = 8,

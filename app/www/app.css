@@ -111,18 +111,15 @@ table.dataTable.rwb-table tbody tr { background: var(--paper); }
   font-family: var(--sans); font-size: 12px; color: var(--ink); padding: 1px 6px; }
 .leaflet-tooltip.rwb-annot::before { display: none; }
 
-/* Guided tour */
-.btn-tour { background: var(--metric-5); color: #fff; border: 0; border-radius: 2px; padding: 4px 12px; font-size: 14px; }
-.btn-tour:hover { background: #0b3f43; color: #fff; }
-.btn-tour-sec { background: #fff; color: var(--ink); border: 1px solid var(--rule); border-radius: 2px; padding: 4px 12px; font-size: 14px; }
-.navbar .btn-tour { margin: 0 12px 6px 0; }
-/* The tour sits in the page flow under the controls, so it never covers the chart it is describing */
-.tour-card { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 16px; margin: 0 16px 8px;
-  background: #fff; border: 1px solid var(--rule); border-left: 3px solid var(--metric-5); padding: 8px 14px; }
-.tour-card p { flex: 1 1 320px; font-size: 15px; line-height: 1.4; margin: 0; color: var(--ink); }
-.tour-step { font-size: 12px; color: var(--ink-soft); }
-.tour-buttons { display: flex; gap: 8px; align-items: center; }
-.tour-buttons a { margin-left: 8px; color: var(--ink-soft); font-size: 13px; }
+/* One screen: title and controls on one line, then the board of four charts */
+h1.app-title { margin: 0; }
+.topbar { padding: 8px 4px 2px !important; gap: 6px 28px; }
+.about-link { font-size: 14px; color: var(--ink-soft); text-decoration: underline; text-underline-offset: 3px; }
+.about-link:hover { color: var(--ink); }
+.board { min-height: 0; }
+.board .plot-head { padding-top: var(--space-2); }
+.board .chart-card .card-header.chart-controls { padding: 2px var(--space-4); }
+.modal .about-page { max-width: none; }
 
 /* Phones: one column, the chart right under the controls */
 @media (max-width: 767.98px) {
@@ -137,11 +134,9 @@ table.dataTable.rwb-table tbody tr { background: var(--paper); }
   .stat-value { font-size: 18px; line-height: 22px; }
   .chart-card .card-header.chart-controls { padding: 6px 10px; }
   .chart-controls .inline-panel { padding-left: 0; border-left: 0; }
-  #map, #who_plot, #states_plot, #ak_plot, #ak_map { min-height: 440px; }
+  #map, #states_plot, #ak_plot, #explain_plot, #reversal_plot { min-height: 440px; }
 }
 @media (max-width: 767.98px) {
-  .navbar-brand { white-space: normal; max-width: calc(100% - 64px); margin-right: 0; }
-  .chart-card { min-height: 620px; }
-  .navbar-collapse .navbar-nav { flex-direction: column; }
+  .chart-card { min-height: 520px; }
   #states_plot { min-height: 620px; }
 }
