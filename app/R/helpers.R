@@ -348,32 +348,37 @@ states_plot <- function(s, focus = "ALL") {
   if (!focus %in% s$state) focus <- "ALL"
   s$name <- paste0(STATE_NAMES[s$state], ifelse(s$ind, " (I)", ""))
   s$name <- factor(s$name, levels = s$name)
-  sc <- make_scale(s$swing, "shift")
-  col <- sc$col(s$swing)
+  # Colour says only which way a race moved; length already says how far. A shade
+  # scale faded the smallest movers (Maine) into the paper.
+  col <- ifelse(s$ind, RWB$other, ifelse(s$swing >= 0, RWB$dem, RWB$rep))
+  on <- focus == "ALL" | s$state == focus
+  seg_col <- ifelse(on, col, RWB$rule); dot_col <- ifelse(on, col, RWB$nodata)
   lab <- function(x, ind) lab_margin(x, ind)
   txt <- paste0("<b>", s$name, "</b><br>", s$label, " ", lab(s$base, FALSE), " \u2192 2026 ", lab(s$now, s$ind),
                 "<br>Swing ", lab(s$swing, s$ind), " \u00b7 ", SEAT_LABEL[s$seat])
   segs <- lapply(seq_len(nrow(s)), function(i) list(
     type = "line", x0 = s$base[i], x1 = s$now[i], y0 = as.character(s$name[i]), y1 = as.character(s$name[i]),
-    layer = "below", line = list(color = col[i], width = 3),
-    opacity = if (focus == "ALL" || s$state[i] == focus) 1 else 0.3))
-  rx <- range(c(s$base, s$now)); rx <- rx + c(-0.05, 0.22) * diff(rx)
+    layer = "below", line = list(color = seg_col[i], width = 3)))
+  # Each swing sits just past the row's right-hand dot, so the number is read with its race
+  ann <- lapply(seq_len(nrow(s)), function(i) list(
+    x = max(s$base[i], s$now[i]), y = as.character(s$name[i]), xanchor = "left", xshift = 10, showarrow = FALSE,
+    text = if (on[i] && focus != "ALL") paste0("<b>", lab(s$swing[i], s$ind[i]), "</b>") else lab(s$swing[i], s$ind[i]),
+    font = list(family = SANS, size = 12, color = if (on[i]) RWB$ink else RWB$soft)))
+  rx <- range(c(s$base, s$now)); rx <- rx + c(-0.04, 0.10) * diff(rx)
   plot_ly(s, source = "states", customdata = ~state) |>
     add_trace(x = ~base, y = ~name, type = "scatter", mode = "markers", hoverinfo = "text", text = txt,
-              marker = list(color = RWB$paper, size = 8, line = list(color = RWB$soft, width = 1.5))) |>
+              marker = list(color = RWB$paper, size = 8,
+                            line = list(color = ifelse(on, RWB$soft, RWB$nodata), width = 1.5))) |>
     add_trace(x = ~now, y = ~name, type = "scatter", mode = "markers", hoverinfo = "text", text = txt,
-              marker = list(color = col, size = 10,
-                            opacity = if (focus == "ALL") 1 else ifelse(s$state == focus, 1, 0.3),
+              marker = list(color = dot_col, size = 10,
                             symbol = ifelse(s$seat == "open", "diamond", "circle"),
-                            line = list(color = RWB$ink, width = 0.6))) |>
-    add_trace(x = rx[2], y = ~name, type = "scatter", mode = "text", hoverinfo = "skip",
-              text = lab(s$swing, s$ind), textposition = "middle left",
-              textfont = list(family = SANS, size = 12, color = RWB$ink)) |>
+                            line = list(color = ifelse(on, RWB$ink, RWB$nodata), width = 0.6))) |>
     rwb_plotly_layout(xaxis = c(list(range = rx), axis_ticks(rx, rwb_lab)),
                       yaxis = list(title = list(text = ""), tickfont = list(family = SANS, size = 12, color = RWB$ink),
                                   tickmode = "array", tickvals = levels(s$name), ticktext = levels(s$name),
                                   gridcolor = RWB$mid)) |>
-    plotly::layout(shapes = c(segs, list(list(type = "line", x0 = 0, x1 = 0, y0 = 0, y1 = 1, yref = "paper",
+    plotly::layout(annotations = ann,
+                   shapes = c(segs, list(list(type = "line", x0 = 0, x1 = 0, y0 = 0, y1 = 1, yref = "paper",
                                               layer = "below", line = list(color = RWB$rule, width = 1)))),
                    margin = list(l = 110, r = 8, t = 8, b = 36), clickmode = "event") |>
     plotly::config(displaylogo = FALSE, modeBarButtonsToRemove = list("lasso2d", "select2d"))

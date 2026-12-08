@@ -117,20 +117,29 @@ reversal_title <- function(r, state) {
 
 reversal_plot <- function(r) {
   xs <- c("Last Senate race", "2024 president", "2026 Senate")
-  cols <- RWB$metric[c(2, 3, 4, 5)][match(as.character(r$grp), HISP_GROUPS)]
+  hi <- nrow(r)   # the most Hispanic group in view carries the story; the rest are context
+  cols <- ifelse(seq_len(hi) == hi, RWB$accent[1], RWB$nodata)
   p <- plot_ly(source = "reversal")
-  for (i in seq_len(nrow(r))) {
+  for (i in seq_len(hi)) {
     y <- c(r$sen[i], r$pres[i], r$now[i])
     txt <- paste0("<b>", r$grp[i], "</b> (", r$n[i], " counties)<br>", xs, ": ", rwb_lab(y, 1))
     p <- add_trace(p, x = xs, y = y, type = "scatter", mode = "lines+markers", text = txt, hoverinfo = "text",
-                   line = list(color = cols[i], width = if (i == nrow(r)) 4 else 2.5),
-                   marker = list(color = cols[i], size = 9, line = list(color = RWB$paper, width = 1)))
+                   line = list(color = cols[i], width = if (i == hi) 4 else 2),
+                   marker = list(color = cols[i], size = if (i == hi) 10 else 7, line = list(color = RWB$paper, width = 1)))
   }
   ry <- range(c(r$sen, r$pres, r$now)); ry <- ry + c(-0.08, 0.08) * diff(ry)
-  ann <- lapply(seq_len(nrow(r)), function(i) list(
+  ann <- lapply(seq_len(hi), function(i) list(
     x = xs[3], y = r$now[i], xanchor = "left", xshift = 10, showarrow = FALSE,
     text = sprintf("%s <b>%s</b>", r$grp[i], rwb_lab(r$now[i])),
-    font = list(family = SANS, size = 12, color = RWB$ink)))
+    font = list(family = SANS, size = 12, color = if (i == hi) RWB$ink else RWB$soft)))
+  # The title's two numbers, written on the two legs of the line they describe
+  h <- r[hi, ]; dip <- h$sen - h$pres; back <- h$now - h$pres
+  leg <- function(x, y, t, ya) list(x = x, y = y, text = t, showarrow = FALSE, xanchor = "center", yanchor = ya,
+                                   font = list(family = SANS, size = 13, color = RWB$accent[1]))
+  if (dip > 0) ann <- c(ann, list(leg(0.5, (h$sen + h$pres) / 2, sprintf("<b>%.0f pts right</b>", dip), "top")))
+  b2 <- leg(1.5, (h$now + h$pres) / 2, sprintf("<b>%.0f pts back</b>", back), "middle")
+  b2$xanchor <- "left"; b2$xshift <- 14
+  ann <- c(ann, list(b2))
   p |>
     rwb_plotly_layout(xaxis = list(type = "category", categoryorder = "array", categoryarray = xs,
                                    tickfont = list(family = SANS, size = 13, color = RWB$ink)),
