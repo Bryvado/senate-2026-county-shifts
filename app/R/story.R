@@ -5,9 +5,9 @@
 #     Senate race, the 2024 president and 2026.
 # Both use the Democratic-challenger races only, so the margins mean the same thing.
 
-EXPLAIN_VARS <- c(turnout = "Turnout change", rucc = "Urban-rural class", college = "College degree share",
-                  income = "Median household income", black_cvap = "Black share of eligible voters",
-                  hisp_cvap = "Hispanic share of eligible voters", rate_change = "Power bill change, 2024-25")
+EXPLAIN_VARS <- c(turnout = "Turnout change", rucc = "Urban-rural", college = "College share",
+                  income = "Income", black_cvap = "Black share",
+                  hisp_cvap = "Hispanic share", rate_change = "Power bills")
 # Short names for the title: what a county with more of the trait did against its state
 EXPLAIN_NOUN <- c(turnout = "higher-turnout counties", rucc = "rural counties", college = "college-educated counties",
                   income = "higher-income counties", black_cvap = "Black-majority counties",
@@ -78,11 +78,10 @@ explain_plot <- function(e) {
     add_trace(data = p, x = ~r2, y = ~y, customdata = paste(p$var, "pres"), type = "scatter", mode = "markers",
               text = txt(p), hoverinfo = "text",
               marker = list(color = RWB$accent[1], size = 12, line = list(color = RWB$ink, width = 0.6))) |>
-    rwb_plotly_layout(xaxis = c(list(range = rx, title = list(text = "R\u00b2",
-                                                              font = list(family = SANS, size = 12, color = RWB$soft))),
+    rwb_plotly_layout(xaxis = c(list(range = rx, title = list(text = "")),
                                 axis_ticks(rx, function(t) paste0(t, "%"))),
                       yaxis = list(tickfont = list(family = SANS, size = 13, color = RWB$ink), gridcolor = RWB$mid)) |>
-    plotly::layout(shapes = segs, margin = list(l = 200, r = 16, t = 8, b = 48), clickmode = "event") |>
+    plotly::layout(shapes = segs, margin = list(l = 110, r = 16, t = 8, b = 30), clickmode = "event") |>
     plotly::config(displaylogo = FALSE, modeBarButtonsToRemove = list("lasso2d", "select2d"))
 }
 
@@ -117,7 +116,7 @@ reversal_title <- function(r, state) {
 }
 
 reversal_plot <- function(r) {
-  xs <- c("Last Senate race", "2024 president", "2026 Senate")
+  xs <- c("Last Senate", "2024 president", "2026 Senate")
   hi <- nrow(r)   # the most Hispanic group in view carries the story; the rest are context
   cols <- ifelse(seq_len(hi) == hi, RWB$accent[1], RWB$nodata)
   p <- plot_ly(source = "reversal")

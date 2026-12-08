@@ -111,15 +111,33 @@ table.dataTable.rwb-table tbody tr { background: var(--paper); }
   font-family: var(--sans); font-size: 12px; color: var(--ink); padding: 1px 6px; }
 .leaflet-tooltip.rwb-annot::before { display: none; }
 
-/* One screen: title and controls on one line, then the board of four charts */
-h1.app-title { margin: 0; }
-.topbar { padding: 8px 4px 2px !important; gap: 6px 28px; }
-.about-link { font-size: 14px; color: var(--ink-soft); text-decoration: underline; text-underline-offset: 3px; }
+/* One fixed screen. Proportions are set here, not by content:
+   states 30% of the width, full height; map 70% x 58%; the two small charts 35% x 42% each. */
+html, body { overflow: hidden; }
+h1.app-title { margin: 0; font-size: 20px; }
+.topbar { padding: 6px 4px 0 !important; gap: 4px 24px; flex-wrap: nowrap; }
+.topbar-controls { flex-wrap: nowrap; }
+.topbar .shiny-options-group { white-space: nowrap; }
+.about-link { font-size: 14px; color: var(--ink-soft); text-decoration: underline; text-underline-offset: 3px; white-space: nowrap; }
 .about-link:hover { color: var(--ink); }
-.board { min-height: 0; }
-.board .plot-head { padding-top: var(--space-2); }
-.board .chart-card .card-header.chart-controls { padding: 2px var(--space-4); }
+.board { flex: 1 1 0; min-height: 0; display: grid; gap: 8px;
+  grid-template-columns: 30fr 35fr 35fr; grid-template-rows: 58fr 42fr;
+  grid-template-areas: "wave map map" "wave explain reversal"; }
+.board > * { min-height: 0; min-width: 0; height: 100%; margin: 0 !important; }
+.area-wave { grid-area: wave; display: flex; flex-direction: column; }
+.area-wave > .fill-panel { flex: 1 1 0; min-height: 0; }
+.area-map { grid-area: map; } .area-explain { grid-area: explain; } .area-reversal { grid-area: reversal; }
+.chart-card { position: relative; }
+.chart-card .plot-head { padding: 6px 110px 2px 6px; }
+.chart-tools { position: absolute; top: 6px; right: 10px; z-index: 1001; display: flex; align-items: center; gap: 14px; }
+.chart-tools .shiny-input-container { margin: 0; width: auto; }
+.chart-tools .form-check-inline { margin-right: 8px; }
+.chart-tools .shiny-options-group { font-size: 13px; }
+.info-btn { color: var(--ink-soft); font-size: 17px; line-height: 1; }
+.info-btn:hover { color: var(--metric-5); }
+.info-text p { font-size: 16px; line-height: 1.45; }
 .modal .about-page { max-width: none; }
+.modal-title { font-family: var(--serif); font-weight: 600; }
 
 /* Phones: one column, the chart right under the controls */
 @media (max-width: 767.98px) {
@@ -137,6 +155,9 @@ h1.app-title { margin: 0; }
   #map, #states_plot, #ak_plot, #explain_plot, #reversal_plot { min-height: 440px; }
 }
 @media (max-width: 767.98px) {
-  .chart-card { min-height: 520px; }
+  html, body { overflow: auto; }
+  .topbar, .topbar-controls { flex-wrap: wrap; }
+  .board { display: flex; flex-direction: column; }
+  .chart-card, .area-wave { min-height: 520px; }
   #states_plot { min-height: 620px; }
 }
