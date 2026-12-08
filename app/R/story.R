@@ -9,9 +9,9 @@ EXPLAIN_VARS <- c(turnout = "Turnout change", rucc = "Urban-rural class", colleg
                   income = "Median household income", black_cvap = "Black share of eligible voters",
                   hisp_cvap = "Hispanic share of eligible voters", rate_change = "Power bill change, 2024-25")
 # Short names for the title: what a county with more of the trait did against its state
-EXPLAIN_NOUN <- c(turnout = "Higher-turnout counties", rucc = "Rural counties", college = "College-educated counties",
-                  income = "Higher-income counties", black_cvap = "Black-majority counties",
-                  hisp_cvap = "Hispanic counties", rate_change = "Counties with bigger power bill increases")
+EXPLAIN_NOUN <- c(turnout = "higher-turnout counties", rucc = "rural counties", college = "college-educated counties",
+                  income = "higher-income counties", black_cvap = "Black-majority counties",
+                  hisp_cvap = "Hispanic counties", rate_change = "counties with bigger power bill increases")
 
 # One row per trait and baseline: vote-weighted R-squared of Shift vs. state on the trait
 explain_data <- function(panel, keep) {
@@ -40,17 +40,18 @@ explain_title <- function(e) {
   if (is.null(e)) return("Too few counties in view")
   top <- function(b) { x <- e[e$base == b, ]; x[which.max(x$r2), ] }
   s <- top("sen"); p <- top("pres")
-  say <- function(r) paste(EXPLAIN_NOUN[[r$var]], if (r$gap >= 0) "beat their state" else "trailed their state")
-  if (identical(s$var, p$var)) return(paste(say(s), "against both baselines"))
-  paste0(say(s), " against the last Senate race. ", sub("^(\\w)", "\\U\\1", say(p), perl = TRUE), " against 2024.")
+  say <- function(r) paste(EXPLAIN_NOUN[[r$var]], if (r$gap >= 0) "led" else "lagged")
+  if (identical(s$var, p$var))
+    return(paste0(sub("^(\\w)", "\\U\\1", say(s), perl = TRUE), ", whichever election you compare with."))
+  paste0("Against 2020: ", say(s), ". Against 2024: ", say(p), ".")
 }
 
 explain_key <- function() {
   div(class = "rwb-legend",
       span(class = "key-dot", style = sprintf("background:%s;border:1.5px solid %s", RWB$paper, RWB$soft)),
-      span("Against the last Senate race"),
+      span("vs. last Senate race"),
       span(class = "key-dot", style = sprintf("background:%s", RWB$accent[1])),
-      span("Against 2024 president"))
+      span("vs. 2024 president"))
 }
 
 explain_plot <- function(e) {
@@ -77,7 +78,7 @@ explain_plot <- function(e) {
     add_trace(data = p, x = ~r2, y = ~y, customdata = paste(p$var, "pres"), type = "scatter", mode = "markers",
               text = txt(p), hoverinfo = "text",
               marker = list(color = RWB$accent[1], size = 12, line = list(color = RWB$ink, width = 0.6))) |>
-    rwb_plotly_layout(xaxis = c(list(range = rx, title = list(text = "Share of each county's gap from its state explained",
+    rwb_plotly_layout(xaxis = c(list(range = rx, title = list(text = "How much of the county-vs-state gap it explains (R\u00b2)",
                                                               font = list(family = SANS, size = 12, color = RWB$soft))),
                                 axis_ticks(rx, function(t) paste0(t, "%"))),
                       yaxis = list(tickfont = list(family = SANS, size = 13, color = RWB$ink), gridcolor = RWB$mid)) |>
@@ -106,18 +107,12 @@ reversal_data <- function(d) {
 
 reversal_title <- function(r, state) {
   if (is.null(r)) return("Too few counties with all three elections")
-  hi <- r[nrow(r), ]; lo <- r[1, ]
-  who <- if (hi$grp == "Majority Hispanic") "Majority-Hispanic counties" else paste0("Counties ", sub(" Hispanic", "", hi$grp), " Hispanic")
-  where <- if (state == "ALL") "" else paste0(STATE_NAMES[[state]], " ")
+  hi <- r[nrow(r), ]
+  who <- if (hi$grp == "Majority Hispanic") "majority-Hispanic counties" else paste0("counties ", sub(" Hispanic", "", hi$grp), " Hispanic")
+  who <- if (state == "ALL") sub("^(\\w)", "\\U\\1", who, perl = TRUE) else paste(STATE_NAMES[[state]], who)
   dip <- hi$sen - hi$pres; back <- hi$now - hi$pres
-  if (nchar(where)) who <- sub("^(\\w)", "\\L\\1", who, perl = TRUE)
-  if (dip <= 0) return(sprintf("%s%s swung %s from 2024", where, who, lab_shift(back, 0)))
-  ratio <- back / (lo$now - lo$pres)
-  how <- if (!is.finite(ratio) || ratio < 1.5) sprintf("%.0f points", back)
-         else if (ratio < 2) "nearly twice as far as the rest"
-         else if (ratio < 2.25) "twice as far as the rest"
-         else sprintf("%.1f times as far as the rest", ratio)
-  sprintf("%s%s swung right in 2024, then back %s", where, who, how)
+  if (dip <= 0) return(sprintf("%s: %.0f points left from 2024", who, back))
+  sprintf("%s: %.0f points right in 2024, %.0f back in 2026", who, dip, back)
 }
 
 reversal_plot <- function(r) {

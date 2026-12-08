@@ -503,12 +503,12 @@ server <- function(input, output, session) {
     i <- tour(); if (i == 0) return(NULL)
     # Each step says where to look, and leaves the numbers to the chart on screen
     txt <- switch(i,
-      "Each row is one race, from the 2024 president to 2026. Almost every state moved toward the challenger.",
-      "Maine is the exception. Collins lost, but ran ahead of Trump, so it is the one state that moved right.",
-      "Each arrow is a county. Nearly all of them lean left and blue, toward the challenger.",
-      "Each row is a county trait. What explains the gaps depends on the comparison. Click a dot to see the counties.",
-      "Against 2024 the trait that stands out is Hispanic share. These counties swung right in 2024 and came back hardest.",
-      "In Texas that rebound runs along the border. Teal counties beat the state's own swing.")
+      "Each row is a Senate race. Hollow dot is 2024, solid dot is 2026. Almost every one moved left.",
+      "The one that didn't: Maine. Collins lost, but she ran ahead of Trump.",
+      "Same thing county by county. Each arrow is a county, and nearly all of them point left.",
+      "So why did some counties move more than their state? Against 2020, rural counties lagged. Against 2024, Hispanic counties led. Turnout and income barely register. Click a dot to see the counties.",
+      "These counties moved right in 2024. In 2026 they came back harder than anywhere else.",
+      "In Texas you can see it on the map. The border counties beat the state's swing by the widest margin.")
     div(class = "tour-card", role = "dialog", `aria-label` = "Guided tour",
         div(class = "tour-step", sprintf("%d of %d", i, length(TOUR))),
         p(txt),

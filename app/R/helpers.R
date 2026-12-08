@@ -612,20 +612,16 @@ set_basemap <- function(map, style_id) {
 
 # --- About page --------------------------------------------------------------------
 about_text <- function() {
+  li <- function(term, ...) tags$li(tags$b(term), " ", ...)
   div(class = "about-text",
-      h2(class = "plot-title", "About the data"),
-      p("Each county's margin is the main challenger minus the Republican, in points of all votes cast.",
-        "The shift is the 2026 margin minus the baseline margin: the last race for the same seat, or the 2024 presidential vote.",
-        "Blue moved toward the challenger, red toward the Republican."),
-      p(tags$b("Shift vs. state"), "is a county's shift minus its whole state's swing, so it shows which places beat their state.",
-        tags$b("R share change"), "is the Republican's share of all votes, 2026 minus the baseline. It doesn't depend on who the challenger was,",
-        "so it also covers the four independent races (Idaho, Montana, Nebraska, South Dakota) and Arkansas, where the 2020 race had no Democrat.",
-        "Shift vs. state covers the independent races too, since each county is measured against its own state's race."),
-      p(tags$b("Power bill change"), "tests whether data centers moved votes through electric bills: each county's residential price change,",
-        "2024 to 2025, for the utilities that serve it (EIA Form 861 via Catalyst Cooperative's PUDL, utilities weighted by their customers in the state),",
-        "against Shift vs. state. Neighboring counties share a utility, so the p-values overstate certainty."),
-      p("Alaska reports by state house district. Pick Alaska on The swing for its ranked-choice count, built from the state's cast vote records, one per ballot."),
-      p("2026 results are a mix of certified, official uncertified and backup sources while states finish certifying.",
-        "County data show how places moved, not how groups of voters moved."),
+      h2(class = "plot-title", "How to read this"),
+      tags$ul(
+        li("Margin:", "the main challenger minus the Republican, as a share of all votes."),
+        li("Shift:", "the 2026 margin minus an earlier one, either the last race for the seat or the 2024 president. Blue moved toward the challenger, red toward the Republican."),
+        li("Shift vs. state:", "a county's shift minus its state's. Teal beat the state, gold trailed it."),
+        li("R share change:", "the Republican's share of the vote, then and now. It works for every race, so it covers the four independent challengers (Idaho, Montana, Nebraska, South Dakota) and Arkansas, which had no Democrat in 2020."),
+        li("Power bills:", "residential electricity price change, 2024 to 2025, for the utilities serving each county (EIA Form 861 via Catalyst Cooperative's PUDL). Neighboring counties share utilities, so the p-values are optimistic."),
+        li("Alaska:", "reports by state house district. Pick Alaska on The wave for the ranked-choice count, rebuilt from the state's cast vote records."),
+        li("Caveats:", "results mix certified, official and backup sources while states finish certifying. County results show where places moved. They can't tell you which voters switched.")),
       p(class = "plot-sub", SOURCE_LINE))
 }

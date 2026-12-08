@@ -2645,7 +2645,7 @@
       "checksum": "0a403fda1ae0d09d2730d9f0b043d8c6"
     },
     "R/story.R": {
-      "checksum": "e17f844cbcaf4c55a0db1f97457dc54b"
+      "checksum": "98974db02e4822aa9345ce6884b5c49d"
     },
     "data/ak_hd_cvr.csv": {
       "checksum": "5ad11163fc10f042c06a4009ad94f76c"
@@ -2657,7 +2657,7 @@
       "checksum": "53024df74031d1c7b21ef37354209af7"
     },
     "app.R": {
-      "checksum": "5f10fe8ad06194349b0dab1317aba586"
+      "checksum": "977c6af2dc20ac4469a756a75aef745d"
     },
     "data/build_info.csv": {
       "checksum": "514130435fcb4a818aeff3600dec2563"
@@ -2675,7 +2675,7 @@
       "checksum": "491fca5724583c460e1ee331050f0991"
     },
     "R/helpers.R": {
-      "checksum": "4cf602194e6323286c518658adb3f5e6"
+      "checksum": "95ac674d41fb91ab2673ba52d0e7695c"
     },
     "R/theme_rwb.R": {
       "checksum": "b1a7ae6c512d5fe927eb442aff15c109"
