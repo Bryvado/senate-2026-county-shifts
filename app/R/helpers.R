@@ -307,9 +307,9 @@ arrow_key <- function(max_shift, ind = FALSE) {
   }
   htmltools::div(
     class = "rwb-legend arrow-key",
-    arrow_svg(1, RWB$dem), htmltools::span(if (ind) "Toward the independent" else "Toward the challenger"),
-    arrow_svg(-1, RWB$rep), htmltools::span("Toward the Republican"),
-    htmltools::span(class = "tt-soft", sprintf("Longest arrow = %s points or more", round(max_shift))))
+    arrow_svg(1, RWB$dem), htmltools::span(if (ind) "I" else "D"),
+    arrow_svg(-1, RWB$rep), htmltools::span("R"),
+    htmltools::span(class = "tt-soft", sprintf("longest = %s+ pts", round(max_shift))))
 }
 
 # --- Then vs. now scatter -------------------------------------------------------------
@@ -380,7 +380,7 @@ states_plot <- function(s, focus = "ALL") {
     plotly::layout(annotations = ann,
                    shapes = c(segs, list(list(type = "line", x0 = 0, x1 = 0, y0 = 0, y1 = 1, yref = "paper",
                                               layer = "below", line = list(color = RWB$rule, width = 1)))),
-                   margin = list(l = 110, r = 8, t = 8, b = 36), clickmode = "event") |>
+                   margin = list(l = 110, r = 52, t = 8, b = 36), clickmode = "event") |>
     plotly::config(displaylogo = FALSE, modeBarButtonsToRemove = list("lasso2d", "select2d"))
 }
 
@@ -388,8 +388,8 @@ states_key <- function(base_label = "Baseline") {
   div(class = "rwb-legend",
       span(class = "key-dot", style = sprintf("background:%s;border:1.5px solid %s", RWB$paper, RWB$soft)),
       span(sub("^the l", "L", base_label)),
-      span(class = "key-dot", style = sprintf("background:%s", RWB$dem)), span("2026, incumbent ran"),
-      span(class = "key-dot key-diamond", style = sprintf("background:%s", RWB$dem)), span("2026, open seat"))
+      span(class = "key-dot", style = sprintf("background:%s", RWB$dem)), span("2026"),
+      span(class = "key-dot key-diamond", style = sprintf("background:%s", RWB$dem)), span("open seat"))
 }
 
 # --- Demographic scatter ---------------------------------------------------------------

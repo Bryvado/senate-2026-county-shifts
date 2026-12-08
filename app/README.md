@@ -1,9 +1,10 @@
 # Shiny app
 
-`app.R` is the whole app, on one screen with no tabs and no explanatory
-text (the talk carries the story): the states chart on the left, the county map
-on the right (Shift arrows or Shift vs. state), and under it What explains it and
-The 2024 reversal (both in `R/story.R`). State, Compare with and Filters drive
+`app.R` is the whole app, on one fixed screen with no tabs, no scrolling and no
+explanatory text (each chart's (i) opens how to read it): the states chart takes
+30% of the width; the county map (Shift arrows or vs. state) takes the rest of
+the top 58%; R-squared by county trait and margin by Hispanic share (both in
+`R/story.R`) split the bottom. State, Compare with and Filters drive
 every chart; a state too small for the two lower charts keeps them national.
 Sources opens the notes and per-state source table. The address bar keeps the
 current settings, so any view can be linked.

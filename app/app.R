@@ -5,9 +5,9 @@
 # time in data-raw/ (see the repo README), which writes data/panel.rds,
 # data/counties.rds, data/states.rds and data/build_info.csv.
 #
-# Layout: one screen, no tabs and no explanatory text. The states chart on the
-# left; on the right the county map, then What explains it and The 2024
-# reversal side by side. State, Compare with and Filters drive every chart.
+# Layout: one fixed screen, no tabs, no scrolling, no explanatory text (each
+# chart's (i) opens how to read it). The states chart on the left; on the right
+# the county map, then R-squared by trait and margin by Hispanic share. State, Compare with and Filters drive every chart.
 # Alaska's ballot charts take the states chart's place when Alaska is picked.
 
 suppressPackageStartupMessages({
@@ -60,7 +60,7 @@ ACROSS_CHOICES <- c("Last result (baseline margin)" = "m_base", "Turnout change"
 
 MEASURES <- c("Shift" = "shift", "Shift vs. state" = "relshift",
               "R share change" = "rshare", "Turnout change" = "turnout")
-BASE_CHOICES <- c("Last race for this seat" = "sen", "2024 president" = "pres")
+BASE_CHOICES <- c("vs. 2024 president" = "pres", "vs. last Senate race" = "sen")
 BASEMAP <- "light_nolabels"   # the basemap menu is gone; set_basemap() still takes any BASEMAPS id
 
 # --- UI ------------------------------------------------------------------------
@@ -91,10 +91,8 @@ topbar <- div(
   class = "topbar",
   h1(class = "app-title", APP_TITLE),
   div(class = "topbar-controls",
-      selectInput("state", NULL, state_choices, selected = "ALL", width = "190px"),
-      div(class = "seg-input",
-          span(class = "seg-label", "Compare with"),
-          radioButtons("baseline", NULL, BASE_CHOICES, selected = "pres", inline = TRUE)),
+      selectInput("state", NULL, state_choices, selected = "ALL", width = "180px"),
+      radioButtons("baseline", NULL, BASE_CHOICES, selected = "pres", inline = TRUE),
       popover(
         tags$button(type = "button", class = "btn-filters", uiOutput("filter_label", inline = TRUE)),
         filters_ui, title = "Filters", placement = "bottom"),
@@ -106,32 +104,40 @@ fill_panel <- function(condition, ...) {
   htmltools::bindFillRole(conditionalPanel(condition, class = "fill-panel", ...), container = TRUE, item = TRUE)
 }
 
-chart_card <- function(..., controls = NULL, class = NULL) {
-  card(full_screen = TRUE, class = paste("chart-card", class),
-       if (!is.null(controls)) card_header(class = "chart-controls", controls),
-       card_body(class = "chart-body", fillable = TRUE, gap = 0, ...))
+# How to read each chart lives behind its (i), so the screen carries only marks and measures
+info_btn <- function(id) actionLink(id, NULL, icon = icon("circle-info"), class = "info-btn",
+                                    `aria-label` = "How to read this chart")
+
+# A chart card: title and legend from the server, tools pinned top right, then the marks
+chart_card <- function(head, plot, info = NULL, controls = NULL, area = NULL) {
+  card(class = paste("chart-card", area),
+       card_body(class = "chart-body", fillable = TRUE, gap = 0,
+                 div(class = "chart-tools", controls, if (!is.null(info)) info_btn(info)),
+                 head, plot))
 }
 
-wave_card <- tagList(
+wave_card <- htmltools::bindFillRole(div(
+  class = "area-wave",
   fill_panel(if (is.null(ak_cvr)) "true" else "input.state !== 'AK'",
-             chart_card(uiOutput("states_head"), plotlyOutput("states_plot", height = "100%"))),
+             chart_card(uiOutput("states_head"), plotlyOutput("states_plot", height = "100%"), info = "info_states")),
   if (!is.null(ak_cvr)) fill_panel("input.state === 'AK'", chart_card(
+    uiOutput("ak_head"), plotlyOutput("ak_plot", height = "100%"),
     controls = radioButtons("ak_view", NULL, inline = TRUE,
-                            c("Ranked-choice count" = "rcv", "Senate vs. governor" = "split")),
-    uiOutput("ak_head"),
-    plotlyOutput("ak_plot", height = "100%"))))
+                            c("Rounds" = "rcv", "Senate vs. governor" = "split"))))),
+  container = TRUE, item = TRUE)
 
 map_card <- chart_card(
-  controls = radioButtons("map_style", NULL, c("Shift" = "arrows", "Shift vs. state" = "fill"), inline = TRUE),
-  uiOutput("map_head"),
-  leafletOutput("map", height = "100%"))
+  uiOutput("map_head"), leafletOutput("map", height = "100%"), info = "info_map", area = "area-map",
+  controls = radioButtons("map_style", NULL, c("Shift" = "arrows", "vs. state" = "fill"), inline = TRUE))
 
+# Fixed proportions, no scrolling: 30% of the width for the states, the map gets
+# 58% of the height on the right, and the two smaller charts split what is left
 ui <- function(request) page_fillable(
   title = APP_TITLE,
   lang = "en",
   theme = theme,
   padding = c(0, 12, 10, 12),
-  gap = 10,
+  gap = 6,
   tags$head(
     tags$meta(name = "description", content = APP_DESC),
     tags$meta(property = "og:title", content = APP_TITLE),
@@ -142,16 +148,15 @@ ui <- function(request) page_fillable(
     tags$script(src = "restyle.js")),
   busy,
   topbar,
-  layout_columns(
-    class = "board", col_widths = breakpoints(sm = 12, lg = c(4, 8)), gap = "10px",
-    htmltools::bindFillRole(div(class = "board-col", wave_card), container = TRUE, item = TRUE),
-    layout_columns(
-      col_widths = 12, row_heights = c(11, 9), gap = "10px",
-      map_card,
-      layout_columns(
-        col_widths = breakpoints(sm = 12, md = c(6, 6)), gap = "10px",
-        chart_card(uiOutput("explain_head"), plotlyOutput("explain_plot", height = "100%")),
-        chart_card(uiOutput("reversal_head"), plotlyOutput("reversal_plot", height = "100%")))))
+  htmltools::bindFillRole(div(
+    class = "board",
+    wave_card,
+    map_card,
+    chart_card(uiOutput("explain_head"), plotlyOutput("explain_plot", height = "100%"),
+               info = "info_explain", area = "area-explain"),
+    chart_card(uiOutput("reversal_head"), plotlyOutput("reversal_plot", height = "100%"),
+               info = "info_reversal", area = "area-reversal")),
+    container = FALSE, item = TRUE)
 )
 
 # --- Server ----------------------------------------------------------------------
@@ -163,6 +168,7 @@ server <- function(input, output, session) {
   firm_only <- reactive(isTRUE(input$firm_only))
   seats <- reactive(opt(input$seats, "all"))
   include_ind <- reactive(isTRUE(input$include_ind))
+  st_prefix <- function(st, what) if (st == "ALL") what else paste0(STATE_NAMES[[st]], ": ", tolower(what))
   # Shift vs. state compares each county with its own state's race, so it works for
   # the independent races too: the shaded map brings them in
   rel_on <- reactive(identical(input$map_style, "fill"))
@@ -218,11 +224,6 @@ server <- function(input, output, session) {
       addPolylines(data = states_outline, color = RWB$soft, weight = 0.8, opacity = 0.8,
                    options = pathOptions(interactive = FALSE)) |>
       fitBounds(-124.8, 24.5, -66.9, 49.4) |>
-      addEasyButtonBar(
-        easyButton(icon = "<b>US</b>", title = "Show the lower 48",
-                   onClick = JS("function(btn, map) { map.fitBounds([[24.5, -124.8], [49.4, -66.9]]); }")),
-        easyButton(icon = "<b>AK</b>", title = "Show Alaska",
-                   onClick = JS("function(btn, map) { map.fitBounds([[52, -170], [71.5, -130]]); }"))) |>
       htmlwidgets::onRender("function(el, x) { window.rwbMapReady(this); }")
   })
 
@@ -233,31 +234,11 @@ server <- function(input, output, session) {
     session$sendCustomMessage("rwb-restyle", msg)
   })
 
-  # Name the biggest mover in view, so the map has one thing to point at
-  observe({
-    d <- filtered(); v <- measure_values()
-    p <- leafletProxy("map") |> clearGroup("annot")
-    ok <- which(is.finite(v))
-    if (!length(ok)) return()
-    k <- ok[which.max(abs(v[ok]))]; i <- match(d$fips[k], counties$fips)
-    if (is.na(i)) return()
-    ind <- d$challenger_type[k] == "IND"
-    m <- measure()
-    what <- switch(m, shift = "Biggest move", relshift = "Furthest from its state",
-                   rshare = "Biggest R share change", turnout = "Biggest turnout change")
-    val <- switch(m, turnout = pct_lab(v[k]), rshare = sprintf("%+.1f pts", v[k]),
-                  relshift = paste(rel_dir(v[k], ind), "than its state"), lab_margin(v[k], ind))
-    addLabelOnlyMarkers(p, lng = county_pts$lng[i], lat = county_pts$lat[i], group = "annot",
-                        label = paste0(what, ": ", d$county[k], ", ", d$state[k], " ", val),
-                        labelOptions = labelOptions(noHide = TRUE, direction = "right", className = "rwb-annot",
-                                                    offset = c(6, 0)))
-  })
-
   # Nebraska gets a third baseline: Osborn's own 2024 race
   observeEvent(input$state, {
     if (input$state == "NE")
       updateRadioButtons(session, "baseline", selected = input$baseline, inline = TRUE,
-                         choices = c(BASE_CHOICES, "Osborn's 2024 race" = "osborn"))
+                         choices = c(BASE_CHOICES, "vs. Osborn 2024" = "osborn"))
     else
       updateRadioButtons(session, "baseline", choices = BASE_CHOICES, inline = TRUE,
                          selected = if (input$baseline == "osborn") "sen" else input$baseline)
@@ -285,9 +266,9 @@ server <- function(input, output, session) {
   })
   output$map_head <- renderUI({
     if (!rel_on())
-      return(plot_head(if (input$state == "ALL") "Shift by county" else paste(STATE_NAMES[[input$state]], "shift by county"),
+      return(plot_head(st_prefix(input$state, "Shift"),
                        NULL, arrow_key(sc_arrow_max(filtered()$shift), ind = ind_view())))
-    plot_head(measure_title(measure(), input$state), NULL,
+    plot_head(st_prefix(input$state, "Shift vs. state"), NULL,
               legend_strip(scale(), legend_title(measure()), chal = chal_letter(filtered()),
                            pending = pending_any(), has_data = any(is.finite(measure_values()))))
   })
@@ -295,7 +276,7 @@ server <- function(input, output, session) {
   # --- States --------------------------------------------------------------------
   output$states_head <- renderUI({
     s <- state_summary(all_states())
-    plot_head("Senate margin by state", NULL, states_key(baseline_label(input$baseline, all_states())))
+    plot_head("Margin", NULL, states_key(baseline_label(input$baseline, all_states())))
   })
   output$states_plot <- renderPlotly({
     s <- state_summary(all_states())
@@ -326,7 +307,7 @@ server <- function(input, output, session) {
   }) |> bindCache(input$state, min_votes(), firm_only(), seats())
   output$explain_head <- renderUI(plot_head(
     paste0(if (explain_res()$st == "ALL") "" else paste0(STATE_NAMES[[explain_res()$st]], ": "),
-           "Share of the county-vs-state gap explained"), NULL, explain_key()))
+           "R\u00b2 by county trait"), NULL, explain_key()))
   output$explain_plot <- renderPlotly({
     e <- explain_res()$e
     validate(need(!is.null(e), "Too few counties match the filters."))
@@ -345,7 +326,7 @@ server <- function(input, output, session) {
   })
   output$reversal_head <- renderUI(plot_head(
     paste0(if (reversal_res()$st == "ALL") "" else paste0(STATE_NAMES[[reversal_res()$st]], ": "),
-           "Margin by Hispanic share of eligible voters"), NULL, NULL))
+           "Margin by Hispanic share"), NULL, NULL))
   output$reversal_plot <- renderPlotly({
     r <- reversal_res()$r
     validate(need(!is.null(r), "Too few counties match the filters."))
@@ -356,15 +337,33 @@ server <- function(input, output, session) {
   output$ak_head <- renderUI({
     req(ak_cvr)
     if (input$ak_view == "rcv")
-      plot_head("Alaska ranked-choice count", NULL, NULL)
+      plot_head("Alaska ranked-choice rounds", NULL, NULL)
     else
-      plot_head("Alaska Senate-governor ticket splitting", NULL,
+      plot_head("Alaska Senate vs. governor split", NULL,
                 legend_strip(make_scale(ak_split_data(ak_cvr)$margin, "margin"), "Final round"))
   })
   output$ak_plot <- renderPlotly({
     req(ak_cvr, input$state == "AK")
     if (input$ak_view == "rcv") ak_sankey(ak_cvr) else ak_split_plot(ak_cvr)
   })
+
+  # --- How to read each chart, on click -----------------------------------------
+  info_modal <- function(title, ...) showModal(modalDialog(
+    title = title, easyClose = TRUE, footer = NULL, size = "m", div(class = "info-text", ...)))
+  observeEvent(input$info_states, info_modal("Margin",
+    p("One row per Senate race. Hollow dot: the comparison election. Solid dot: 2026. Diamond: open seat."),
+    p("Margin is the Democrat (or independent) minus the Republican, as a share of all votes."),
+    p("Click a row to pick that state.")))
+  observeEvent(input$info_map, info_modal("Shift",
+    p("Shift is a county's 2026 margin minus its margin in the comparison election."),
+    p("Arrows lean left and blue toward the Democrat, right and red toward the Republican. Longer means a bigger shift."),
+    p("vs. state subtracts the state's own swing. Teal beat its state, gold trailed it.")))
+  observeEvent(input$info_explain, info_modal("R\u00b2 by county trait",
+    p("How much of the gap between each county's shift and its state's swing one county trait accounts for (vote-weighted, within states)."),
+    p("Solid dot: shift against the 2024 president. Hollow dot: against the last race for the seat.")))
+  observeEvent(input$info_reversal, info_modal("Margin by Hispanic share",
+    p("Counties grouped by Hispanic share of eligible voters (Census CVAP)."),
+    p("Each line is one group's combined margin in the last Senate race, the 2024 president and 2026. The dark line is the most Hispanic group in view.")))
 
   output$sources <- renderDT(sources_table(build_info, panel), server = FALSE)
   observeEvent(input$about, showModal(modalDialog(
